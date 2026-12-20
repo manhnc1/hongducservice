@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import FeeTable from './FeeTable.astro';
 import { trang, byPath, ten, txt, tomTat, type Trang } from '../data/trang';
 import { congTy, tel, zaloUrl, menu } from '../data/site';
 import { t, href, asset, type Lang } from '../i18n';
@@ -40,13 +41,12 @@ const desc = ((lead ?? title) + (lang === 'vi' ? ' – Hồng Đức, Diamond Pl
         ))}
       </div>
     )}
-    {lang === 'en' && hasFeeImg && <p class="em">{t(lang, 'viOnlyNote')}</p>}
     {content.map((b) =>
       b.t === 'h' ? <h2>{txt(b, lang)}</h2> :
       b.t === 'li' ? <p class="li">{txt(b, lang)}</p> :
       b.t === 'sub' ? <p class="sub">{txt(b, lang)}</p> :
       b.t === 'note' ? <p class="note">{txt(b, lang)}</p> :
-      b.t === 'bieuphi' ? <figure class="bieuphi"><a href={img(b.src!)} data-lb><img src={img(b.src!)} alt={`${title}`} loading="lazy"></a><figcaption><span>{t(lang, 'feeImg')}</span><span>↗</span></figcaption></figure> :
+      b.t === 'bieuphi' ? <FeeTable src={b.src!} lang={lang} /> :
       <p class:list={[{ em: b.em }]}>{txt(b, lang)}</p>
     )}
     {photos.length > 0 && (

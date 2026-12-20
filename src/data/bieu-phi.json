@@ -1,0 +1,1771 @@
+{
+ "bang-gia-dich-vu-ke-toan-1.png": {
+  "kind": "tier",
+  "title": [
+   "1. Dịch vụ kế toán",
+   "1. Accounting services"
+  ],
+  "cols": [
+   [
+    "Không phát sinh",
+    "None"
+   ],
+   [
+    "1–20",
+    "1–20"
+   ],
+   [
+    "21–40",
+    "21–40"
+   ],
+   [
+    "41–70",
+    "41–70"
+   ],
+   [
+    "71–90",
+    "71–90"
+   ],
+   [
+    "Trên 90",
+    "Over 90"
+   ]
+  ],
+  "last": [
+   "Tùy thực tế phát sinh",
+   "Based on actual volume"
+  ],
+  "rows": [
+   {
+    "g": [
+     "1.1 Báo cáo thuế định kỳ",
+     "1.1 Periodic tax reports"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "1.1.1 Báo cáo thuế tháng",
+     "1.1.1 Monthly tax report"
+    ],
+    "v": [
+     500000,
+     1000000,
+     2000000,
+     3000000,
+     4000000
+    ]
+   },
+   {
+    "r": [
+     "1.1.2 Báo cáo thuế quý",
+     "1.1.2 Quarterly tax report"
+    ],
+    "v": [
+     500000,
+     1000000,
+     2000000,
+     3000000,
+     4000000
+    ]
+   },
+   {
+    "r": [
+     "1.1.3 Báo cáo thuế cuối năm (BCTC năm)",
+     "1.1.3 Year-end tax report (annual financial statements)"
+    ],
+    "v": [
+     500000,
+     2000000,
+     4000000,
+     6000000,
+     8000000
+    ]
+   },
+   {
+    "g": [
+     "1.2 Dịch vụ trọn gói: BC thuế và hoàn tất sổ sách",
+     "1.2 Package: tax reports and completed books"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "1.2.1 Báo cáo thuế tháng + sổ sách kế toán",
+     "1.2.1 Monthly tax report + accounting books"
+    ],
+    "v": [
+     500000,
+     2000000,
+     4000000,
+     6000000,
+     8000000
+    ]
+   },
+   {
+    "r": [
+     "1.2.2 Báo cáo thuế quý + sổ sách kế toán",
+     "1.2.2 Quarterly tax report + accounting books"
+    ],
+    "v": [
+     500000,
+     2000000,
+     4000000,
+     6000000,
+     8000000
+    ]
+   },
+   {
+    "r": [
+     "1.2.3 Báo cáo tài chính năm + sổ sách kế toán năm",
+     "1.2.3 Annual financial statements + annual books"
+    ],
+    "v": [
+     500000,
+     8000000,
+     10000000,
+     12000000,
+     14000000
+    ]
+   },
+   {
+    "g": [
+     "1.3 Báo cáo quyết toán cuối năm tài chính",
+     "1.3 Year-end finalisation reports"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "1.3.1 Quyết toán thuế TNDN",
+     "1.3.1 CIT finalisation"
+    ],
+    "v": [
+     500000,
+     1000000,
+     2500000,
+     4000000,
+     6500000
+    ]
+   },
+   {
+    "r": [
+     "1.3.2 Quyết toán thuế TNCN",
+     "1.3.2 PIT finalisation"
+    ],
+    "v": [
+     500000,
+     1000000,
+     2500000,
+     4000000,
+     6500000
+    ]
+   },
+   {
+    "r": [
+     "1.3.3 Các báo cáo cuối năm khác.",
+     "1.3.3 Other year-end reports"
+    ],
+    "v": [
+     500000,
+     1000000,
+     2500000,
+     4000000,
+     6500000
+    ]
+   }
+  ]
+ },
+ "bang-gia-dich-vu-kiem-toan-1.png": {
+  "kind": "tier",
+  "title": [
+   "2. Dịch vụ kiểm toán",
+   "2. Audit services"
+  ],
+  "cols": [
+   [
+    "Không phát sinh",
+    "None"
+   ],
+   [
+    "1–20",
+    "1–20"
+   ],
+   [
+    "21–40",
+    "21–40"
+   ],
+   [
+    "41–70",
+    "41–70"
+   ],
+   [
+    "71–90",
+    "71–90"
+   ],
+   [
+    "Trên 91",
+    "Over 91"
+   ]
+  ],
+  "last": [
+   "Tùy thực tế phát sinh",
+   "Based on actual volume"
+  ],
+  "rows": [
+   {
+    "g": [
+     "2.1 Kiểm toán nội bộ",
+     "2.1 Internal audit"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "2.1.1 Kiểm toán hoàn chỉnh báo cáo hiện thời",
+     "2.1.1 Full audit of current reports"
+    ],
+    "v": [
+     500000,
+     1000000,
+     2000000,
+     3500000,
+     5500000
+    ]
+   },
+   {
+    "r": [
+     "2.1.2 Kiểm toán hoàn chỉnh báo cáo đã quá hạn",
+     "2.1.2 Full audit of overdue reports"
+    ],
+    "v": [
+     500000,
+     1000000,
+     2000000,
+     3500000,
+     5500000
+    ]
+   },
+   {
+    "g": [
+     "2.2 Kiểm toán báo cáo tài chính năm",
+     "2.2 Annual financial statement audit"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "2.2.1 Kiểm toán báo cáo tài chính hiện thời",
+     "2.2.1 Audit of current financial statements"
+    ],
+    "v": [
+     500000,
+     2000000,
+     3500000,
+     5500000,
+     7000000
+    ]
+   },
+   {
+    "r": [
+     "2.2.2 Kiểm toán báo cáo tài chính đã quá hạn",
+     "2.2.2 Audit of overdue financial statements"
+    ],
+    "v": [
+     500000,
+     2000000,
+     3500000,
+     5500000,
+     7000000
+    ]
+   },
+   {
+    "g": [
+     "2.3 Kiểm toán quyết toán thuế",
+     "2.3 Tax finalisation audit"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "2.3.1 Kiểm toán rà soát báo cáo chuẩn bị QTT",
+     "2.3.1 Review audit before tax finalisation"
+    ],
+    "v": [
+     500000,
+     2000000,
+     3500000,
+     5500000,
+     7000000
+    ]
+   }
+  ]
+ },
+ "bang-gia-dich-vu-tu-van-thue-1.png": {
+  "kind": "tier",
+  "title": [
+   "3. Dịch vụ tư vấn thuế",
+   "3. Tax consulting services"
+  ],
+  "cols": [
+   [
+    "Không phát sinh",
+    "None"
+   ],
+   [
+    "1–20",
+    "1–20"
+   ],
+   [
+    "21–40",
+    "21–40"
+   ],
+   [
+    "41–70",
+    "41–70"
+   ],
+   [
+    "71–90",
+    "71–90"
+   ],
+   [
+    "Trên 91",
+    "Over 91"
+   ]
+  ],
+  "last": [
+   "Tùy thực tế phát sinh",
+   "Based on actual volume"
+  ],
+  "rows": [
+   {
+    "g": [
+     "3.1 Cân đối thuế trong công ty kinh doanh thương mại phân phối hàng hóa, XNK",
+     "3.1 Tax balancing for trading, distribution and import–export companies"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "3.1.1 Thuế XK/NK",
+     "3.1.1 Export/import duty"
+    ],
+    "v": [
+     null,
+     1000000,
+     3000000,
+     6000000,
+     9000000
+    ]
+   },
+   {
+    "r": [
+     "3.1.2 Thuế giá trị gia tăng",
+     "3.1.2 Value-added tax"
+    ],
+    "v": [
+     null,
+     1000000,
+     3000000,
+     6000000,
+     9000000
+    ]
+   },
+   {
+    "r": [
+     "3.1.3 Thuế thu nhập doanh nghiệp",
+     "3.1.3 Corporate income tax"
+    ],
+    "v": [
+     null,
+     1000000,
+     3000000,
+     6000000,
+     9000000
+    ]
+   },
+   {
+    "r": [
+     "3.1.4 Thuế khác về hàng hóa XNK",
+     "3.1.4 Other taxes on imported/exported goods"
+    ],
+    "v": [
+     null,
+     1000000,
+     3000000,
+     6000000,
+     9000000
+    ]
+   },
+   {
+    "g": [
+     "3.2 Cân đối thuế trong công ty kinh doanh Nhà hàng",
+     "3.2 Tax balancing for restaurant businesses"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "3.2.1 Thuế giá trị gia tăng",
+     "3.2.1 Value-added tax"
+    ],
+    "v": [
+     null,
+     1000000,
+     3000000,
+     6000000,
+     9000000
+    ]
+   },
+   {
+    "r": [
+     "3.2.2 Thuế thu nhập doanh nghiệp",
+     "3.2.2 Corporate income tax"
+    ],
+    "v": [
+     null,
+     1000000,
+     3000000,
+     6000000,
+     9000000
+    ]
+   },
+   {
+    "r": [
+     "3.2.3 Thuế khác về hàng hóa, dịch vụ",
+     "3.2.3 Other taxes on goods and services"
+    ],
+    "v": [
+     null,
+     1000000,
+     3000000,
+     6000000,
+     9000000
+    ]
+   },
+   {
+    "g": [
+     "3.3 Cân đối thuế trong công ty xây dựng, vận tải",
+     "3.3 Tax balancing for construction and transport companies"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "3.3.1 Thuế giá trị gia tăng",
+     "3.3.1 Value-added tax"
+    ],
+    "v": [
+     null,
+     1000000,
+     3500000,
+     6500000,
+     9500000
+    ]
+   },
+   {
+    "r": [
+     "3.3.2 Thuế thu nhập doanh nghiệp",
+     "3.3.2 Corporate income tax"
+    ],
+    "v": [
+     null,
+     1000000,
+     3500000,
+     6500000,
+     9500000
+    ]
+   },
+   {
+    "r": [
+     "3.3.3 Thuế khác trong lĩnh vực xây dựng",
+     "3.3.3 Other construction-sector taxes"
+    ],
+    "v": [
+     null,
+     1000000,
+     3500000,
+     6500000,
+     9500000
+    ]
+   },
+   {
+    "g": [
+     "3.4 Cân đối thuế trong công ty SXSP hàng hóa, gia công, chế biến trực tiếp",
+     "3.4 Tax balancing for manufacturing, processing and outsourcing companies"
+    ],
+    "v": null
+   },
+   {
+    "r": [
+     "3.4.1 Thuế giá trị gia tăng",
+     "3.4.1 Value-added tax"
+    ],
+    "v": [
+     null,
+     2000000,
+     4000000,
+     7000000,
+     11000000
+    ]
+   },
+   {
+    "r": [
+     "3.4.2 Thuế thu nhập doanh nghiệp",
+     "3.4.2 Corporate income tax"
+    ],
+    "v": [
+     null,
+     2000000,
+     4000000,
+     7000000,
+     11000000
+    ]
+   },
+   {
+    "r": [
+     "3.4.3 Thuế khác trong lĩnh vực sản xuất hàng hóa",
+     "3.4.3 Other manufacturing-sector taxes"
+    ],
+    "v": [
+     null,
+     2000000,
+     4000000,
+     7000000,
+     11000000
+    ]
+   }
+  ]
+ },
+ "bang-gia-dich-tcdn-01.png": {
+  "kind": "tier",
+  "title": [
+   "4. Dịch vụ thiết lập hệ thống tài chính (set up bộ phận kế toán tài chính)",
+   "4. Financial system set-up (finance & accounting department set-up)"
+  ],
+  "cols": [
+   [
+    "Dưới 5 tỷ/năm",
+    "< VND 5bn/yr"
+   ],
+   [
+    "5–8 tỷ/năm",
+    "VND 5–8bn/yr"
+   ],
+   [
+    "8–12 tỷ/năm",
+    "VND 8–12bn/yr"
+   ],
+   [
+    "12–16 tỷ/năm",
+    "VND 12–16bn/yr"
+   ],
+   [
+    "16–20 tỷ/năm",
+    "VND 16–20bn/yr"
+   ],
+   [
+    "Trên 20 tỷ/năm",
+    "> VND 20bn/yr"
+   ]
+  ],
+  "last": [
+   "Tùy thực tế phát sinh; thời gian từ 1–3 tháng để hoàn tất công việc",
+   "Based on actual scope; 1–3 months to complete"
+  ],
+  "rows": [
+   {
+    "g": [
+     "4.1 Set up hệ thống QLTC công ty thương mại",
+     "4.1 Financial management set-up – trading company"
+    ],
+    "v": [
+     12000000,
+     24000000,
+     36000000,
+     48000000,
+     60000000
+    ]
+   },
+   {
+    "r": [
+     "4.1.1 Vận hành vốn lưu động",
+     "4.1.1 Working-capital operations"
+    ],
+    "v": [
+     2000000,
+     4000000,
+     6000000,
+     8000000,
+     10000000
+    ]
+   },
+   {
+    "r": [
+     "4.1.2 Tổ chức Nhân sự TCKT (có hướng dẫn trực tiếp)",
+     "4.1.2 Finance & accounting staffing (with on-site guidance)"
+    ],
+    "v": [
+     2000000,
+     4000000,
+     6000000,
+     8000000,
+     10000000
+    ]
+   },
+   {
+    "r": [
+     "4.1.3 Phương tiện quản lý TCKT",
+     "4.1.3 Finance & accounting management tools"
+    ],
+    "v": [
+     2000000,
+     4000000,
+     6000000,
+     8000000,
+     10000000
+    ]
+   },
+   {
+    "r": [
+     "4.1.4 Hệ thống thông tin tài chính kế toán",
+     "4.1.4 Financial accounting information system"
+    ],
+    "v": [
+     3000000,
+     6000000,
+     9000000,
+     12000000,
+     15000000
+    ]
+   },
+   {
+    "r": [
+     "4.1.5 Hợp nhất thông tin báo cáo TCKT định kỳ",
+     "4.1.5 Consolidation of periodic financial reports"
+    ],
+    "v": [
+     3000000,
+     6000000,
+     9000000,
+     12000000,
+     15000000
+    ]
+   },
+   {
+    "g": [
+     "4.2 Set up hệ thống QLTC công ty KD nhà hàng",
+     "4.2 Financial management set-up – restaurant company"
+    ],
+    "v": [
+     21000000,
+     36000000,
+     50000000,
+     64000000,
+     78000000
+    ]
+   },
+   {
+    "r": [
+     "4.2.1 Vận hành vốn lưu động",
+     "4.2.1 Working-capital operations"
+    ],
+    "v": [
+     3000000,
+     5000000,
+     7000000,
+     9000000,
+     11000000
+    ]
+   },
+   {
+    "r": [
+     "4.2.2 Tổ chức Nhân sự TCKT (có hướng dẫn trực tiếp)",
+     "4.2.2 Finance & accounting staffing (with on-site guidance)"
+    ],
+    "v": [
+     3000000,
+     5000000,
+     7000000,
+     9000000,
+     11000000
+    ]
+   },
+   {
+    "r": [
+     "4.2.3 Phương tiện quản lý TCKT",
+     "4.2.3 Finance & accounting management tools"
+    ],
+    "v": [
+     3000000,
+     5000000,
+     7000000,
+     9000000,
+     11000000
+    ]
+   },
+   {
+    "r": [
+     "4.2.4 Hệ thống thông tin tài chính kế toán",
+     "4.2.4 Financial accounting information system"
+    ],
+    "v": [
+     3000000,
+     5000000,
+     7000000,
+     9000000,
+     11000000
+    ]
+   },
+   {
+    "r": [
+     "4.2.5 Hệ thống quản lý kế toán giá thành SPDV ăn uống",
+     "4.2.5 Cost accounting for food & beverage products"
+    ],
+    "v": [
+     3000000,
+     5000000,
+     7000000,
+     9000000,
+     11000000
+    ]
+   },
+   {
+    "r": [
+     "4.2.6 Hệ thống quản lý kế toán NXT kho chuỗi nhà hàng",
+     "4.2.6 Inventory accounting for restaurant chains"
+    ],
+    "v": [
+     3000000,
+     5500000,
+     7500000,
+     9500000,
+     11500000
+    ]
+   },
+   {
+    "r": [
+     "4.2.7 Hợp nhất thông tin báo cáo TCKT định kỳ",
+     "4.2.7 Consolidation of periodic financial reports"
+    ],
+    "v": [
+     3000000,
+     5500000,
+     7500000,
+     9500000,
+     11500000
+    ]
+   },
+   {
+    "g": [
+     "4.3 Set up hệ thống QLTC trong công ty xây dựng",
+     "4.3 Financial management set-up – construction company"
+    ],
+    "v": [
+     42000000,
+     53000000,
+     83000000,
+     104000000,
+     126000000
+    ]
+   },
+   {
+    "r": [
+     "4.3.1 Vận hành vốn lưu động",
+     "4.3.1 Working-capital operations"
+    ],
+    "v": [
+     3000000,
+     6000000,
+     9000000,
+     12000000,
+     15000000
+    ]
+   },
+   {
+    "r": [
+     "4.3.2 Tổ chức Nhân sự TCKT (có hướng dẫn trực tiếp)",
+     "4.3.2 Finance & accounting staffing (with on-site guidance)"
+    ],
+    "v": [
+     3000000,
+     6000000,
+     9000000,
+     12000000,
+     15000000
+    ]
+   },
+   {
+    "r": [
+     "4.3.3 Phương tiện quản lý TCKT",
+     "4.3.3 Finance & accounting management tools"
+    ],
+    "v": [
+     6000000,
+     7000000,
+     10000000,
+     13000000,
+     18000000
+    ]
+   },
+   {
+    "r": [
+     "4.3.4 Hệ thống thông tin tài chính kế toán",
+     "4.3.4 Financial accounting information system"
+    ],
+    "v": [
+     6000000,
+     7000000,
+     10000000,
+     13000000,
+     18000000
+    ]
+   },
+   {
+    "r": [
+     "4.3.5 Kế toán dự toán, nghiệm thu công trình XD",
+     "4.3.5 Estimate and acceptance accounting for construction works"
+    ],
+    "v": [
+     8000000,
+     9000000,
+     15000000,
+     18000000,
+     20000000
+    ]
+   },
+   {
+    "r": [
+     "4.3.6 Kế toán tập hợp chi phí giá thành công trình XD",
+     "4.3.6 Construction cost accumulation accounting"
+    ],
+    "v": [
+     8000000,
+     9000000,
+     15000000,
+     18000000,
+     20000000
+    ]
+   },
+   {
+    "r": [
+     "4.3.7 Hợp nhất thông tin báo cáo TCKT định kỳ",
+     "4.3.7 Consolidation of periodic financial reports"
+    ],
+    "v": [
+     8000000,
+     9000000,
+     15000000,
+     18000000,
+     20000000
+    ]
+   },
+   {
+    "g": [
+     "4.4 Set up hệ thống QLTC trong sản xuất hàng hóa",
+     "4.4 Financial management set-up – manufacturing"
+    ],
+    "v": [
+     49000000,
+     59000000,
+     93000000,
+     118000000,
+     138000000
+    ]
+   },
+   {
+    "r": [
+     "4.4.1 Vận hành vốn lưu động",
+     "4.4.1 Working-capital operations"
+    ],
+    "v": [
+     5000000,
+     8000000,
+     12000000,
+     16000000,
+     18000000
+    ]
+   },
+   {
+    "r": [
+     "4.4.2 Tổ chức Nhân sự TCKT (có hướng dẫn trực tiếp)",
+     "4.4.2 Finance & accounting staffing (with on-site guidance)"
+    ],
+    "v": [
+     6000000,
+     8000000,
+     12000000,
+     16000000,
+     18000000
+    ]
+   },
+   {
+    "r": [
+     "4.4.3 Phương tiện quản lý TCKT",
+     "4.4.3 Finance & accounting management tools"
+    ],
+    "v": [
+     6000000,
+     8000000,
+     12000000,
+     16000000,
+     18000000
+    ]
+   },
+   {
+    "r": [
+     "4.4.4 Hệ thống thông tin tài chính kế toán",
+     "4.4.4 Financial accounting information system"
+    ],
+    "v": [
+     8000000,
+     8000000,
+     12000000,
+     16000000,
+     18000000
+    ]
+   },
+   {
+    "r": [
+     "4.4.5 Hệ thống quản lý kế toán giá thành SX",
+     "4.4.5 Production cost accounting system"
+    ],
+    "v": [
+     8000000,
+     9000000,
+     15000000,
+     18000000,
+     22000000
+    ]
+   },
+   {
+    "r": [
+     "4.4.6 Hệ thống quản lý kế toán NXT kho NM SX",
+     "4.4.6 Factory inventory accounting system"
+    ],
+    "v": [
+     8000000,
+     9000000,
+     15000000,
+     18000000,
+     22000000
+    ]
+   },
+   {
+    "r": [
+     "4.4.7 Hợp nhất thông tin báo cáo TCKT định kỳ",
+     "4.4.7 Consolidation of periodic financial reports"
+    ],
+    "v": [
+     8000000,
+     9000000,
+     15000000,
+     18000000,
+     22000000
+    ]
+   }
+  ]
+ },
+ "thanh-lap-cty-von-trong-nuoc-1.png": {
+  "kind": "list",
+  "title": [
+   "Thành lập và thay đổi doanh nghiệp",
+   "Company formation and changes"
+  ],
+  "rows": [
+   {
+    "r": [
+     "Thủ tục thành lập doanh nghiệp; thủ tục khắc dấu và đăng ký sử dụng con dấu.",
+     "Company formation; seal engraving and seal registration."
+    ],
+    "d": [
+     "05 ngày",
+     "5 days"
+    ],
+    "f": [
+     "2.000.000",
+     "2,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Khai thuế ban đầu tại CQ Thuế quản lý trực tiếp; đăng ký nộp thuế điện tử",
+     "Initial tax registration with the managing tax office; e-tax registration"
+    ],
+    "d": [
+     "03 đến 05 ngày",
+     "3–5 days"
+    ],
+    "f": [
+     "600.000",
+     "600,000"
+    ]
+   },
+   {
+    "r": [
+     "Thủ tục xác nhận đủ điều kiện sử dụng hóa đơn; đặt in/mua, phát hành hóa đơn",
+     "Invoice eligibility confirmation; ordering/purchasing and issuing invoices"
+    ],
+    "d": [
+     "10 ngày",
+     "10 days"
+    ],
+    "f": [
+     "600.000",
+     "600,000"
+    ]
+   },
+   {
+    "r": [
+     "Lập sổ thành viên, sổ cổ đông, giấy chứng nhận góp vốn, thông báo góp vốn",
+     "Members/shareholders register, capital contribution certificates and notices"
+    ],
+    "d": [
+     "01 ngày",
+     "1 day"
+    ],
+    "f": [
+     "Miễn phí",
+     "Free"
+    ]
+   },
+   {
+    "r": [
+     "Thành lập Chi nhánh, Văn phòng đại diện, Địa điểm kinh doanh tại Tp. Hồ Chí Minh.",
+     "Branch, representative office or business location in Ho Chi Minh City"
+    ],
+    "d": [
+     "03 đến 05 ngày",
+     "3–5 days"
+    ],
+    "f": [
+     "1.000.000",
+     "1,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Thành lập chi nhánh, văn phòng đại diện tại các tỉnh, thành phố khác",
+     "Branch or representative office in other provinces/cities"
+    ],
+    "d": [
+     "07 đến 10 ngày",
+     "7–10 days"
+    ],
+    "f": [
+     "Từ 3.000.000",
+     "From 3,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Thay đổi nội dung đăng ký doanh nghiệp: ngành nghề, vốn, trụ sở, thành viên/cổ đông, tên doanh nghiệp, người đại diện theo pháp luật (thêm 1 nội dung: 300.000; thêm 2 nội dung: 500.000; thêm 3 nội dung trở lên: 700.000)",
+     "Change of registration details: business lines, capital, head office, members/shareholders, company name, legal representative (each extra item: 1 item 300,000; 2 items 500,000; 3+ items 700,000)"
+    ],
+    "d": [
+     "03 đến 05 ngày",
+     "3–5 days"
+    ],
+    "f": [
+     "1.000.000",
+     "1,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Thay đổi nội dung đăng ký doanh nghiệp: Giảm vốn điều lệ",
+     "Change of registration: reduction of charter capital"
+    ],
+    "d": [
+     "03 đến 05 ngày",
+     "3–5 days"
+    ],
+    "f": [
+     "3.000.000",
+     "3,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Chuyển đổi loại hình doanh nghiệp: từ DNTN thành TNHH, chuyển đổi từ Công ty TNHH MTV thành Công ty TNHH hai thành viên trở lên, chuyển đổi từ Công ty CP hoặc từ Công ty TNHH hai thành viên trở lên thành Công ty TNHH MTV…",
+     "Conversion of company type: sole proprietorship to LLC, single-member LLC to multi-member LLC, JSC or multi-member LLC to single-member LLC…"
+    ],
+    "d": [
+     "05 ngày",
+     "5 days"
+    ],
+    "f": [
+     "Từ 1.500.000",
+     "From 1,500,000"
+    ]
+   },
+   {
+    "r": [
+     "Khắc dấu và đăng ký mẫu dấu mới",
+     "New seal engraving and registration"
+    ],
+    "d": [
+     "01 ngày",
+     "1 day"
+    ],
+    "f": [
+     "700.000",
+     "700,000"
+    ]
+   },
+   {
+    "r": [
+     "Bán doanh nghiệp",
+     "Sale of a business"
+    ],
+    "d": [
+     "05 ngày",
+     "5 days"
+    ],
+    "f": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ]
+   },
+   {
+    "r": [
+     "Tạm ngưng hoạt động",
+     "Temporary suspension of operations"
+    ],
+    "d": [
+     "03 ngày",
+     "3 days"
+    ],
+    "f": [
+     "1.000.000",
+     "1,000,000"
+    ]
+   }
+  ]
+ },
+ "thanh-lap-cty-von-trong-nuoc-2.png": {
+  "kind": "list",
+  "start": 13,
+  "title": [
+   "Giải thể và dịch vụ hỗ trợ",
+   "Dissolution and support services"
+  ],
+  "rows": [
+   {
+    "r": [
+     "Giải thể doanh nghiệp chưa sử dụng hóa đơn",
+     "Dissolution of a company that has not used invoices"
+    ],
+    "d": [
+     "25 đến 30 ngày",
+     "25–30 days"
+    ],
+    "f": [
+     "Từ 3.000.000",
+     "From 3,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Giải thể doanh nghiệp đã sử dụng hóa đơn",
+     "Dissolution of a company that has used invoices"
+    ],
+    "d": [
+     "25 đến 30 ngày",
+     "25–30 days"
+    ],
+    "f": [
+     "Từ 3.500.000",
+     "From 3,500,000"
+    ]
+   },
+   {
+    "r": [
+     "Giải thể Chi nhánh, Văn phòng đại diện",
+     "Dissolution of a branch or representative office"
+    ],
+    "d": [
+     "25 đến 30 ngày",
+     "25–30 days"
+    ],
+    "f": [
+     "1.500.000",
+     "1,500,000"
+    ]
+   },
+   {
+    "r": [
+     "Làm Bảng tên Công ty tùy kích thước yêu cầu",
+     "Company signboard, size on request"
+    ],
+    "d": [
+     "03 đến 05 ngày",
+     "3–5 days"
+    ],
+    "f": [
+     "Từ 500.000 đến 1.500.000",
+     "500,000 – 1,500,000"
+    ]
+   },
+   {
+    "r": [
+     "Thiết kế Logo thương hiệu",
+     "Brand logo design"
+    ],
+    "d": [
+     "01 đến 02 ngày",
+     "1–2 days"
+    ],
+    "f": [
+     "500.000",
+     "500,000"
+    ]
+   },
+   {
+    "r": [
+     "Thiết kế Brochure, catalogue cho Công ty mới thành lập",
+     "Brochure and catalogue design for new companies"
+    ],
+    "d": [
+     "05 đến 20 ngày tùy vào khách hàng",
+     "5–20 days depending on client"
+    ],
+    "f": [
+     "Từ 500.000 đến 1.500.000",
+     "500,000 – 1,500,000"
+    ]
+   },
+   {
+    "r": [
+     "In ấn Brochure, catalogue, giấy tiêu đề, phong thư... lần đầu cho Công ty mới thành lập (số lượng từ 1.000 bản in/lần)",
+     "First print run of brochures, catalogues, letterheads, envelopes… for new companies (from 1,000 copies per run)"
+    ],
+    "d": [
+     "05 đến 10 ngày",
+     "5–10 days"
+    ],
+    "f": [
+     "Từ 500.000 đến 3.000.000",
+     "500,000 – 3,000,000"
+    ]
+   }
+  ]
+ },
+ "dtnn1.png": {
+  "kind": "list",
+  "title": [
+   "Đầu tư nước ngoài",
+   "Foreign investment"
+  ],
+  "rows": [
+   {
+    "r": [
+     "Tư vấn về các hình thức đầu tư, điều kiện đầu tư, ngành nghề kinh doanh và các vấn đề có liên quan",
+     "Advice on investment forms, investment conditions, business lines and related matters"
+    ],
+    "d": [
+     "Trực tiếp khách hàng",
+     "In person"
+    ],
+    "f": [
+     "Miễn phí",
+     "Free"
+    ]
+   },
+   {
+    "r": [
+     "Thành lập doanh nghiệp 100% vốn nước ngoài, liên doanh",
+     "100% foreign-owned or joint-venture company formation"
+    ],
+    "d": [
+     "30 đến 45 ngày",
+     "30–45 days"
+    ],
+    "f": [
+     "Từ 25.000.000",
+     "From 25,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Thay đổi Giấy chứng nhận đầu tư, thay đổi nội dung dự án đầu tư, thay đổi mục tiêu dự án đầu tư…",
+     "Amendment of the Investment Certificate, project content or project objectives…"
+    ],
+    "d": [
+     "20 đến 45 ngày",
+     "20–45 days"
+    ],
+    "f": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ]
+   },
+   {
+    "r": [
+     "Gia hạn Giấy chứng nhận đầu tư",
+     "Extension of the Investment Certificate"
+    ],
+    "d": [
+     "20 đến 30 ngày",
+     "20–30 days"
+    ],
+    "f": [
+     "Từ 15.000.000",
+     "From 15,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Xin Giấy phép kinh doanh hoạt động mua bán hàng hóa ở Sở Công Thương",
+     "Trading licence for goods trading activities from the Department of Industry and Trade"
+    ],
+    "d": [
+     "30 đến 45 ngày",
+     "30–45 days"
+    ],
+    "f": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ]
+   }
+  ]
+ },
+ "vp-dai-dien-thuong-nhan-nuoc-ngoai.png": {
+  "kind": "list",
+  "title": [
+   "Văn phòng đại diện, thương nhân nước ngoài",
+   "Representative offices of foreign traders"
+  ],
+  "rows": [
+   {
+    "r": [
+     "Thành lập Văn phòng đại diện.",
+     "Establishment of a representative office"
+    ],
+    "d": [
+     "15 đến 20 ngày",
+     "15–20 days"
+    ],
+    "f": [
+     "20.000.000",
+     "20,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Xin cấp MST cho Trưởng Đại diện và kê khai thuế VPĐD",
+     "Tax code for the chief representative and tax filing for the office"
+    ],
+    "d": [
+     "10 đến 15 ngày",
+     "10–15 days"
+    ],
+    "f": [
+     "3.000.000",
+     "3,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Thay đổi Trưởng đại diện",
+     "Change of chief representative"
+    ],
+    "d": [
+     "10 đến 15 ngày",
+     "10–15 days"
+    ],
+    "f": [
+     "8.000.000",
+     "8,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Thay đổi địa chỉ trụ sở VPĐD",
+     "Change of office address"
+    ],
+    "d": [
+     "10 đến 15 ngày",
+     "10–15 days"
+    ],
+    "f": [
+     "6.000.000",
+     "6,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Gia hạn giấy phép hoạt động VPĐD",
+     "Extension of the office operating licence"
+    ],
+    "d": [
+     "15 đến 20 ngày",
+     "15–20 days"
+    ],
+    "f": [
+     "15.000.000",
+     "15,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Chấm dứt hoạt động VPĐD (không bao gồm quyết toán thuế TNCN của Trưởng đại diện và các nhân viên làm việc tại Văn phòng đại diện)",
+     "Closure of the representative office (excluding PIT finalisation for the chief representative and staff)"
+    ],
+    "d": [
+     "30 đến 45 ngày",
+     "30–45 days"
+    ],
+    "f": [
+     "Từ 10.000.000",
+     "From 10,000,000"
+    ]
+   }
+  ]
+ },
+ "so-huu-tri-tue.png": {
+  "kind": "list",
+  "title": [
+   "Đăng ký sở hữu trí tuệ, nhãn hiệu, sáng chế",
+   "Intellectual property, trademark and patent registration"
+  ],
+  "rows": [
+   {
+    "r": [
+     "Đăng ký bảo hộ nhãn hiệu",
+     "Trademark registration"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Từ 2.500.000",
+     "From 2,500,000"
+    ]
+   },
+   {
+    "r": [
+     "Đăng ký quyền tác giả",
+     "Copyright registration"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Từ 3.000.000",
+     "From 3,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Cấp giấy phép phê duyệt nội dung bản ghi âm, ghi hình ca múa nhạc, sân khấu",
+     "Content approval licence for music, dance and stage recordings"
+    ],
+    "d": [
+     "05 đến 07 ngày",
+     "5–7 days"
+    ],
+    "f": [
+     "5.000.000",
+     "5,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Cấp nhãn kiểm soát bản ghi âm, ghi hình ca múa nhạc, sân khấu",
+     "Control labels for music, dance and stage recordings"
+    ],
+    "d": [
+     "05 đến 07 ngày",
+     "5–7 days"
+    ],
+    "f": [
+     "5.000.000",
+     "5,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Đăng ký bảo hộ bản quyền phần mềm; Đăng ký bảo hộ sáng chế, giải pháp hữu ích",
+     "Software copyright registration; patent and utility solution registration"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Từ 4.000.000",
+     "From 4,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Thiết kế logo + bộ nhận diện thương hiệu",
+     "Logo and brand identity design"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Từ 4.000.000",
+     "From 4,000,000"
+    ]
+   }
+  ]
+ },
+ "khai-bao-lao-dong.png": {
+  "kind": "list",
+  "title": [
+   "Đăng ký khai báo lao động, bảo hiểm xã hội lần đầu",
+   "Initial labour and social insurance registration"
+  ],
+  "rows": [
+   {
+    "r": [
+     "Tư vấn các vấn đề liên quan đến lao động – bảo hiểm",
+     "Advice on labour and insurance matters"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Miễn phí",
+     "Free"
+    ]
+   },
+   {
+    "r": [
+     "Đăng ký lao động, bảo hiểm lần đầu",
+     "Initial labour and insurance registration"
+    ],
+    "d": [
+     "25 đến 30 ngày",
+     "25–30 days"
+    ],
+    "f": [
+     "Từ 3.500.000",
+     "From 3,500,000"
+    ]
+   },
+   {
+    "r": [
+     "Dịch vụ lao động – Bảo hiểm hàng tháng (báo tăng, giảm lao động, đối chiếu số liệu bảo hiểm, gia hạn thẻ bảo hiểm, chốt sổ bảo hiểm, thực hiện các chế độ bảo hiểm cho người lao động…)",
+     "Monthly labour and insurance service (reporting headcount changes, reconciling insurance data, renewing cards, closing insurance books, processing employee benefits…)"
+    ],
+    "d": [
+     "Phí dịch vụ của 01 tháng đầu",
+     "Fee for the first month"
+    ],
+    "f": [
+     "100.000 đ/lao động",
+     "VND 100,000/employee"
+    ]
+   }
+  ]
+ },
+ "ma-vach.png": {
+  "kind": "list",
+  "nodays": true,
+  "title": [
+   "Đăng ký mã số, mã vạch, đăng ký, quảng cáo",
+   "Barcode, product registration and advertising"
+  ],
+  "rows": [
+   {
+    "r": [
+     "Đăng ký mã số mã vạch",
+     "Barcode registration"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Từ 1.500.000",
+     "From 1,500,000"
+    ]
+   },
+   {
+    "r": [
+     "Công bố tiêu chuẩn chất lượng sản phẩm",
+     "Product quality standard declaration"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Từ 5.000.000",
+     "From 5,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Công bố thực phẩm chức năng nhập khẩu",
+     "Declaration of imported functional foods"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Tùy theo hồ sơ",
+     "Depends on dossier"
+    ]
+   },
+   {
+    "r": [
+     "Công bố thực phẩm chức năng sản xuất trong nước",
+     "Declaration of domestically produced functional foods"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Tùy theo hồ sơ",
+     "Depends on dossier"
+    ]
+   },
+   {
+    "r": [
+     "Công bố thực phẩm thường sản xuất trong nước",
+     "Declaration of domestically produced ordinary foods"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Tùy theo hồ sơ",
+     "Depends on dossier"
+    ]
+   },
+   {
+    "r": [
+     "Giấy phép quảng cáo mỹ phẩm, thực phẩm chức năng…",
+     "Advertising licences for cosmetics, functional foods…"
+    ],
+    "d": [
+     "",
+     ""
+    ],
+    "f": [
+     "Tùy theo hồ sơ",
+     "Depends on dossier"
+    ]
+   }
+  ]
+ },
+ "giay-phep-ng-nuoc-ngoai.png": {
+  "kind": "list",
+  "title": [
+   "Các thủ tục về giấy phép cho người nước ngoài",
+   "Permits for foreigners"
+  ],
+  "rows": [
+   {
+    "r": [
+     "Xin cấp mới, cấp lại giấy phép lao động",
+     "New or renewed work permit"
+    ],
+    "d": [
+     "30 đến 45 ngày",
+     "30–45 days"
+    ],
+    "f": [
+     "5.000.000",
+     "5,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Xin cấp phiếu lý lịch tư pháp",
+     "Criminal record certificate"
+    ],
+    "d": [
+     "30 đến 45 ngày",
+     "30–45 days"
+    ],
+    "f": [
+     "2.000.000",
+     "2,000,000"
+    ]
+   },
+   {
+    "r": [
+     "Cấp, gia hạn thẻ tạm trú",
+     "Temporary residence card – issue or extension"
+    ],
+    "d": [
+     "05 đến 07 ngày",
+     "5–7 days"
+    ],
+    "f": [
+     "2.500.000",
+     "2,500,000"
+    ]
+   },
+   {
+    "r": [
+     "Xin, gia hạn VISA",
+     "Visa application or extension"
+    ],
+    "d": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ],
+    "f": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ]
+   },
+   {
+    "r": [
+     "Kết hôn với công dân Việt Nam",
+     "Marriage to a Vietnamese citizen"
+    ],
+    "d": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ],
+    "f": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ]
+   },
+   {
+    "r": [
+     "Mua và sở hữu nhà tại Việt Nam",
+     "Buying and owning a home in Vietnam"
+    ],
+    "d": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ],
+    "f": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ]
+   },
+   {
+    "r": [
+     "Nhập quốc tịch Việt Nam",
+     "Vietnamese naturalisation"
+    ],
+    "d": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ],
+    "f": [
+     "Tùy hồ sơ",
+     "Depends on dossier"
+    ]
+   }
+  ]
+ }
+}

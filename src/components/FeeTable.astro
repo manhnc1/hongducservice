@@ -1,0 +1,51 @@
+---
+import bp from '../data/bieu-phi.json';
+import { asset, type Lang } from '../i18n';
+interface Props { src: string; lang: Lang }
+const { src, lang } = Astro.props;
+const T: any = (bp as any)[src];
+const i = lang === 'vi' ? 0 : 1;
+const money = (n: number | null) => (n === null ? '–' : n.toLocaleString(lang === 'vi' ? 'vi-VN' : 'en-US'));
+const L = (a: string, b: string) => (lang === 'vi' ? a : b);
+---
+{T ? (
+  <figure class="ft">
+    <figcaption class="ft-cap"><span>{T.title[i]}</span><span class="ft-unit">{L('Đơn vị: đồng', 'Unit: VND')}</span></figcaption>
+    <div class="ft-scroll">
+    {T.kind === 'tier' ? (
+      <table class="t ft-t ft-tier">
+        <thead><tr><th style="width:36%">{L('Dịch vụ', 'Service')}</th>{T.cols.slice(0, 5).map((c: string[]) => <th class="num">{c[i]}</th>)}</tr></thead>
+        <tbody>{T.rows.map((r: any, k: number) => r.g ? (
+          <tr class="ft-g"><th>{r.g[i]}</th>{r.v ? r.v.map((v: number) => <td class="num">{money(v)}</td>) : <td colspan="5"></td>}</tr>
+        ) : (
+          <tr><th>{r.r[i]}</th>{r.v.map((v: number | null) => <td class="num">{money(v)}</td>)}</tr>
+        ))}</tbody>
+      </table>
+    ) : (
+      <table class="t ft-t" style="min-width:640px">
+        <thead><tr><th style="width:56px">{L('STT', 'No.')}</th><th>{L('Nội dung', 'Service')}</th>{!T.nodays && <th style="width:170px">{L('Ngày làm việc', 'Working days')}</th>}<th class="num" style="width:190px">{L('Phí (đồng)', 'Fee (VND)')}</th></tr></thead>
+        <tbody>{T.rows.map((r: any, k: number) => (
+          <tr><td style="color:var(--brass);font-family:var(--serif)">{(T.start ?? 1) + k}.</td><th>{r.r[i]}</th>{!T.nodays && <td>{r.d[i]}</td>}<td class="num fee" style="font-size:16px">{r.f[i]}</td></tr>
+        ))}</tbody>
+      </table>
+    )}
+    </div>
+    {T.kind === 'tier' && <p class="ft-note">{T.cols[5][i]}: {T.last[i]}.</p>}
+    <details class="ft-orig"><summary>{L('Xem ảnh bảng giá gốc', 'View original fee table (Vietnamese)')}</summary><a href={asset(`images/trang-cu/${src}`)} data-lb><img src={asset(`images/trang-cu/${src}`)} alt={T.title[0]} loading="lazy"></a></details>
+  </figure>
+) : (
+  <figure class="bieuphi"><a href={asset(`images/trang-cu/${src}`)} data-lb><img src={asset(`images/trang-cu/${src}`)} alt="" loading="lazy"></a></figure>
+)}
+<style>
+.ft{margin:8px 0 18px;border-top:2px solid var(--ink)}
+.ft-cap{display:flex;justify-content:space-between;gap:16px;padding:14px 0;font-family:var(--serif);font-size:20px;color:var(--ink)}
+.ft-unit{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);align-self:center}
+.ft-scroll{overflow-x:auto}
+.ft-t{font-size:14.5px}.ft-t th,.ft-t td{padding:12px 12px}
+.ft-tier{min-width:640px;font-size:13.5px}.ft-tier tbody th{min-width:210px}.ft-tier thead th{white-space:normal;letter-spacing:.04em;font-size:11px}.ft-tier th,.ft-tier td{padding:11px 8px}
+.ft-t tbody th{font-weight:400}
+.ft-g th,.ft-g td{background:var(--ivory);font-weight:600!important;color:var(--ink)}
+.ft-last{font-size:12.5px;color:var(--muted);text-align:center;vertical-align:middle!important;width:92px;background:#fff!important;border-left:1px solid var(--line2)}
+.ft-note{font-size:13.5px;color:var(--muted);margin-top:10px}
+.ft-orig{margin-top:10px;font-size:13px;color:var(--muted)}.ft-orig summary{cursor:pointer;padding:6px 0}.ft-orig img{margin-top:8px;border:1px solid var(--line)}
+</style>
