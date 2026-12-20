@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import { congTy, tel, zaloUrl } from '../data/site';
+import { t, href, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const vi = lang === 'vi';
+const L = (a: string, b: string) => (vi ? a : b);
+const map = 'https://www.google.com/maps?q=' + encodeURIComponent('Diamond Plaza, 34 Lê Duẩn, Thành phố Hồ Chí Minh') + '&output=embed';
+---
+<Base lang={lang} path="lien-he" title={`${t(lang, 'contact')} | Hồng Đức`} description={`${t(lang, 'addressFull')}. Hotline ${congTy.hotline.join(' - ')}.`}>
+<section class="hero"><div class="hero-grid"></div><div class="wrap page-hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href={href(lang)}>{t(lang, 'home')}</a><span>/</span><span aria-current="page">{t(lang, 'contact')}</span></nav>
+  <h1>{L('Liên hệ với chúng tôi', 'Contact us')}</h1>
+  <p class="lead">{L('Xin vui lòng điền các yêu cầu vào form dưới đây và gửi cho chúng tôi. Chúng tôi sẽ trả lời bạn ngay sau khi nhận được. Xin chân thành cảm ơn!', 'Please fill in your request below and send it to us. We will reply as soon as we receive it. Thank you!')}</p>
+</div></section>
+<div class="wrap sec"><div class="grid g2" style="gap:80px;align-items:start">
+  <div style="display:flex;flex-direction:column;gap:30px">
+    <div><span class="kicker">{L('Thông tin của chúng tôi', 'Our details')}</span><h2 class="h2" style="font-size:30px">{t(lang, 'companyName')}</h2></div>
+    <dl class="info">
+      <div><dt>{t(lang, 'address')}</dt><dd>{t(lang, 'addressFull')}</dd></div>
+      <div><dt>{t(lang, 'phone')}</dt><dd>{congTy.hotline.map((h, i) => <>{i > 0 && ' · '}<a href={tel(h)}>{h}</a></>)}</dd></div>
+      <div><dt>Zalo</dt><dd>{congTy.zalo.map((h, i) => <>{i > 0 && ' · '}<a href={zaloUrl(h)} target="_blank" rel="noopener">{h}</a></>)}</dd></div>
+      <div><dt>Email</dt><dd><a href={`mailto:${congTy.email}`}>{congTy.email}</a></dd></div>
+      <div><dt>Website</dt><dd>{congTy.website}</dd></div>
+    </dl>
+    <iframe src={map} title="Diamond Plaza, 34 Lê Duẩn" loading="lazy" style="border:1px solid var(--line);width:100%;height:300px;filter:grayscale(.3)" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+  <form id="f" class="box" style="padding:44px;display:flex;flex-direction:column;gap:26px;background:var(--ivory);border-color:var(--ivory)">
+    <h2 class="serif" style="font-size:30px">{L('Gửi yêu cầu tư vấn', 'Send an enquiry')}</h2>
+    <label class="field">{L('Họ và tên', 'Full name')} *<input name="ten" required autocomplete="name"></label>
+    <div class="grid g2" style="gap:26px">
+      <label class="field">E-mail<input name="email" type="email" autocomplete="email"></label>
+      <label class="field">{L('Số điện thoại', 'Phone number')} *<input name="sdt" type="tel" required autocomplete="tel"></label>
+    </div>
+    <label class="field">{L('Nội dung', 'Message')} *<textarea name="nd" rows="5" required></textarea></label>
+    <button class="btn btn-ink" type="submit" style="align-self:flex-start;padding:16px 30px">{L('Gửi yêu cầu', 'Send')} →</button>
+    <p style="font-size:13px;color:var(--muted)">{L(`Nút "Gửi yêu cầu" mở ứng dụng email của bạn với nội dung đã điền, gửi tới ${congTy.email}.`, `"Send" opens your email app with the details filled in, addressed to ${congTy.email}.`)}</p>
+  </form>
+</div></div>
+<style>
+.info{margin:0;display:flex;flex-direction:column}
+.info div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.info dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;padding-top:3px}.info dd{margin:0}
+</style>
+<script>
+  const f = document.getElementById('f') as HTMLFormElement;
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const d = new FormData(f);
+    const body = `Họ và tên / Name: ${d.get('ten')}\nEmail: ${d.get('email')}\nSĐT / Phone: ${d.get('sdt')}\n\n${d.get('nd')}`;
+    location.href = `mailto:dichvuhongduc99@gmail.com?subject=${encodeURIComponent('Website – ' + d.get('ten'))}&body=${encodeURIComponent(body)}`;
+  });
+</script>
+</Base>

@@ -1,0 +1,140 @@
+---
+import Base from '../layouts/Base.astro';
+import { congTy, tel, zaloUrl, menu, baiViet } from '../data/site';
+import { byPath, ten, txt } from '../data/trang';
+import { href, asset, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const vi = lang === 'vi';
+const L = (a: string, b: string) => (vi ? a : b);
+// Biểu phí: nguyên văn trang "Giới thiệu › Tài chính doanh nghiệp" của web cũ
+const phi: [string, string, string, string][] = [
+  ['Dịch vụ kế toán thuế trọn gói', 'Tax accounting package', 'Từ 500.000 đ đến 10.000.000 đ/tháng', 'From VND 500,000 to 10,000,000/month'],
+  ['Dịch vụ kế toán trưởng', 'Chief accountant service', 'Từ 5.000.000 đ đến 30.000.000 đ/tháng', 'From VND 5,000,000 to 30,000,000/month'],
+  ['Set up quản lý tài chính kế toán', 'Financial accounting management set-up', 'Từ 15.000.000 đ đến 70.000.000 đ/hợp đồng (03 tháng)', 'From VND 15,000,000 to 70,000,000/contract (03 months)'],
+  ['Hoàn tất hồ sơ tài chính, vay vốn lưu động gấp', 'Financial dossiers & urgent working-capital loans', 'Từ 10.000.000 đ đến 50.000.000 đ/hợp đồng', 'From VND 10,000,000 to 50,000,000/contract'],
+  ['Thành lập công ty lần đầu', 'Initial company formation', '2.500.000 đ, gồm hồ sơ và con dấu', 'VND 2,500,000 incl. dossier and seal'],
+  ['Thay đổi loại hình, vốn điều lệ, thành viên, cổ đông', 'Change of type, charter capital, members, shareholders', 'Từ 1.500.000 đ tùy hồ sơ', 'From VND 1,500,000 depending on dossier'],
+];
+const moTa: Record<string, [string, string]> = {
+  'ke-toan-tai-chinh': ['Kế toán thuế, kế toán trưởng, kiểm toán, tư vấn thuế, tín dụng doanh nghiệp và thiết lập hệ thống tài chính.', 'Tax accounting, chief accountant, audit, tax consulting, corporate credit and financial system set-up.'],
+  'dich-vu-doanh-nghiep': ['Thành lập công ty vốn trong nước, vốn nước ngoài và các dịch vụ liên quan công ty, người đại diện nước ngoài.', 'Domestic and foreign-invested company formation, plus services for companies and foreign representatives.'],
+  'dai-ly-lien-ket': ['Đại lý chính thức phân phối phần mềm MISA: AMIS, SME.NET, meInvoice, Inbot, eSign, BHXH và thuế TNCN.', 'Official MISA distributor: AMIS, SME.NET, meInvoice, Inbot, eSign, social insurance and PIT software.'],
+};
+const steps: [string, string, string, string][] = [
+  ['Nhận chứng từ', 'Collect documents', 'Nhận chứng từ, hóa đơn tại công ty khách hàng trước hạn báo cáo ít nhất 01 ngày.', 'We collect vouchers and invoices at your office at least 01 day before each deadline.'],
+  ['Lập báo cáo', 'Prepare reports', 'Lập tờ khai GTGT tháng/quý, thống kê hóa đơn mua vào, bán ra, báo cáo sử dụng hóa đơn.', 'Monthly/quarterly VAT returns, purchase and sales invoice listings, invoice usage reports.'],
+  ['Nộp điện tử', 'File electronically', 'Gửi tờ khai, báo cáo thuế qua mạng đến cơ quan thuế; thực hiện nộp thuế (nếu có).', 'Returns and reports are filed online with the tax authority; taxes paid where due.'],
+  ['Giải trình', 'Explain & support', 'Thông báo số liệu cho công ty và giải trình báo cáo thuế thay công ty khi có yêu cầu.', 'We report the figures to you and explain tax reports to the authority on your behalf.'],
+];
+const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
+const svcIcon = ['ke-toan-tai-chinh', 'dich-vu-doanh-nghiep', 'dai-ly-lien-ket'];
+---
+<Base lang={lang} title={L('Hồng Đức – Tư vấn đại lý thuế, kế toán tài chính, thành lập doanh nghiệp', 'Hong Duc – Tax agent, accounting and company formation in Ho Chi Minh City')} description={L('Công ty TNHH TMDV Tư vấn Đại lý thuế Hồng Đức: kế toán thuế, kế toán trưởng, kiểm toán, tư vấn thuế, thành lập doanh nghiệp. Diamond Plaza, 34 Lê Duẩn, TP.HCM.', 'Hong Duc Tax Agent: tax accounting, chief accountant, audit, tax consulting and company formation. Diamond Plaza, 34 Le Duan, Ho Chi Minh City.')}>
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="wrap" style="padding-top:96px;padding-bottom:0">
+    <div class="hero-main">
+      <div>
+        <span class="kicker">{L('Đại lý thuế · Từ 2018', 'Tax agent · Since 2018')}</span>
+        <h1 style="font-size:clamp(40px,5.6vw,76px);line-height:1.04;margin-top:26px">{vi ? <>Kế toán, thuế và<br><em style="color:var(--brass2)">pháp lý doanh nghiệp</em></> : <>Accounting, tax and<br><em style="color:var(--brass2)">corporate legal services</em></>}</h1>
+        <p class="lead" style="color:#AFC0D2;margin-top:26px">{L('Hồng Đức đồng hành cùng doanh nghiệp từ khi thành lập: báo cáo thuế định kỳ, kế toán trưởng, kiểm toán, tư vấn thuế, hồ sơ vay vốn và thiết lập hệ thống tài chính.', 'Hong Duc supports businesses from day one: periodic tax reporting, chief accountant, audit, tax consulting, loan dossiers and financial system set-up.')}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px">
+          <a class="btn btn-gold" href={tel(congTy.hotline[0])}>{L('Gọi', 'Call')} {congTy.hotline[0]}</a>
+          <a class="btn btn-line" href={href(lang, 'ke-toan-tai-chinh')}>{L('Khám phá dịch vụ', 'Explore services')} →</a>
+        </div>
+      </div>
+      <div class="ledger rv">
+        <div class="ledger-h"><span>{L('Phí dịch vụ tham khảo', 'Indicative fees')}</span><span class="dot"></span></div>
+        {phi.slice(0, 4).map(([a, b, c, d]) => <div class="ledger-r"><span>{vi ? a : b}</span><strong>{vi ? c : d}</strong></div>)}
+        <a href={href(lang, 'bang-gia')} class="ledger-f">{L('Bảng giá 2026–2027', 'Pricing 2026–2027')} →</a>
+      </div>
+    </div>
+    <div class="stats" style="margin-top:88px">
+      <div class="stat"><b>2018</b><span>{L('Năm thành lập', 'Year founded')}</span></div>
+      <div class="stat"><b>9</b><span>{L('Dịch vụ kế toán & pháp lý', 'Accounting & legal services')}</span></div>
+      <div class="stat"><b>6</b><span>{L('Dòng phần mềm MISA phân phối', 'MISA software lines')}</span></div>
+      <div class="stat"><b>MISA</b><span>{L('Đại lý chính thức', 'Official partner')}</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head rv">
+    <div><span class="kicker">{L('Dịch vụ', 'Services')}</span><h2 class="h2">{L('Ba lĩnh vực, một đầu mối', 'Three practices, one point of contact')}</h2></div>
+    <p class="lead">{L('Từ sổ sách hằng tháng đến hồ sơ thành lập và phần mềm quản lý, doanh nghiệp làm việc với một đội ngũ duy nhất.', 'From monthly books to company formation and management software, you work with a single team.')}</p>
+  </div>
+  <div class="svc-list">
+    {menu.slice(1).map((m, i) => (
+      <a class="svc-row rv" href={href(lang, m.path)}>
+        <span class="no">0{i + 1}</span>
+        <div><h3>{vi ? m.ten : m.en}</h3></div>
+        <div><p>{moTa[m.path][vi ? 0 : 1]}</p><div class="subs">{m.con.slice(0, 6).map((c) => <span class="chip">{cap(ten(byPath[c], lang).replace(/^Dịch vụ /, '').replace(/^Phần mềm /, ''))}</span>)}</div></div>
+        <span class="arrow">→</span>
+      </a>
+    ))}
+  </div>
+</div></section>
+
+<section class="sec sec-ivory"><div class="wrap">
+  <div class="sec-head rv">
+    <div><span class="kicker">{L('Quy trình kế toán thuế', 'Tax accounting workflow')}</span><h2 class="h2">{L('Mỗi kỳ báo cáo, bốn bước rõ ràng', 'Four clear steps every reporting period')}</h2></div>
+    <p class="lead">{L('Hồng Đức nhận chứng từ, lập và nộp báo cáo, rồi giải trình thay doanh nghiệp khi cơ quan thuế yêu cầu.', 'We collect your documents, prepare and file the reports, then explain them to the tax authority when requested.')}</p>
+  </div>
+  <div class="steps rv">
+    {steps.map(([a, b, c, d], i) => <div class="step"><b>0{i + 1}</b><h3>{vi ? a : b}</h3><p>{vi ? c : d}</p></div>)}
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head rv">
+    <div><span class="kicker">{L('Biểu phí', 'Fees')}</span><h2 class="h2">{L('Phí dịch vụ tham khảo', 'Indicative service fees')}</h2></div>
+    <p class="lead">{L('Mức phí công bố trên trang Giới thiệu – Tài chính doanh nghiệp. Báo phí chính thức theo từng trường hợp cụ thể.', 'Fees as published on our Corporate finance page. Final quotes depend on each case.')}</p>
+  </div>
+  <div class="rv" style="overflow-x:auto">
+    <table class="t"><thead><tr><th style="width:52%">{L('Dịch vụ', 'Service')}</th><th>{L('Mức phí', 'Fee')}</th></tr></thead>
+      <tbody>{phi.map(([a, b, c, d]) => <tr><th>{vi ? a : b}</th><td class="fee">{vi ? c : d}</td></tr>)}</tbody></table>
+  </div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px"><a class="btn btn-ink" href={href(lang, 'bang-gia')}>{L('Xem bảng giá chi tiết', 'See full pricing')}</a><a class="btn btn-line-d" href={href(lang, 'gioi-thieu/tong-quan')}>{L('Trang Tài chính doanh nghiệp', 'Corporate finance page')}</a></div>
+</div></section>
+
+<section class="sec sec-ivory"><div class="wrap grid g2" style="gap:72px;align-items:start">
+  <div class="rv">
+    <span class="kicker">{L('Kế toán trưởng', 'Chief accountant')}</span>
+    <h2 class="h2">{L('Một kế toán trưởng đứng tên và chịu trách nhiệm', 'A chief accountant who signs and takes responsibility')}</h2>
+    <div class="prose" style="margin-top:28px">
+      {(vi ? ['Cho công việc set up hệ thống quản lý kế toán;', 'Cho công việc gỡ rối sổ sách thuế và vận hành công việc hiệu quả;', 'Cho các báo cáo thuế định kỳ thường xuyên đúng hạn;', 'Cho các hồ sơ vay tìm nguồn vốn lưu động.'] : ['For setting up the accounting management system;', 'For untangling tax books and running operations efficiently;', 'For regular periodic tax reports filed on time;', 'For loan dossiers to source working capital.']).map((s) => <p class="li">{s}</p>)}
+    </div>
+    <a class="btn btn-ink" style="margin-top:30px" href={href(lang, 'ke-toan-tai-chinh/dich-vu-ke-toan-truong')}>{L('Chi tiết dịch vụ', 'Service details')} →</a>
+  </div>
+  <div class="rv">
+    <span class="kicker">{L('Bài viết mới', 'Latest articles')}</span>
+    <div style="display:flex;flex-direction:column;gap:16px;margin-top:22px">
+      {baiViet.map((b, i) => <a class="card" href={href(lang, b)}><span class="no">{L('Bài', 'Article')} 0{i + 1} · {L('Đầu tư nước ngoài', 'Foreign investment')}</span><h3>{ten(byPath[b], lang)}</h3><p>{txt(byPath[b].blocks.find((k) => k.t === 'p')!, lang)}</p><span class="more">{L('Đọc bài', 'Read article')} →</span></a>)}
+    </div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap grid g2" style="gap:72px;align-items:center">
+  <div class="rv" style="position:relative">
+    <img src={asset('images/trang-cu/8b70986fbb825ddc0493.jpg')} alt={L('Hàng hóa Hồng Đức phân phối', 'Goods distributed by Hong Duc')} loading="lazy" style="width:100%;aspect-ratio:5/4;object-fit:cover">
+    <div style="position:absolute;left:-1px;bottom:-1px;background:var(--brass2);padding:18px 22px;font-family:var(--serif);color:var(--ink);font-size:18px">MEETMORE · NUTTY · Vinamilk</div>
+  </div>
+  <div class="rv">
+    <span class="kicker">{L('Kinh doanh thương mại', 'Trading')}</span>
+    <h2 class="h2">{L('Phân phối hàng hóa tiêu dùng thiết yếu', 'Distribution of essential consumer goods')}</h2>
+    <p class="lead" style="margin-top:20px">{L('Phân phối giá sỉ cho cửa hàng bán lẻ, cơ quan, công ty, nhà hàng, khu du lịch: cafe, trà, hạt dinh dưỡng, sữa trong và ngoài nước. Hàng hóa có đầy đủ hóa đơn GTGT.', 'Wholesale supply to retailers, agencies, companies, restaurants and resorts: coffee, tea, nuts and domestic and imported milk, all with full VAT invoices.')}</p>
+    <a class="btn btn-line-d" style="margin-top:30px" href={href(lang, 'gioi-thieu/kinh-doanh')}>{L('Xem sản phẩm phân phối', 'See our products')} →</a>
+  </div>
+</div></section>
+<style>
+.hero-main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:64px;align-items:center}
+.ledger{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px);padding:28px 30px}
+.ledger-h{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass2);padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.16)}
+.dot{width:8px;height:8px;border-radius:50%;background:#3DD68C;box-shadow:0 0 0 4px rgba(61,214,140,.18)}
+.ledger-r{display:flex;flex-direction:column;gap:4px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.ledger-r span{font-size:14px;color:#AFC0D2}.ledger-r strong{font-family:var(--serif);font-weight:500;color:#fff;font-size:19px}
+.ledger-f{display:inline-block;margin-top:18px;color:var(--brass2);font-weight:600;font-size:14px}
+@media (max-width:1000px){.hero-main{grid-template-columns:1fr;gap:48px}}
+</style>
+</Base>

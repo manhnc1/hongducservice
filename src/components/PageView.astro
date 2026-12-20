@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import { trang, byPath, ten, txt, tomTat, type Trang } from '../data/trang';
+import { congTy, tel, zaloUrl, menu } from '../data/site';
+import { t, href, asset, type Lang } from '../i18n';
+interface Props { path: string; lang: Lang }
+const { path, lang } = Astro.props;
+const p: Trang = byPath[path];
+const img = (f: string) => asset(`images/trang-cu/${f}`);
+const children = trang.filter((x) => x.parent === path);
+const chain: Trang[] = [];
+for (let c = p.parent; c; c = byPath[c]?.parent ?? null) chain.unshift(byPath[c]);
+const group = menu.find((m) => path === m.path || path.startsWith(m.path + '/')) ?? menu.find((m) => m.path === 'dich-vu-doanh-nghiep')!;
+const isDaiLy = path.startsWith('dai-ly-lien-ket');
+const content = p.blocks.filter((b) => b.t !== 'img');
+const photos = p.blocks.filter((b) => b.t === 'img');
+const hasFeeImg = p.blocks.some((b) => b.t === 'bieuphi');
+const title = ten(p, lang);
+const lead = tomTat(p, lang, 1)[0];
+const desc = ((lead ?? title) + (lang === 'vi' ? ' – Hồng Đức, Diamond Plaza, 34 Lê Duẩn, TP.HCM.' : ' – Hong Duc, Diamond Plaza, 34 Le Duan, HCMC.')).slice(0, 160);
+---
+<Base lang={lang} path={path} title={`${title} | Hồng Đức`} description={desc}>
+<section class="hero"><div class="hero-grid"></div><div class="wrap page-hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href={href(lang)}>{t(lang, 'home')}</a>{chain.map((c) => <><span>/</span><a href={href(lang, c.path)}>{ten(c, lang)}</a></>)}<span>/</span><span aria-current="page">{title}</span></nav>
+  <h1>{title}</h1>
+  {children.length > 0 && <p class="lead">{lang === 'vi' ? `${children.length} mục trong lĩnh vực này.` : `${children.length} items in this practice.`}</p>}
+</div></section>
+
+<div class="wrap sec"><div class="layout">
+  <article class="prose">
+    {children.length > 0 && (
+      <div class="grid g2" style="margin-bottom:24px;max-width:none">
+        {children.map((c, i) => (
+          <a class="card" href={href(lang, c.path)}>
+            <span class="no">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{ten(c, lang)}</h3>
+            {tomTat(c, lang, 1).map((s) => <p>{s}</p>)}
+            <span class="more">{t(lang, 'readMore')} →</span>
+          </a>
+        ))}
+      </div>
+    )}
+    {lang === 'en' && hasFeeImg && <p class="em">{t(lang, 'viOnlyNote')}</p>}
+    {content.map((b) =>
+      b.t === 'h' ? <h2>{txt(b, lang)}</h2> :
+      b.t === 'li' ? <p class="li">{txt(b, lang)}</p> :
+      b.t === 'sub' ? <p class="sub">{txt(b, lang)}</p> :
+      b.t === 'note' ? <p class="note">{txt(b, lang)}</p> :
+      b.t === 'bieuphi' ? <figure class="bieuphi"><a href={img(b.src!)} data-lb><img src={img(b.src!)} alt={`${title}`} loading="lazy"></a><figcaption><span>{t(lang, 'feeImg')}</span><span>↗</span></figcaption></figure> :
+      <p class:list={[{ em: b.em }]}>{txt(b, lang)}</p>
+    )}
+    {photos.length > 0 && (
+      <>
+        {!isDaiLy && content.length > 0 && <h2>{t(lang, 'gallery')}</h2>}
+        <div class:list={['gallery', { tall: isDaiLy || photos.length === 1 }]}>
+          {photos.map((b) => <a href={img(b.src!)} data-lb><img src={img(b.src!)} alt={title} loading="lazy"></a>)}
+        </div>
+      </>
+    )}
+  </article>
+  <aside class="aside">
+    <div class="box sidenav">
+      <h3>{t(lang, 'onThisPage')}</h3>
+      <a href={href(lang, group.path)} class:list={[{ on: group.path === path }]}>{lang === 'en' ? group.en : group.ten}</a>
+      {group.con.map((c) => <a href={href(lang, c)} class:list={[{ on: c === path || p.parent === c }]}>{ten(byPath[c], lang)}</a>)}
+    </div>
+    <div class="box box-cta">
+      <h4>{t(lang, 'needAdvice')}</h4>
+      <p style="font-size:14.5px">{t(lang, 'needAdviceText')}</p>
+      <a class="btn btn-gold" href={tel(congTy.hotline[0])}>{t(lang, 'call')} {congTy.hotline[0]}</a>
+      <a class="btn btn-line" href={zaloUrl(congTy.zalo[0])} target="_blank" rel="noopener">Zalo {congTy.zalo[0]}</a>
+      <a class="btn btn-line" href={zaloUrl(congTy.zalo[1])} target="_blank" rel="noopener">Zalo {congTy.zalo[1]}</a>
+      <p style="font-size:13px;margin-top:14px">Email: <a href={`mailto:${congTy.email}`} style="color:#fff">{congTy.email}</a></p>
+    </div>
+  </aside>
+</div></div>
+<div class="lb" id="lb" role="dialog" aria-label="Image"><img alt=""></div>
+<script>
+  const lb = document.getElementById('lb')!;
+  const im = lb.querySelector('img')!;
+  document.querySelectorAll<HTMLAnchorElement>('a[data-lb]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); im.src = a.href; lb.classList.add('open'); }));
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lb.classList.remove('open'); });
+</script>
+</Base>

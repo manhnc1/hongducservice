@@ -32,7 +32,8 @@
       4500000,
       5000000,
       6500000
-     ]
+     ],
+     "tenEn": "Full audit of current reports"
     },
     {
      "ma": "1.1.2",
@@ -43,7 +44,8 @@
       4500000,
       5000000,
       6500000
-     ]
+     ],
+     "tenEn": "Full audit of overdue reports"
     },
     {
      "ma": "1.2.1",
@@ -54,7 +56,8 @@
       5000000,
       6500000,
       7000000
-     ]
+     ],
+     "tenEn": "Audit of current financial statements"
     },
     {
      "ma": "1.2.2",
@@ -65,7 +68,8 @@
       5000000,
       6500000,
       7000000
-     ]
+     ],
+     "tenEn": "Audit of overdue financial statements"
     },
     {
      "ma": "1.3.1",
@@ -76,9 +80,12 @@
       5000000,
       6500000,
       7000000
-     ]
+     ],
+     "tenEn": "Audit review of reports before tax finalisation"
     }
-   ]
+   ],
+   "tenEn": "1. Audit",
+   "moTaEn": "Fee by number of invoices issued, VND."
   },
   {
    "id": "ke-toan-thue",
@@ -95,7 +102,8 @@
       4000000,
       4000000,
       4000000
-     ]
+     ],
+     "tenEn": "Monthly tax report"
     },
     {
      "ma": "2.1.2",
@@ -106,7 +114,8 @@
       4000000,
       4000000,
       4000000
-     ]
+     ],
+     "tenEn": "Quarterly tax report"
     },
     {
      "ma": "2.1.3",
@@ -117,7 +126,8 @@
       5000000,
       6500000,
       7000000
-     ]
+     ],
+     "tenEn": "Year-end tax report (annual financial statements)"
     },
     {
      "ma": "2.2.1",
@@ -128,7 +138,8 @@
       5000000,
       6500000,
       7000000
-     ]
+     ],
+     "tenEn": "Monthly tax report + accounting books"
     },
     {
      "ma": "2.2.2",
@@ -139,7 +150,8 @@
       5000000,
       6500000,
       7000000
-     ]
+     ],
+     "tenEn": "Quarterly tax report + accounting books"
     },
     {
      "ma": "2.2.3",
@@ -150,7 +162,8 @@
       12000000,
       14000000,
       16000000
-     ]
+     ],
+     "tenEn": "Annual financial statements + accounting books"
     },
     {
      "ma": "2.3.1",
@@ -161,7 +174,8 @@
       4000000,
       4000000,
       6500000
-     ]
+     ],
+     "tenEn": "CIT finalisation"
     },
     {
      "ma": "2.3.2",
@@ -172,7 +186,8 @@
       4000000,
       4000000,
       6500000
-     ]
+     ],
+     "tenEn": "PIT finalisation"
     },
     {
      "ma": "2.3.3",
@@ -183,9 +198,12 @@
       4000000,
       4000000,
       6500000
-     ]
+     ],
+     "tenEn": "Other year-end reports"
     }
-   ]
+   ],
+   "tenEn": "2. Accounting – tax and chief accountant",
+   "moTaEn": "Fee per reporting period by number of invoices issued, VND."
   },
   {
    "id": "tu-van-thue",
@@ -202,7 +220,8 @@
       4000000,
       6500000,
       9000000
-     ]
+     ],
+     "tenEn": "Trading, import–export: import/export duty, VAT, CIT, other taxes"
     },
     {
      "ma": "3.2",
@@ -213,7 +232,8 @@
       4000000,
       6500000,
       9000000
-     ]
+     ],
+     "tenEn": "Restaurants and food service: VAT, CIT, other taxes"
     },
     {
      "ma": "3.3",
@@ -224,7 +244,8 @@
       4000000,
       6500000,
       9500000
-     ]
+     ],
+     "tenEn": "Construction: VAT, CIT, other taxes"
     },
     {
      "ma": "3.4",
@@ -235,9 +256,12 @@
       4500000,
       7000000,
       11000000
-     ]
+     ],
+     "tenEn": "Manufacturing: VAT, CIT, other taxes"
     }
-   ]
+   ],
+   "tenEn": "3. Industry tax-balancing advice",
+   "moTaEn": "Fee per tax type, by number of invoices issued, VND. Not applicable when there are no invoices."
   },
   {
    "id": "thiet-lap-he-thong",
@@ -254,7 +278,8 @@
       29000000,
       39000000,
       44000000
-     ]
+     ],
+     "tenEn": "Trading company"
     },
     {
      "ma": "4.2",
@@ -265,7 +290,8 @@
       43500000,
       57500000,
       66500000
-     ]
+     ],
+     "tenEn": "Restaurant and food service company"
     },
     {
      "ma": "4.3",
@@ -276,7 +302,8 @@
       67000000,
       84000000,
       94000000
-     ]
+     ],
+     "tenEn": "Construction company"
     },
     {
      "ma": "4.4",
@@ -287,9 +314,28 @@
       72000000,
       91000000,
       108000000
-     ]
+     ],
+     "tenEn": "Manufacturing company"
     }
-   ]
+   ],
+   "tenEn": "4. Financial and accounting system set-up (package)",
+   "moTaEn": "By the company's annual revenue, VND. Covers working-capital operations, staffing, management tools, information systems and report consolidation; items can be chosen individually."
   }
+ ],
+ "bacHoaDonEn": [
+  "None",
+  "1 – 20",
+  "21 – 40",
+  "41 – 70",
+  "71 – 90",
+  "Over 91"
+ ],
+ "bacDoanhThuEn": [
+  "< VND 5bn",
+  "VND 5–8bn",
+  "VND 8–12bn",
+  "VND 12–16bn",
+  "VND 16–20bn",
+  "> VND 20bn"
  ]
 }

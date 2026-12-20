@@ -1,6 +1,6 @@
 # Website Hồng Đức (hongducservice.vn) – giao diện mới
 
-Website tĩnh dựng bằng [Astro](https://astro.build). Nội dung giữ nguyên từ website cũ hongducservice.vn (tải ngày 20/12/2026): toàn bộ 23 trang, giữ nguyên đường dẫn cũ, logo, hình ảnh và các ảnh biểu phí. Thêm trang **Bảng giá 2026–2027** (lấy từ bảng báo phí PDF của Hồng Đức, có công cụ ước tính phí).
+Website tĩnh, song ngữ Việt – Anh (bản tiếng Anh ở `/en/`), dựng bằng [Astro](https://astro.build). Nội dung giữ nguyên từ website cũ hongducservice.vn (tải ngày 20/12/2026): toàn bộ 23 trang, giữ nguyên đường dẫn cũ, logo, hình ảnh và các ảnh biểu phí. Thêm trang **Bảng giá 2026–2027** (lấy từ bảng báo phí PDF của Hồng Đức, có công cụ ước tính phí).
 
 ## Chạy thử trên máy
 
@@ -24,11 +24,12 @@ Khi trỏ tên miền riêng hongducservice.vn: xóa dòng `BASE_PATH` trong wor
 
 | Tệp | Nội dung |
 |---|---|
-| `src/data/trang.json` | Nội dung 23 trang lấy từ web cũ (tiêu đề, đoạn, gạch đầu dòng, ảnh) |
+| `src/data/trang.json` | Nội dung 23 trang lấy từ web cũ; trường `x` là tiếng Việt, `xe` là bản dịch tiếng Anh |
 | `src/data/site.ts` | Tên công ty, địa chỉ, hotline, Zalo, email, menu |
 | `src/data/bang-gia.json` | Bảng giá 2026–2027 (đơn vị: đồng) |
 | `public/images/trang-cu/` | Hình ảnh tải từ web cũ |
-| `src/pages/[...slug].astro` | Khuôn chung cho các trang dịch vụ |
+| `src/components/` | Khuôn trang chủ, trang dịch vụ, bảng giá, liên hệ (dùng chung cho 2 ngôn ngữ) |
+| `src/i18n.ts` | Chữ giao diện tiếng Việt/tiếng Anh |
 
 Sửa nội dung: chỉnh `trang.json` hoặc `site.ts`, rồi push lại.
 

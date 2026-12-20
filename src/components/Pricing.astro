@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/bang-gia.json';
+import { t, href, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const vi = lang === 'vi';
+const L = (a: string, b: string) => (vi ? a : b);
+const fmt = (v: number | null) => (v === null ? '–' : v.toLocaleString(vi ? 'vi-VN' : 'en-US'));
+const nm = (x: { ten: string; tenEn?: string }) => (vi ? x.ten : x.tenEn ?? x.ten);
+const uocTinh = [...data.nhom[1].dichVu.slice(0, 6), ...data.nhom[0].dichVu, ...data.nhom[2].dichVu].map((d) => ({ ma: d.ma, ten: nm(d), gia: d.gia }));
+const tiers = vi ? data.bacHoaDon : data.bacHoaDonEn;
+const txt = {
+  nego: L('Thỏa thuận', 'Negotiable'), na: L('Không áp dụng', 'Not applicable'),
+  over: L('Trên 91 hóa đơn: báo giá theo thực tế phát sinh.', 'Over 91 invoices: quoted on actual volume.'),
+  naNote: L('Dịch vụ tư vấn thuế chỉ tính khi có hóa đơn phát sinh.', 'Tax consulting is charged only when invoices are issued.'),
+  per: L('mỗi kỳ, bậc', 'per period, tier'), inv: L('hóa đơn', 'invoices'), cur: L(' đ', ' VND'), loc: vi ? 'vi-VN' : 'en-US',
+};
+---
+<Base lang={lang} path="bang-gia" title={`${L('Bảng giá dịch vụ 2026–2027', 'Pricing 2026–2027')} | Hồng Đức`} description={L('Bảng giá kế toán, kiểm toán, tư vấn thuế, thiết lập hệ thống tài chính 2026–2027 và công cụ ước tính phí theo số hóa đơn.', 'Accounting, audit, tax consulting and financial system set-up pricing 2026–2027 with a fee estimator by invoice volume.')}>
+<section class="hero"><div class="hero-grid"></div><div class="wrap page-hero">
+  <nav class="crumb" aria-label="Breadcrumb"><a href={href(lang)}>{t(lang, 'home')}</a><span>/</span><span aria-current="page">{t(lang, 'pricing')}</span></nav>
+  <h1>{L('Bảng giá dịch vụ 2026–2027', 'Service pricing 2026–2027')}</h1>
+  <p class="lead">{L('Chọn dịch vụ và số hóa đơn phát sinh mỗi kỳ để xem mức phí tham khảo. Phí chính thức theo từng trường hợp cụ thể.', 'Pick a service and your invoice volume per period to see the indicative fee. Final fees depend on each case.')}</p>
+</div></section>
+
+<section class="sec" style="padding-bottom:40px"><div class="wrap">
+  <div class="est">
+    <div style="display:flex;flex-direction:column;gap:26px">
+      <span class="kicker">{L('Ước tính phí', 'Fee estimator')}</span>
+      <label class="field">{L('1. Chọn dịch vụ', '1. Choose a service')}
+        <select id="svc">{uocTinh.map((x, i) => <option value={i} selected={i === 3}>{x.ma} · {x.ten}</option>)}</select></label>
+      <div class="field">{L('2. Số hóa đơn phát sinh mỗi kỳ', '2. Invoices issued per period')}<div id="tiers" class="tiers"></div></div>
+    </div>
+    <div class="est-out">
+      <span id="sname" style="font-size:14px;color:#AFC0D2"></span>
+      <strong id="price"></strong>
+      <span id="pnote" style="font-size:14px;color:#AFC0D2"></span>
+      <a class="btn btn-gold" href={href(lang, 'lien-he')} style="margin-top:18px">{L('Nhận báo giá chính thức', 'Get a formal quote')} →</a>
+    </div>
+  </div>
+  <p style="font-size:13px;color:var(--muted);margin-top:14px">{L('Giá tham khảo theo Báo giá dịch vụ kế toán 2026–2027 của Hồng Đức.', "Indicative prices from Hong Duc's 2026–2027 accounting services quotation.")}</p>
+</div></section>
+
+<section class="sec" style="padding-top:40px"><div class="wrap" style="display:flex;flex-direction:column;gap:64px">
+  {data.nhom.map((g) => (
+    <section>
+      <h2 class="serif" style="font-size:32px">{vi ? g.ten : g.tenEn}</h2>
+      <p style="color:var(--muted);margin:8px 0 22px">{vi ? g.moTa : g.moTaEn}</p>
+      <div style="overflow-x:auto"><table class="t" style="min-width:880px;font-size:14.5px">
+        <thead><tr><th style="width:34%">{L('Dịch vụ', 'Service')}</th>{(g.theo === 'doanhThu' ? (vi ? data.bacDoanhThu : data.bacDoanhThuEn) : tiers).map((b) => <th class="num">{b}</th>)}</tr></thead>
+        <tbody>{g.dichVu.map((d) => (<tr><th><span style="color:var(--brass);margin-right:10px;font-family:var(--serif)">{d.ma}</span>{nm(d)}</th>{d.gia.map((v) => <td class="num">{fmt(v)}</td>)}<td class="num" style="color:var(--muted)">{txt.nego}</td></tr>))}</tbody>
+      </table></div>
+    </section>
+  ))}
+  <div class="grid g2">
+    <div class="card"><span class="no">05</span><h3>{L('Pháp lý doanh nghiệp', 'Corporate legal')}</h3><p>{L('Thành lập doanh nghiệp từ 2.000.000 đ (5 ngày); thành lập văn phòng đại diện 20.000.000 đ; giấy phép lao động cho người nước ngoài 5.000.000 đ.', 'Company formation from VND 2,000,000 (5 days); representative office VND 20,000,000; work permit for foreigners VND 5,000,000.')}</p><a class="more" href={href(lang, 'dich-vu-doanh-nghiep/dich-vu-thanh-lap-cong-ty-von-trong-nuoc')}>{L('Xem dịch vụ thành lập công ty', 'Company formation service')} →</a></div>
+    <div class="card"><span class="no">06</span><h3>{L('Dự án đầu tư và đầu tư nước ngoài', 'Investment projects and FDI')}</h3><p>{L('Tư vấn hình thức, điều kiện đầu tư: miễn phí. Thành lập doanh nghiệp 100% vốn nước ngoài, liên doanh: từ 25.000.000 đ (30–45 ngày). Gia hạn Giấy chứng nhận đầu tư: từ 15.000.000 đ (20–30 ngày).', 'Advice on investment forms and conditions: free. 100% foreign-owned or joint-venture company formation: from VND 25,000,000 (30–45 days). Investment certificate extension: from VND 15,000,000 (20–30 days).')}</p><a class="more" href={href(lang, 'lien-he')}>{L('Yêu cầu báo giá dự án', 'Request a project quote')} →</a></div>
+  </div>
+</div></section>
+<style>
+.est{background:var(--ink);color:#fff;padding:44px;display:grid;grid-template-columns:1.3fr 1fr;gap:44px}
+.est .field{color:#AFC0D2}.est select{color:#fff;border-bottom-color:rgba(255,255,255,.3);font-size:17px}.est select option{color:#111}
+.tiers{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;text-transform:none;letter-spacing:0}
+.tiers :global(button){padding:10px 16px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:600 14px var(--sans);cursor:pointer;border-radius:2px}
+.tiers :global(button[aria-pressed="true"]){background:var(--brass2);border-color:var(--brass2);color:var(--ink)}
+.est-out{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);padding:32px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.est-out strong{font-family:var(--serif);font-weight:500;font-size:46px;line-height:1.1}
+@media (max-width:900px){.est{grid-template-columns:1fr;padding:28px}}
+</style>
+<script id="uoc-tinh-data" type="application/json" set:html={JSON.stringify({ svc: uocTinh, tiers, txt })}></script>
+<script>
+const { svc: SVC, tiers: TIERS, txt: T } = JSON.parse(document.getElementById('uoc-tinh-data')!.textContent!);
+const st = { svc: 3, tier: 1 };
+const sel = document.getElementById('svc') as HTMLSelectElement;
+sel.addEventListener('change', () => { st.svc = Number(sel.value); draw(); });
+function draw() {
+  const s = SVC[st.svc], t = st.tier, v = t < 5 ? s.gia[t] : undefined;
+  let p: string, n: string;
+  if (t === 5) { p = T.nego; n = T.over; }
+  else if (v === null) { p = T.na; n = T.naNote; }
+  else { p = v.toLocaleString(T.loc) + T.cur; n = `${T.per} ${TIERS[t]} ${T.inv}`; }
+  document.getElementById('sname')!.textContent = s.ten;
+  document.getElementById('price')!.textContent = p;
+  document.getElementById('pnote')!.textContent = n;
+  const w = document.getElementById('tiers')!; w.innerHTML = '';
+  TIERS.forEach((l: string, i: number) => {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = l;
+    b.setAttribute('aria-pressed', String(i === t));
+    b.onclick = () => { st.tier = i; draw(); }; w.appendChild(b);
+  });
+}
+draw();
+</script>
+</Base>

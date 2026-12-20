@@ -11,57 +11,70 @@
    },
    {
     "t": "h",
-    "x": "Thư ngỏ"
+    "x": "Thư ngỏ",
+    "xe": "Letter of introduction"
    },
    {
     "t": "p",
-    "x": "Công ty TNHH Thương Mại Dịch Vụ Tư Vấn Đại Lý Thuế Hồng Đức được thành lập và đi vào hoạt động từ năm 2018 với lĩnh vực kinh doanh chính là dịch vụ tư vấn kế toán tài chính, dịch vụ thành lập doanh nghiệp và phân phối hàng hóa thương mại."
+    "x": "Công ty TNHH Thương Mại Dịch Vụ Tư Vấn Đại Lý Thuế Hồng Đức được thành lập và đi vào hoạt động từ năm 2018 với lĩnh vực kinh doanh chính là dịch vụ tư vấn kế toán tài chính, dịch vụ thành lập doanh nghiệp và phân phối hàng hóa thương mại.",
+    "xe": "Hong Duc Tax Agent Consulting Trading Services Co., Ltd. was established and began operating in 2018. Its main lines of business are financial accounting consulting, company formation services and distribution of trading goods."
    },
    {
     "t": "p",
-    "x": "Trong lĩnh vực kinh doanh dịch vụ, Công ty thực hiện các nội dung:"
+    "x": "Trong lĩnh vực kinh doanh dịch vụ, Công ty thực hiện các nội dung:",
+    "xe": "In the services segment, the Company provides:"
    },
    {
     "t": "sub",
-    "x": "Tư vấn kế toán tài chính – thuế."
+    "x": "Tư vấn kế toán tài chính – thuế.",
+    "xe": "Financial accounting and tax consulting."
    },
    {
     "t": "sub",
-    "x": "Hoàn tất hồ sơ quyết toán, báo cáo kế toán tài chính doanh nghiệp."
+    "x": "Hoàn tất hồ sơ quyết toán, báo cáo kế toán tài chính doanh nghiệp.",
+    "xe": "Completion of finalisation dossiers and corporate financial accounting reports."
    },
    {
     "t": "sub",
-    "x": "Thiết lập hệ thống quản lý tài chính cho các loại hình Công ty, doanh nghiệp (SET UP)."
+    "x": "Thiết lập hệ thống quản lý tài chính cho các loại hình Công ty, doanh nghiệp (SET UP).",
+    "xe": "Set-up of financial management systems for all types of companies and enterprises (SET UP)."
    },
    {
     "t": "sub",
-    "x": "Dịch vụ tư vấn thành lập, thay đổi thông tin đăng ký cho Công ty, Doanh nghiệp…"
+    "x": "Dịch vụ tư vấn thành lập, thay đổi thông tin đăng ký cho Công ty, Doanh nghiệp…",
+    "xe": "Consulting on company formation and changes to registration details for companies and enterprises…"
    },
    {
     "t": "sub",
-    "x": "Đại lý phân phối các dịch vụ phầm mềm quản lý kế toán doanh nghiệp: MISA AMIS; MISA SME.NET; Khởi tạo và cung cấp dịch vụ hóa đơn điện tử MISA meINVOICE; Cung cấp phần mềm xử lý hóa đơn đầu vào MISA Inbot; Cung cấp Token chữ ký số MISA eSign; Cung cấp phần mềm quản lý BHXH AMIS; Cung cấp phần mềm quản lý thuế thu nhập cá nhân AMIS."
+    "x": "Đại lý phân phối các dịch vụ phầm mềm quản lý kế toán doanh nghiệp: MISA AMIS; MISA SME.NET; Khởi tạo và cung cấp dịch vụ hóa đơn điện tử MISA meINVOICE; Cung cấp phần mềm xử lý hóa đơn đầu vào MISA Inbot; Cung cấp Token chữ ký số MISA eSign; Cung cấp phần mềm quản lý BHXH AMIS; Cung cấp phần mềm quản lý thuế thu nhập cá nhân AMIS.",
+    "xe": "Authorised distribution of business accounting software services: MISA AMIS; MISA SME.NET; issuance and provision of MISA meINVOICE e-invoice services; MISA Inbot input-invoice processing software; MISA eSign digital-signature tokens; AMIS social-insurance management software; AMIS personal income tax management software."
    },
    {
     "t": "p",
-    "x": "Ngoài ra, trong lĩnh vực kinh doanh thương mại hàng hóa chất lượng xuất khẩu:"
+    "x": "Ngoài ra, trong lĩnh vực kinh doanh thương mại hàng hóa chất lượng xuất khẩu:",
+    "xe": "In addition, in trading export-quality goods:"
    },
    {
     "t": "p",
-    "x": "Công ty phân phối hàng hóa tiêu dùng thiết yếu giá sỉ cho các đối tác cửa hàng bán lẻ, các đơn vị tiêu thụ như Cơ quan, Công ty, Nhà hàng, Khu du lịch, Khách tiêu dùng với các sản phẩm như Cafe; Nước ép trái cây; Sữa trẻ em và người lớn...với tiêu chuẩn và chất lượng cao đáp ứng nhu cầu của người người tiêu dùng."
+    "x": "Công ty phân phối hàng hóa tiêu dùng thiết yếu giá sỉ cho các đối tác cửa hàng bán lẻ, các đơn vị tiêu thụ như Cơ quan, Công ty, Nhà hàng, Khu du lịch, Khách tiêu dùng với các sản phẩm như Cafe; Nước ép trái cây; Sữa trẻ em và người lớn...với tiêu chuẩn và chất lượng cao đáp ứng nhu cầu của người người tiêu dùng.",
+    "xe": "The Company distributes essential consumer goods at wholesale prices to retail partners and to buyers such as agencies, companies, restaurants, resorts and consumers, with products such as coffee, fruit juice, and milk for children and adults… meeting high standards of quality for consumers."
    },
    {
     "t": "p",
-    "x": "Cùng với Thư ngỏ là các bản báo giá, brochure đính kèm để Quý Cơ quan, Công ty, Doanh nghiệp, là khách hàng tiềm năng tham khảo. Nếu các Đơn vị, khách hàng có nhu cầu về dịch vụ của Công ty Hồng Đức, vui lòng liên hệ để chúng tôi có các thông tin tư vấn chi tiết hơn."
+    "x": "Cùng với Thư ngỏ là các bản báo giá, brochure đính kèm để Quý Cơ quan, Công ty, Doanh nghiệp, là khách hàng tiềm năng tham khảo. Nếu các Đơn vị, khách hàng có nhu cầu về dịch vụ của Công ty Hồng Đức, vui lòng liên hệ để chúng tôi có các thông tin tư vấn chi tiết hơn.",
+    "xe": "Together with this letter are the quotations and brochures attached for prospective agencies, companies and enterprises to consult. If your organisation needs any of Hong Duc's services, please contact us for more detailed advice."
    },
    {
     "t": "p",
-    "x": "Chúng tôi luôn có các chương trình ưu đãi dành cho khách hàng sử dụng dịch vụ hoặc hàng hóa do Công ty phân phối cùng với chính sách huê hồng cạnh tranh theo thời gian."
+    "x": "Chúng tôi luôn có các chương trình ưu đãi dành cho khách hàng sử dụng dịch vụ hoặc hàng hóa do Công ty phân phối cùng với chính sách huê hồng cạnh tranh theo thời gian.",
+    "xe": "We always run preferential programmes for customers who use our services or the goods we distribute, together with a competitive commission policy over time."
    },
    {
     "t": "img",
     "src": "screenshot-2.png"
    }
-  ]
+  ],
+  "titleEn": "About us"
  },
  {
   "path": "gioi-thieu/tong-quan",
@@ -71,81 +84,100 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Kinh doanh dịch vụ"
+    "x": "Kinh doanh dịch vụ",
+    "xe": "Services business"
    },
    {
     "t": "h",
-    "x": "Kế toán tài chính và tư vấn thành lập doanh nghiệp"
+    "x": "Kế toán tài chính và tư vấn thành lập doanh nghiệp",
+    "xe": "Financial accounting and company formation consulting"
    },
    {
     "t": "h",
-    "x": "Dịch vụ kế toán thuế"
+    "x": "Dịch vụ kế toán thuế",
+    "xe": "Tax accounting services"
    },
    {
     "t": "sub",
-    "x": "DỊCH VỤ TRỌN GÓI: Phí từ 500.000 đ đến 10.000.000 đ/tháng"
+    "x": "DỊCH VỤ TRỌN GÓI: Phí từ 500.000 đ đến 10.000.000 đ/tháng",
+    "xe": "PACKAGE SERVICE: fee from VND 500,000 to VND 10,000,000/month"
    },
    {
     "t": "sub",
-    "x": "DỊCH VỤ KẾ TOÁN TRƯỞNG: Phí từ 5.000.000 đ đến 30.000.000 đ/tháng"
+    "x": "DỊCH VỤ KẾ TOÁN TRƯỞNG: Phí từ 5.000.000 đ đến 30.000.000 đ/tháng",
+    "xe": "CHIEF ACCOUNTANT SERVICE: fee from VND 5,000,000 to VND 30,000,000/month"
    },
    {
     "t": "sub",
-    "x": "DỊCH VỤ SET UP QUẢN LÝ TÀI CHÍNH KẾ TOÁN:"
+    "x": "DỊCH VỤ SET UP QUẢN LÝ TÀI CHÍNH KẾ TOÁN:",
+    "xe": "FINANCIAL ACCOUNTING MANAGEMENT SET-UP SERVICE:"
    },
    {
     "t": "p",
-    "x": "Phí từ 15.000.000 đđến 70.000.000 đ/hợp đồng set up trong 03 tháng"
+    "x": "Phí từ 15.000.000 đđến 70.000.000 đ/hợp đồng set up trong 03 tháng",
+    "xe": "Fee from VND 15,000,000 to VND 70,000,000 per set-up contract over 03 months"
    },
    {
     "t": "sub",
-    "x": "DỊCH VỤ HỖ TRỢ HOÀN TẤT HỒ SƠ TÀI CHÍNH, VAY VỐN LƯU ĐỘNG GẤP:"
+    "x": "DỊCH VỤ HỖ TRỢ HOÀN TẤT HỒ SƠ TÀI CHÍNH, VAY VỐN LƯU ĐỘNG GẤP:",
+    "xe": "SUPPORT IN COMPLETING FINANCIAL DOSSIERS AND URGENT WORKING-CAPITAL LOANS:"
    },
    {
     "t": "p",
-    "x": "Phí từ 10.000.000 đ đến 50.000.000 đ/hợp đồng hoàn tất hồ sơ vay gấp"
+    "x": "Phí từ 10.000.000 đ đến 50.000.000 đ/hợp đồng hoàn tất hồ sơ vay gấp",
+    "xe": "Fee from VND 10,000,000 to VND 50,000,000 per urgent loan dossier contract"
    },
    {
     "t": "h",
-    "x": "Dịch vụ tư vấn thành lập, thay đổi thông tin đăng ký công ty"
+    "x": "Dịch vụ tư vấn thành lập, thay đổi thông tin đăng ký công ty",
+    "xe": "Company formation and registration change consulting"
    },
    {
     "t": "sub",
-    "x": "THÀNH LẬP LẦN ĐẦU: Phí 2.500.000 đồng bao gồm hồ sơ và đặt con dấu"
+    "x": "THÀNH LẬP LẦN ĐẦU: Phí 2.500.000 đồng bao gồm hồ sơ và đặt con dấu",
+    "xe": "INITIAL FORMATION: fee VND 2,500,000 including dossier and company seal"
    },
    {
     "t": "sub",
-    "x": "THAY ĐỔI: LOẠI HÌNH, VỐN ĐIỀU LỆ, THÀNH VIÊN, CỔ ĐÔNG..."
+    "x": "THAY ĐỔI: LOẠI HÌNH, VỐN ĐIỀU LỆ, THÀNH VIÊN, CỔ ĐÔNG...",
+    "xe": "CHANGES: COMPANY TYPE, CHARTER CAPITAL, MEMBERS, SHAREHOLDERS…"
    },
    {
     "t": "p",
-    "x": "Phí từ 1.500.000 đ trở lên tùy nội dung hoàn tất hồ sơ cụ thể"
+    "x": "Phí từ 1.500.000 đ trở lên tùy nội dung hoàn tất hồ sơ cụ thể",
+    "xe": "Fee from VND 1,500,000 upwards depending on the specific dossier"
    },
    {
     "t": "h",
-    "x": "Dịch vụ kế toán trưởng"
+    "x": "Dịch vụ kế toán trưởng",
+    "xe": "Chief accountant services"
    },
    {
     "t": "li",
-    "x": "Cho công việc set up hệ thống quản lý kế toán;"
+    "x": "Cho công việc set up hệ thống quản lý kế toán;",
+    "xe": "For setting up the accounting management system;"
    },
    {
     "t": "li",
-    "x": "Cho công việc gỡ rối sổ sách thuế và vận hành công việc hiệu quả;"
+    "x": "Cho công việc gỡ rối sổ sách thuế và vận hành công việc hiệu quả;",
+    "xe": "For untangling tax books and running operations efficiently;"
    },
    {
     "t": "li",
-    "x": "Cho các báo cáo thuế định kỳ thường xuyên đúng hạn;"
+    "x": "Cho các báo cáo thuế định kỳ thường xuyên đúng hạn;",
+    "xe": "For regular periodic tax reports filed on time;"
    },
    {
     "t": "li",
-    "x": "Cho các hồ sơ vay tìm nguồn vốn lưu động."
+    "x": "Cho các hồ sơ vay tìm nguồn vốn lưu động.",
+    "xe": "For loan dossiers to source working capital."
    },
    {
     "t": "img",
     "src": "screenshot-47.png"
    }
-  ]
+  ],
+  "titleEn": "Corporate finance"
  },
  {
   "path": "gioi-thieu/kinh-doanh",
@@ -155,68 +187,84 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Kinh doanh thương mại"
+    "x": "Kinh doanh thương mại",
+    "xe": "Trading business"
    },
    {
     "t": "h",
-    "x": "Phân phối hàng hóa"
+    "x": "Phân phối hàng hóa",
+    "xe": "Goods distribution"
    },
    {
     "t": "h",
-    "x": "Sản phẩm tiêu dùng thiết yếu nhập và xuất khẩu"
+    "x": "Sản phẩm tiêu dùng thiết yếu nhập và xuất khẩu",
+    "xe": "Essential consumer products – import and export"
    },
    {
     "t": "p",
-    "x": "Phân phối Trà, Cafe hạt, cafe rang xay, Cafe trái cây các loại MEETMORE:"
+    "x": "Phân phối Trà, Cafe hạt, cafe rang xay, Cafe trái cây các loại MEETMORE:",
+    "xe": "Distribution of tea, coffee beans, ground coffee and fruit coffee of all kinds – MEETMORE:"
    },
    {
     "t": "li",
-    "x": "Nhà sản xuất: Công ty TNHH TM Toàn Cầu; Công ty TNHH Trà Cafe Đông Sơn"
+    "x": "Nhà sản xuất: Công ty TNHH TM Toàn Cầu; Công ty TNHH Trà Cafe Đông Sơn",
+    "xe": "Manufacturers: Toan Cau Trading Co., Ltd.; Dong Son Tea & Coffee Co., Ltd."
    },
    {
     "t": "p",
-    "x": "Phân phối yến mạch, hạt điều, ngũ cốc các loại trong nước và nhập khẩu NUTTY:"
+    "x": "Phân phối yến mạch, hạt điều, ngũ cốc các loại trong nước và nhập khẩu NUTTY:",
+    "xe": "Distribution of oats, cashews, domestic and imported cereals – NUTTY:"
    },
    {
     "t": "sub",
-    "x": "Yến mạch nhập khẩu đóng hộp/ đóng gói"
+    "x": "Yến mạch nhập khẩu đóng hộp/ đóng gói",
+    "xe": "Imported oats, canned/packaged"
    },
    {
     "t": "sub",
-    "x": "Hạt điều, hạt ngũ cốc tổng hợp, hạt óc chó, hạt chia…đóng hộp/ đóng gói"
+    "x": "Hạt điều, hạt ngũ cốc tổng hợp, hạt óc chó, hạt chia…đóng hộp/ đóng gói",
+    "xe": "Cashews, mixed nuts and grains, walnuts, chia seeds… canned/packaged"
    },
    {
     "t": "p",
-    "x": "Phân phối hàng Sữa trong và ngoài nước: Vinamilk"
+    "x": "Phân phối hàng Sữa trong và ngoài nước: Vinamilk",
+    "xe": "Distribution of domestic and imported milk: Vinamilk"
    },
    {
     "t": "sub",
-    "x": "Sữa Vinamilk đặc có đường loại hộp giấy và hộp thiếc."
+    "x": "Sữa Vinamilk đặc có đường loại hộp giấy và hộp thiếc.",
+    "xe": "Vinamilk sweetened condensed milk in paper and tin cans."
    },
    {
     "t": "sub",
-    "x": "Sữa bột nhập khẩu từ Singapore: các loại sữa Finlay...; Thùng 24 hộp thiếc 400 gam hoặc Thùng 12 hộp thiếc loại 900 gam."
+    "x": "Sữa bột nhập khẩu từ Singapore: các loại sữa Finlay...; Thùng 24 hộp thiếc 400 gam hoặc Thùng 12 hộp thiếc loại 900 gam.",
+    "xe": "Powdered milk imported from Singapore: Finlay and others…; cartons of 24 × 400 g tins or 12 × 900 g tins."
    },
    {
     "t": "li",
-    "x": "Hàng hóa chất lượng xuất khẩu, đóng gói theo tiêu chuẩn đã đăng ký."
+    "x": "Hàng hóa chất lượng xuất khẩu, đóng gói theo tiêu chuẩn đã đăng ký.",
+    "xe": "Export-quality goods, packaged to registered standards."
    },
    {
     "t": "li",
-    "x": "Hàng hóa có đầy đủ hóa đơn Giá trị gia tăng bán ra."
+    "x": "Hàng hóa có đầy đủ hóa đơn Giá trị gia tăng bán ra.",
+    "xe": "Goods come with full VAT invoices."
    },
    {
     "t": "p",
     "x": "Hàng hóa nhập và phân phối từ kho tại TP.HCM đi các tỉnh với giá sỉ, ưu tiên khách hàng mua hàng với số lượng lớn, giá bán sỉ nguyên đai/kiện.",
-    "em": true
+    "em": true,
+    "xe": "Goods imported and distributed from our warehouse in Ho Chi Minh City to the provinces at wholesale prices, with priority for large orders and wholesale prices for full cartons/cases."
    },
    {
     "t": "li",
-    "x": "Chính sách thu đổi hàng hóa linh hoạt, đảm bảo hàng hóa trong tình trạng sử dụng tốt."
+    "x": "Chính sách thu đổi hàng hóa linh hoạt, đảm bảo hàng hóa trong tình trạng sử dụng tốt.",
+    "xe": "Flexible return and exchange policy, ensuring goods are in good condition."
    },
    {
     "t": "li",
-    "x": "Chính sách giảm giá ưu đãi cho khách hàng thân thiết đa dạng, huê hồng đại lý theo doanh số nhập cạnh tranh."
+    "x": "Chính sách giảm giá ưu đãi cho khách hàng thân thiết đa dạng, huê hồng đại lý theo doanh số nhập cạnh tranh.",
+    "xe": "Varied discounts for loyal customers and competitive agent commissions based on purchase volume."
    },
    {
     "t": "img",
@@ -234,7 +282,8 @@
     "t": "img",
     "src": "0547f729d9c43f9a66d5.jpg"
    }
-  ]
+  ],
+  "titleEn": "Trading business"
  },
  {
   "path": "ke-toan-tai-chinh",
@@ -250,7 +299,8 @@
     "t": "img",
     "src": "dec5610f47e2a1bcf8f3.jpg"
    }
-  ]
+  ],
+  "titleEn": "Financial accounting"
  },
  {
   "path": "ke-toan-tai-chinh/dich-vu-ke-toan-thue",
@@ -260,47 +310,58 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "li",
-    "x": "Nhận chứng từ, hóa đơn trực tiếp tại Công ty khách hàng trước hạn báo cáo ít nhất 01 ngày"
+    "x": "Nhận chứng từ, hóa đơn trực tiếp tại Công ty khách hàng trước hạn báo cáo ít nhất 01 ngày",
+    "xe": "Collect vouchers and invoices directly at the client's office at least 01 day before the reporting deadline"
    },
    {
     "t": "li",
-    "x": "Thực hiện hoàn tất Báo cáo thuế định kỳ"
+    "x": "Thực hiện hoàn tất Báo cáo thuế định kỳ",
+    "xe": "Complete periodic tax reports"
    },
    {
     "t": "li",
-    "x": "Lập tờ khai thuế giá trị gia tăng Tháng/ Quý theo qui định"
+    "x": "Lập tờ khai thuế giá trị gia tăng Tháng/ Quý theo qui định",
+    "xe": "Prepare monthly/quarterly value-added tax returns as required"
    },
    {
     "t": "li",
-    "x": "Thống kê hóa đơn bán hàng hóa, dịch vụ mua vào, bán ra thực tế phát sinh"
+    "x": "Thống kê hóa đơn bán hàng hóa, dịch vụ mua vào, bán ra thực tế phát sinh",
+    "xe": "List sales invoices and purchased/sold goods and services actually incurred"
    },
    {
     "t": "li",
-    "x": "Lập Báo cáo tình hình sử dụng hóa đơn theo qui định"
+    "x": "Lập Báo cáo tình hình sử dụng hóa đơn theo qui định",
+    "xe": "Prepare reports on invoice usage as required"
    },
    {
     "t": "li",
-    "x": "Gửi các tờ khai, báo cáo thuế qua mạng thông tin điện tử đến Cơ quan thuế quản lý"
+    "x": "Gửi các tờ khai, báo cáo thuế qua mạng thông tin điện tử đến Cơ quan thuế quản lý",
+    "xe": "File tax returns and reports electronically with the managing tax authority"
    },
    {
     "t": "li",
-    "x": "Thông báo các số liệu phát sinh theo tổng hợp Báo cáo cho Công ty"
+    "x": "Thông báo các số liệu phát sinh theo tổng hợp Báo cáo cho Công ty",
+    "xe": "Inform the Company of figures incurred according to the summary reports"
    },
    {
     "t": "li",
-    "x": "Thực hiện nộp thuế (nếu có)"
+    "x": "Thực hiện nộp thuế (nếu có)",
+    "xe": "Pay taxes (if any)"
    },
    {
     "t": "li",
-    "x": "Thực hiện giải trình các báo cáo thuế thay Công ty khi có yêu cầu"
+    "x": "Thực hiện giải trình các báo cáo thuế thay Công ty khi có yêu cầu",
+    "xe": "Explain tax reports to the authorities on the Company's behalf when requested"
    },
    {
     "t": "h",
-    "x": "Bảng giá dịch vụ"
+    "x": "Bảng giá dịch vụ",
+    "xe": "Service price list"
    },
    {
     "t": "bieuphi",
@@ -310,7 +371,8 @@
     "t": "img",
     "src": "f38a59a0f8421e1c4753.jpg"
    }
-  ]
+  ],
+  "titleEn": "Tax accounting services"
  },
  {
   "path": "ke-toan-tai-chinh/dich-vu-ke-toan-truong",
@@ -320,53 +382,65 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "li",
-    "x": "Kế toán trưởng cho hoạt động Dịch vụ Kế toán thuế: hoàn tất toàn bộ các công việc như phần Dịch vụ kế toán thuế, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty"
+    "x": "Kế toán trưởng cho hoạt động Dịch vụ Kế toán thuế: hoàn tất toàn bộ các công việc như phần Dịch vụ kế toán thuế, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty",
+    "xe": "Chief accountant for Tax Accounting services: completes all work described under Tax Accounting services, signs and takes responsibility for the activities of the Company's accounting department"
    },
    {
     "t": "li",
-    "x": "Kế toán trưởng cho hoạt động Kiểm toán: hoàn tất toàn bộ các công việc như phần Dịch vụ Kiểm toán, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty"
+    "x": "Kế toán trưởng cho hoạt động Kiểm toán: hoàn tất toàn bộ các công việc như phần Dịch vụ Kiểm toán, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty",
+    "xe": "Chief accountant for Audit: completes all work described under Audit services, signs and takes responsibility for the activities of the Company's accounting department"
    },
    {
     "t": "li",
-    "x": "Kế toán trưởng cho hoạt động Tư vấn thuế: hoàn tất toàn bộ các công việc như phần Dịch vụ tư vấn thuế, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty"
+    "x": "Kế toán trưởng cho hoạt động Tư vấn thuế: hoàn tất toàn bộ các công việc như phần Dịch vụ tư vấn thuế, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty",
+    "xe": "Chief accountant for Tax Consulting: completes all work described under Tax Consulting services, signs and takes responsibility for the activities of the Company's accounting department"
    },
    {
     "t": "li",
-    "x": "Kế toán trưởng cho hoạt động SET UP hệ thống quản lý Tài chính kế toán: hoàn tất toàn bộ các công việc như phần Dịch vụ SET UP, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty sau thời gian SET UP và vận hành"
+    "x": "Kế toán trưởng cho hoạt động SET UP hệ thống quản lý Tài chính kế toán: hoàn tất toàn bộ các công việc như phần Dịch vụ SET UP, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty sau thời gian SET UP và vận hành",
+    "xe": "Chief accountant for SET UP of the financial accounting management system: completes all work described under SET UP services, signs and takes responsibility for the activities of the Company's accounting department after the SET UP and operating period"
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ"
+    "x": "Báo phí dịch vụ",
+    "xe": "Service fees"
    },
    {
     "t": "li",
-    "x": "Tùy vào từng loại hình Công ty"
+    "x": "Tùy vào từng loại hình Công ty",
+    "xe": "Depending on the type of company"
    },
    {
     "t": "li",
-    "x": "Tùy vào từng ngành nghề kinh doanh sản xuất"
+    "x": "Tùy vào từng ngành nghề kinh doanh sản xuất",
+    "xe": "Depending on the business and production sector"
    },
    {
     "t": "li",
-    "x": "Tùy vào qui mô của Công ty và Bộ phận tài chính kế toán"
+    "x": "Tùy vào qui mô của Công ty và Bộ phận tài chính kế toán",
+    "xe": "Depending on the size of the Company and its finance and accounting department"
    },
    {
     "t": "li",
-    "x": "Tùy vào số liệu phát sinh thực tế"
+    "x": "Tùy vào số liệu phát sinh thực tế",
+    "xe": "Depending on the actual volume of transactions"
    },
    {
     "t": "note",
-    "x": "Báo phí dịch vụ sẽ cụ thể theo từng trường hợp"
+    "x": "Báo phí dịch vụ sẽ cụ thể theo từng trường hợp",
+    "xe": "Fees are quoted case by case"
    },
    {
     "t": "img",
     "src": "4e13b289106bf635af7a.jpg"
    }
-  ]
+  ],
+  "titleEn": "Chief accountant services"
  },
  {
   "path": "ke-toan-tai-chinh/dich-vu-tai-chinh-tin-dung-doanh-nghiep",
@@ -376,85 +450,105 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "li",
-    "x": "Tư vấn sử dụng nguồn vốn lưu động trong quá trình sản xuất kinh doanh của Công ty khách hàng"
+    "x": "Tư vấn sử dụng nguồn vốn lưu động trong quá trình sản xuất kinh doanh của Công ty khách hàng",
+    "xe": "Advise on using working capital in the client's production and business"
    },
    {
     "t": "li",
-    "x": "Thực hiện hoàn tất hồ sơ vay vốn lưu động ngắn hạn cho Công ty khách hàng với các ngân hàng tại TP.HCM theo nhu cầu giao dịch của Công ty khách hàng"
+    "x": "Thực hiện hoàn tất hồ sơ vay vốn lưu động ngắn hạn cho Công ty khách hàng với các ngân hàng tại TP.HCM theo nhu cầu giao dịch của Công ty khách hàng",
+    "xe": "Complete short-term working-capital loan dossiers for the client with banks in Ho Chi Minh City according to the client's transaction needs"
    },
    {
     "t": "li",
-    "x": "Thực hiện hoàn tất hồ sơ vay vốn trung và dài hạn, hoặc tư vấn sử dụng sản phẩm của Công ty cho thuê tài chính trong đầu tư mua sắm máy móc thiết bị đáp ứng quá trình sản xuất của Công ty"
+    "x": "Thực hiện hoàn tất hồ sơ vay vốn trung và dài hạn, hoặc tư vấn sử dụng sản phẩm của Công ty cho thuê tài chính trong đầu tư mua sắm máy móc thiết bị đáp ứng quá trình sản xuất của Công ty",
+    "xe": "Complete medium- and long-term loan dossiers, or advise on using finance-leasing products to invest in machinery and equipment for production"
    },
    {
     "t": "li",
-    "x": "Thực hiện tất toán khoản vay cũ, lập hồ sơ đáo hạn hoặc hoàn tất hồ sơ cho khoản vay mới, nâng hạn mức tín dụng mới hoặc giải chấp...các khoản vay ngân hàng của Công ty"
+    "x": "Thực hiện tất toán khoản vay cũ, lập hồ sơ đáo hạn hoặc hoàn tất hồ sơ cho khoản vay mới, nâng hạn mức tín dụng mới hoặc giải chấp...các khoản vay ngân hàng của Công ty",
+    "xe": "Settle old loans, prepare rollover dossiers or complete dossiers for new loans, increase credit limits or release collateral… for the Company's bank loans"
    },
    {
     "t": "h",
-    "x": "Các công việc thực hiện trọn gói bao gồm"
+    "x": "Các công việc thực hiện trọn gói bao gồm",
+    "xe": "Package scope includes"
    },
    {
     "t": "li",
-    "x": "Lập phương án vay vốn dựa trên loại hình kinh doanh của Công ty khách hàng"
+    "x": "Lập phương án vay vốn dựa trên loại hình kinh doanh của Công ty khách hàng",
+    "xe": "Prepare a borrowing plan based on the client's type of business"
    },
    {
     "t": "li",
-    "x": "Lập kế hoạch kinh doanh kiêm phương án trả vay của Công ty khách hàng"
+    "x": "Lập kế hoạch kinh doanh kiêm phương án trả vay của Công ty khách hàng",
+    "xe": "Prepare a business plan cum repayment plan for the client"
    },
    {
     "t": "li",
-    "x": "Thống kê, báo cáo các số liệu đáp ứng công tác thẩm định hồ sơ vay của Ngân hàng"
+    "x": "Thống kê, báo cáo các số liệu đáp ứng công tác thẩm định hồ sơ vay của Ngân hàng",
+    "xe": "Compile and report figures for the bank's loan appraisal"
    },
    {
     "t": "li",
-    "x": "Hoàn tất các số liệu kế toán đáp ứng yêu cầu Bộ hồ sơ vay của Ngân hàng"
+    "x": "Hoàn tất các số liệu kế toán đáp ứng yêu cầu Bộ hồ sơ vay của Ngân hàng",
+    "xe": "Complete accounting figures to meet the bank's loan dossier requirements"
    },
    {
     "t": "li",
-    "x": "Hoàn tất Báo cáo tài chính năm cho hồ sơ vay và các Báo cáo tài chính giữa niên độ, Báo cáo tài chính Quý theo yêu cầu thẩm định theo qui định của ngân hàng phát vay"
+    "x": "Hoàn tất Báo cáo tài chính năm cho hồ sơ vay và các Báo cáo tài chính giữa niên độ, Báo cáo tài chính Quý theo yêu cầu thẩm định theo qui định của ngân hàng phát vay",
+    "xe": "Complete annual financial statements for the loan dossier and interim or quarterly financial statements as required by the lending bank's appraisal rules"
    },
    {
     "t": "li",
-    "x": "Hỗ trợ các công việc khác liên quan tổng hợp số liệu kế toán tài chính để Công ty hoàn tất trọn bộ hồ sơ vay đến khi nhận được giải ngân vốn vay từ ngân hàng"
+    "x": "Hỗ trợ các công việc khác liên quan tổng hợp số liệu kế toán tài chính để Công ty hoàn tất trọn bộ hồ sơ vay đến khi nhận được giải ngân vốn vay từ ngân hàng",
+    "xe": "Support other work related to compiling financial accounting figures so the Company completes the full loan dossier until the loan is disbursed by the bank"
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ"
+    "x": "Báo phí dịch vụ",
+    "xe": "Service fees"
    },
    {
     "t": "li",
-    "x": "Tùy vào từng mức độ duyệt và loại tài sản thế chấp vay"
+    "x": "Tùy vào từng mức độ duyệt và loại tài sản thế chấp vay",
+    "xe": "Depending on the approval level and the type of collateral"
    },
    {
     "t": "li",
-    "x": "Tùy vào từng ngành nghề kinh doanh sản xuất"
+    "x": "Tùy vào từng ngành nghề kinh doanh sản xuất",
+    "xe": "Depending on the business and production sector"
    },
    {
     "t": "li",
-    "x": "Tùy vào mục đích và nhu cầu vay của Công ty khách hàng"
+    "x": "Tùy vào mục đích và nhu cầu vay của Công ty khách hàng",
+    "xe": "Depending on the client's borrowing purpose and needs"
    },
    {
     "t": "li",
-    "x": "Tùy vào hiệu quả sản xuất kinh doanh và quá trình lịch sử hoàn trả tiền vốn vay của Công ty khách hàng"
+    "x": "Tùy vào hiệu quả sản xuất kinh doanh và quá trình lịch sử hoàn trả tiền vốn vay của Công ty khách hàng",
+    "xe": "Depending on the client's business performance and loan repayment history"
    },
    {
     "t": "note",
-    "x": "Hồ sơ vay vốn sẽ đạt được tỉ lệ duyệt vay khác nhau"
+    "x": "Hồ sơ vay vốn sẽ đạt được tỉ lệ duyệt vay khác nhau",
+    "xe": "Loan dossiers will achieve different approval rates"
    },
    {
     "t": "note",
-    "x": "Phí dịch vụ sẽ tùy từng trường hợp cụ thể của Khách hàng"
+    "x": "Phí dịch vụ sẽ tùy từng trường hợp cụ thể của Khách hàng",
+    "xe": "Service fees depend on each client's specific case"
    },
    {
     "t": "img",
     "src": "52bba33b01d9e787bec8.jpg"
    }
-  ]
+  ],
+  "titleEn": "Corporate credit"
  },
  {
   "path": "ke-toan-tai-chinh/dich-vu-kiem-toan",
@@ -464,63 +558,78 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "li",
-    "x": "Tiếp cận thông tin về Qui trình, loại hình, sản phẩm chính thuộc hoạt động sản xuất kinh doanh của Công ty"
+    "x": "Tiếp cận thông tin về Qui trình, loại hình, sản phẩm chính thuộc hoạt động sản xuất kinh doanh của Công ty",
+    "xe": "Learn about the processes, business type and main products of the Company's production and business"
    },
    {
     "t": "li",
-    "x": "Tiếp nhận hóa đơn, chứng từ, sổ sách kế toán tại văn phòng Công ty khách hàng hoặc tại văn phòng Công ty Hồng Đức"
+    "x": "Tiếp nhận hóa đơn, chứng từ, sổ sách kế toán tại văn phòng Công ty khách hàng hoặc tại văn phòng Công ty Hồng Đức",
+    "xe": "Receive invoices, vouchers and accounting books at the client's office or at Hong Duc's office"
    },
    {
     "t": "li",
-    "x": "Tiếp nhận các tập tin theo dõi, các báo cáo số liệu kế toán của Công ty"
+    "x": "Tiếp nhận các tập tin theo dõi, các báo cáo số liệu kế toán của Công ty",
+    "xe": "Receive the Company's tracking files and accounting reports"
    },
    {
     "t": "li",
-    "x": "Phân loại, kiểm tra tình hợp lý hợp lệ của hóa đơn, chứng từ"
+    "x": "Phân loại, kiểm tra tình hợp lý hợp lệ của hóa đơn, chứng từ",
+    "xe": "Classify and check the validity and legality of invoices and vouchers"
    },
    {
     "t": "li",
-    "x": "Thực hiện tổng hợp, đối chiếu số liệu đã báo cáo với chứng từ thực tế hiện có. Đối chiếu, kiểm tra các số liệu báo cáo"
+    "x": "Thực hiện tổng hợp, đối chiếu số liệu đã báo cáo với chứng từ thực tế hiện có. Đối chiếu, kiểm tra các số liệu báo cáo",
+    "xe": "Compile and reconcile reported figures with the actual vouchers on hand; reconcile and check reported figures"
    },
    {
     "t": "li",
-    "x": "Điều chỉnh các báo cáo, gửi lại báo cáo thuế điều chỉnh sau khi đối chiếu số liệu kiểm toán có phát sinh sai lệch"
+    "x": "Điều chỉnh các báo cáo, gửi lại báo cáo thuế điều chỉnh sau khi đối chiếu số liệu kiểm toán có phát sinh sai lệch",
+    "xe": "Adjust reports and resubmit adjusted tax reports where the audit reveals discrepancies"
    },
    {
     "t": "li",
-    "x": "Hạch toán điều chỉnh lại sổ sách kế toán theo chứng từ và số liệu điều chỉnh sau kiểm toán"
+    "x": "Hạch toán điều chỉnh lại sổ sách kế toán theo chứng từ và số liệu điều chỉnh sau kiểm toán",
+    "xe": "Post adjusting entries to the accounting books based on post-audit vouchers and figures"
    },
    {
     "t": "li",
-    "x": "Hoàn tất các sổ chi tiết tài khoản, sổ tổng hợp và sổ Nhật ký chung của Bộ phận tài chính kế toán"
+    "x": "Hoàn tất các sổ chi tiết tài khoản, sổ tổng hợp và sổ Nhật ký chung của Bộ phận tài chính kế toán",
+    "xe": "Complete detailed ledgers, general ledgers and the general journal of the finance and accounting department"
    },
    {
     "t": "li",
-    "x": "Lập Báo cáo tài chính năm cho niên độ kế toán sắp kết thúc"
+    "x": "Lập Báo cáo tài chính năm cho niên độ kế toán sắp kết thúc",
+    "xe": "Prepare annual financial statements for the fiscal year about to close"
    },
    {
     "t": "li",
-    "x": "Lập Bộ Báo cáo tài chính điều chỉnh cho niên độ kế toán đã qua nếu chưa quyết toán thuế mà có sai lệch số liệu kiểm toán"
+    "x": "Lập Bộ Báo cáo tài chính điều chỉnh cho niên độ kế toán đã qua nếu chưa quyết toán thuế mà có sai lệch số liệu kiểm toán",
+    "xe": "Prepare adjusted financial statements for past fiscal years not yet finalised for tax where audit discrepancies exist"
    },
    {
     "t": "li",
-    "x": "Lập Tờ khai thuế TNDN, thuế TNCN, các tờ khai thuế khác cho niên độ kế toán sắp kết thúc"
+    "x": "Lập Tờ khai thuế TNDN, thuế TNCN, các tờ khai thuế khác cho niên độ kế toán sắp kết thúc",
+    "xe": "Prepare CIT, PIT and other tax returns for the fiscal year about to close"
    },
    {
     "t": "li",
-    "x": "Lập Tờ khai thuế TNDN, thuế TNCN, các tờ khai thuế điều chỉnh khác cho các số liệu có sai lệch của niên độ kế toán cũ"
+    "x": "Lập Tờ khai thuế TNDN, thuế TNCN, các tờ khai thuế điều chỉnh khác cho các số liệu có sai lệch của niên độ kế toán cũ",
+    "xe": "Prepare adjusted CIT, PIT and other tax returns for discrepancies in previous fiscal years"
    },
    {
     "t": "li",
-    "x": "In sổ sách kế toán theo qui định, sắp xếp chứng từ đi kèm số liệu tập tin bàn giao về Công ty khách hàng sau khi hoàn tất"
+    "x": "In sổ sách kế toán theo qui định, sắp xếp chứng từ đi kèm số liệu tập tin bàn giao về Công ty khách hàng sau khi hoàn tất",
+    "xe": "Print accounting books as required and arrange vouchers with data files for handover to the client on completion"
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ"
+    "x": "Báo phí dịch vụ",
+    "xe": "Service fees"
    },
    {
     "t": "bieuphi",
@@ -530,7 +639,8 @@
     "t": "img",
     "src": "45bbee594cbbaae5f3aa.jpg"
    }
-  ]
+  ],
+  "titleEn": "Audit services"
  },
  {
   "path": "ke-toan-tai-chinh/dich-vu-tu-van-thue",
@@ -540,57 +650,70 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "li",
-    "x": "Tiếp nhận các thông tin đăng nhập Tra cứu tờ khai thuế đã qua của Công ty"
+    "x": "Tiếp nhận các thông tin đăng nhập Tra cứu tờ khai thuế đã qua của Công ty",
+    "xe": "Receive login details to look up the Company's past tax returns"
    },
    {
     "t": "li",
-    "x": "Tiếp nhận các thông tin thực tế phát sinh chi phí thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế TNCN vá các thuế khác"
+    "x": "Tiếp nhận các thông tin thực tế phát sinh chi phí thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế TNCN vá các thuế khác",
+    "xe": "Receive actual information on VAT, CIT, PIT and other tax costs incurred"
    },
    {
     "t": "li",
-    "x": "Thống kê và tổng hợp các số liệu thuế lũy kế của niên độ tài chính mà Công ty khách hàng có nhu cầu cần tư vấn"
+    "x": "Thống kê và tổng hợp các số liệu thuế lũy kế của niên độ tài chính mà Công ty khách hàng có nhu cầu cần tư vấn",
+    "xe": "Compile and summarise accumulated tax figures for the fiscal year on which the client needs advice"
    },
    {
     "t": "li",
-    "x": "Phân loại, phân tích số liệu phát sinh chi phí để có các tỉ lệ cơ cấu thành phần chi phí thuế trong tổng chi phí thuế cần cần đối"
+    "x": "Phân loại, phân tích số liệu phát sinh chi phí để có các tỉ lệ cơ cấu thành phần chi phí thuế trong tổng chi phí thuế cần cần đối",
+    "xe": "Classify and analyse cost data to determine the composition of tax costs within total costs to be balanced"
    },
    {
     "t": "li",
-    "x": "Phân tích chi phí giá vốn hàng bán, chi phí bán hàng, chi phí quản lý doanh nghiệp, chi phí lãi vay, chi phí khấu hao, chi phí khác...trong tổng chi phí để cân đối chi phí hợp lý khi tính thuế TNDN"
+    "x": "Phân tích chi phí giá vốn hàng bán, chi phí bán hàng, chi phí quản lý doanh nghiệp, chi phí lãi vay, chi phí khấu hao, chi phí khác...trong tổng chi phí để cân đối chi phí hợp lý khi tính thuế TNDN",
+    "xe": "Analyse cost of goods sold, selling expenses, administrative expenses, interest, depreciation and other costs within total costs to balance reasonable costs when calculating CIT"
    },
    {
     "t": "li",
-    "x": "Tư vấn thành phần cơ cấu các tỉ lệ chi phí hợp lý trong tổng số liệu chi phí tính thuế thu nhập doanh nghiệp, có thể cân đối cho năm tài chính sắp đến hạn báo cáo nhưng cần điều chỉnh cho cân đối hơn cho phù hợp định mức hoặc thực tế doanh thu"
+    "x": "Tư vấn thành phần cơ cấu các tỉ lệ chi phí hợp lý trong tổng số liệu chi phí tính thuế thu nhập doanh nghiệp, có thể cân đối cho năm tài chính sắp đến hạn báo cáo nhưng cần điều chỉnh cho cân đối hơn cho phù hợp định mức hoặc thực tế doanh thu",
+    "xe": "Advise on a reasonable cost structure within total CIT-deductible costs, which can be balanced for the upcoming fiscal year to better fit norms or actual revenue"
    },
    {
     "t": "li",
-    "x": "Tư vấn điều chỉnh Báo cáo tài chính đã nộp cho phù hợp số liệu kiểm toán hoặc tư vấn hỗ trợ cân đối kế toán trong khi làm Báo cáo tài chính của niên độ hiện thời"
+    "x": "Tư vấn điều chỉnh Báo cáo tài chính đã nộp cho phù hợp số liệu kiểm toán hoặc tư vấn hỗ trợ cân đối kế toán trong khi làm Báo cáo tài chính của niên độ hiện thời",
+    "xe": "Advise on adjusting filed financial statements to match audit figures, or support balancing the accounts while preparing current-year financial statements"
    },
    {
     "t": "li",
-    "x": "Thực hiện rà soát số liệu đáp ứng nhu cầu Quyết toán thuế theo từng năm cho Công ty khách hàng"
+    "x": "Thực hiện rà soát số liệu đáp ứng nhu cầu Quyết toán thuế theo từng năm cho Công ty khách hàng",
+    "xe": "Review figures for annual tax finalisation for the client"
    },
    {
     "t": "li",
-    "x": "Thực hiện gỡ rối sổ sách, hoàn chỉnh các thiếu sót, sai lệch trong quá trình ghi chép sổ sách của các kế toán viên"
+    "x": "Thực hiện gỡ rối sổ sách, hoàn chỉnh các thiếu sót, sai lệch trong quá trình ghi chép sổ sách của các kế toán viên",
+    "xe": "Untangle accounting books and fix omissions and errors made by bookkeepers"
    },
    {
     "t": "li",
-    "x": "Thực hiện đại diện Công ty khách hàng tiếp xúc với Cơ quan thuế trong quá trình giải thích số liệu báo cáo tài chính đã nộp sau khi có các rà soát và điều chỉnh Báo cáo tài chính"
+    "x": "Thực hiện đại diện Công ty khách hàng tiếp xúc với Cơ quan thuế trong quá trình giải thích số liệu báo cáo tài chính đã nộp sau khi có các rà soát và điều chỉnh Báo cáo tài chính",
+    "xe": "Represent the client before the tax authority in explaining filed financial statements after review and adjustment"
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ"
+    "x": "Báo phí dịch vụ",
+    "xe": "Service fees"
    },
    {
     "t": "bieuphi",
     "src": "bang-gia-dich-vu-tu-van-thue-1.png"
    }
-  ]
+  ],
+  "titleEn": "Tax consulting services"
  },
  {
   "path": "ke-toan-tai-chinh/thiet-lap-he-thong-tai-chinh-doanh-nghiep",
@@ -600,68 +723,83 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "li",
-    "x": "Tham gia tiếp cận qui trình hoạt động sản xuất kinh doanh của Công ty khách hàng như một Kế toán quản trị sản xuất để thiết lập các phối hợp hoạt động sản xuất với hoạt động ghi chép số liệu kế toán phát sinh mỗi ngày cho Bộ phận kế toán"
+    "x": "Tham gia tiếp cận qui trình hoạt động sản xuất kinh doanh của Công ty khách hàng như một Kế toán quản trị sản xuất để thiết lập các phối hợp hoạt động sản xuất với hoạt động ghi chép số liệu kế toán phát sinh mỗi ngày cho Bộ phận kế toán",
+    "xe": "Study the client's production and business processes as a production management accountant to link production activities with daily recording of accounting data for the accounting department"
    },
    {
     "t": "li",
-    "x": "Hoàn tất phương án vận hành hoạt động cho Bộ phận kế toán, cơ cấu tổ chức nhân sự cần thiết, các phương tiện quản lý cần thiết và các báo cáo cần thiết để vận hành hoạt động sản xuất kinh doanh thông qua số liệu ghi chép của kế toán"
+    "x": "Hoàn tất phương án vận hành hoạt động cho Bộ phận kế toán, cơ cấu tổ chức nhân sự cần thiết, các phương tiện quản lý cần thiết và các báo cáo cần thiết để vận hành hoạt động sản xuất kinh doanh thông qua số liệu ghi chép của kế toán",
+    "xe": "Complete the operating plan for the accounting department, the necessary staffing structure, management tools and reports needed to run production and business through accounting records"
    },
    {
     "t": "li",
-    "x": "Hoàn tất qui trình quản lý vốn lưu động đáp ứng cung tiêu sản xuất; qui trình nhập xuất tồn kho; qui trình bán hàng và mua hàng cũng như các qui trình con khác... Trong cả qui trình quản lý sản xuất"
+    "x": "Hoàn tất qui trình quản lý vốn lưu động đáp ứng cung tiêu sản xuất; qui trình nhập xuất tồn kho; qui trình bán hàng và mua hàng cũng như các qui trình con khác... Trong cả qui trình quản lý sản xuất",
+    "xe": "Complete the working-capital management process to support production supply; inventory in/out process; sales and purchasing processes and other sub-processes… across production management"
    },
    {
     "t": "li",
-    "x": "Xây dựng cơ cấu nhân sự quản lý tài chính kế toán thông qua hệ thống thông tin quản trị theo phần hành nghiệp vụ kế toán để phản ánh kịp thời các phát sinh của quá trình sản xuất"
+    "x": "Xây dựng cơ cấu nhân sự quản lý tài chính kế toán thông qua hệ thống thông tin quản trị theo phần hành nghiệp vụ kế toán để phản ánh kịp thời các phát sinh của quá trình sản xuất",
+    "xe": "Build a finance and accounting staffing structure through a management information system by accounting function to reflect production events promptly"
    },
    {
     "t": "li",
-    "x": "Xây dựng hệ thống thông tin quản trị kế toán (phần mềm kế toán), hệ thống quản lý chi tiết và tích hợp số liệu lũy kế để tạo thành hệ thống Báo cáo tài chính và Báo cáo Quản trị định kỳ thường xuyên đáp ứng cho việc xác định hiệu quả hoạt động sản xuất kinh doanh"
+    "x": "Xây dựng hệ thống thông tin quản trị kế toán (phần mềm kế toán), hệ thống quản lý chi tiết và tích hợp số liệu lũy kế để tạo thành hệ thống Báo cáo tài chính và Báo cáo Quản trị định kỳ thường xuyên đáp ứng cho việc xác định hiệu quả hoạt động sản xuất kinh doanh",
+    "xe": "Build the management accounting information system (accounting software), detailed management system and accumulated data integration to produce regular financial and management reports for assessing business performance"
    },
    {
     "t": "li",
-    "x": "Hướng dẫn kế toán phần hành các cách thức thực hiện ghi chép sổ sách, ghi chép số liệu kế toán, xác định chi phí giá vốn, chi phí sản phẩm dở dang, chi phí phân bổ, khấu hao, chi phí bán hàng, chi phí quản lý doanh nghiệp và các chi phí khác thống nhất theo qui định kế toán hiện hành"
+    "x": "Hướng dẫn kế toán phần hành các cách thức thực hiện ghi chép sổ sách, ghi chép số liệu kế toán, xác định chi phí giá vốn, chi phí sản phẩm dở dang, chi phí phân bổ, khấu hao, chi phí bán hàng, chi phí quản lý doanh nghiệp và các chi phí khác thống nhất theo qui định kế toán hiện hành",
+    "xe": "Guide functional accountants on bookkeeping, recording accounting data, determining cost of goods, work in progress, allocations, depreciation, selling, administrative and other expenses in line with current accounting rules"
    },
    {
     "t": "li",
-    "x": "Hướng dẫn kế toán tổng hợp thực hiện lập các Báo cáo tổng hợp, các báo cáo chi tiết và các báo cáo quản trị theo yêu cầu quản lý của Bộ phận điều hành sản xuất. Thiết lập đính kèm biểu mẫu và qui trình tổng hợp các số liệu để báo cáo."
+    "x": "Hướng dẫn kế toán tổng hợp thực hiện lập các Báo cáo tổng hợp, các báo cáo chi tiết và các báo cáo quản trị theo yêu cầu quản lý của Bộ phận điều hành sản xuất. Thiết lập đính kèm biểu mẫu và qui trình tổng hợp các số liệu để báo cáo.",
+    "xe": "Guide the general accountant to prepare summary, detailed and management reports as required by production management, with attached templates and data compilation procedures."
    },
    {
     "t": "li",
-    "x": "Các hoạt động set up khác theo từng ngành hàng sản xuất riêng biệt sẽ có các qui trình thu thập số liệu kế toán khác nhau."
+    "x": "Các hoạt động set up khác theo từng ngành hàng sản xuất riêng biệt sẽ có các qui trình thu thập số liệu kế toán khác nhau.",
+    "xe": "Other set-up work for specific industries will involve different accounting data collection processes."
    },
    {
     "t": "p",
     "x": "Mục tiêu của việc set up giúp đảm bảo tối ưu hóa thời gian, chi phí, nhân lực để có được kết quả số liệu kế toán sát với thực tế quá trình sản xuất kinh doanh và thực hiện theo đúng các qui định trong quản lý nghiệp vụ kế toán của Bộ phận tài chính kế toán Công ty. Ngoài ra, việc báo cáo số liệu phát sinh tổng hợp và phân tích chính xác sẽ giúp cho quá trình điều chỉnh hoặc cân đối sản xuất đạt hiệu quả cao hơn, việc vận hành ngày càng có tính khoa học hơn giúp gia tăng lợi nhuận kinh doanh của cả hệ thống sản xuất kinh doanh ngày càng mở rộng.",
-    "em": true
+    "em": true,
+    "xe": "The goal of the set-up is to optimise time, cost and manpower so accounting figures closely reflect actual production and business and comply with the regulations governing the Company's finance and accounting department. Accurate summary reporting and analysis also make production adjustments and balancing more effective, operations more systematic, and help grow the profits of an expanding business."
    },
    {
     "t": "p",
     "x": "Công việc set up được tiến hành trực tiếp tại Công ty khách hàng hoặc tại VP Công ty Hồng Đức dựa trên các dữ liệu do Bộ phận kế toán trưởng Công ty Hồng Đức tham gia tìm hiểu qui trình quản lý sản xuất của Công ty khách hàng",
-    "em": true
+    "em": true,
+    "xe": "Set-up work is carried out at the client's premises or at Hong Duc's office, based on data gathered by Hong Duc's chief accountant team while studying the client's production management processes"
    },
    {
     "t": "li",
-    "x": "Thời gian set up thường từ 1-3 tháng tùy theo đặc thù ngành nghề và qui mô sản xuất."
+    "x": "Thời gian set up thường từ 1-3 tháng tùy theo đặc thù ngành nghề và qui mô sản xuất.",
+    "xe": "Set-up usually takes 1–3 months depending on the industry and scale of production."
    },
    {
     "t": "p",
     "x": "Quá trình chuyển giao để Công ty khách hàng sử dụng Qui trình vận hành hệ thống tài chính kế toán sẽ có bao gồm: Qui trình, Biểu mẫu, Tập huấn kế toán, Phần mềm kế toán và các Mẫu biểu phân tích tài chính, Báo cáo kế toán quản trị ... Theo yêu cầu của Công ty khách hàng.",
-    "em": true
+    "em": true,
+    "xe": "Handover for the client to operate the finance and accounting system includes: processes, templates, accounting training, accounting software, financial analysis templates and management accounting reports… as required by the client."
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ"
+    "x": "Báo phí dịch vụ",
+    "xe": "Service fees"
    },
    {
     "t": "bieuphi",
     "src": "bang-gia-dich-tcdn-01.png"
    }
-  ]
+  ],
+  "titleEn": "Corporate financial system set-up"
  },
  {
   "path": "dich-vu-doanh-nghiep",
@@ -681,7 +819,8 @@
     "t": "img",
     "src": "screenshot-2.png"
    }
-  ]
+  ],
+  "titleEn": "Corporate legal services"
  },
  {
   "path": "dich-vu-doanh-nghiep/dich-vu-lien-quan-cong-ty-va-nguoi-dai-dien-nuoc-ngoai",
@@ -691,7 +830,8 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Báo phí dịch vụ thông thường"
+    "x": "Báo phí dịch vụ thông thường",
+    "xe": "Standard service fees"
    },
    {
     "t": "bieuphi",
@@ -713,7 +853,8 @@
     "t": "bieuphi",
     "src": "giay-phep-ng-nuoc-ngoai.png"
    }
-  ]
+  ],
+  "titleEn": "Services for companies and foreign representatives"
  },
  {
   "path": "dich-vu-doanh-nghiep/dich-vu-thanh-lap-cong-ty-von-nuoc-ngoai",
@@ -725,7 +866,8 @@
     "t": "img",
     "src": "it.png"
    }
-  ]
+  ],
+  "titleEn": "Foreign-invested company formation"
  },
  {
   "path": "dich-vu-doanh-nghiep/dich-vu-thanh-lap-cong-ty-von-trong-nuoc",
@@ -735,115 +877,143 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "li",
-    "x": "Tư vấn trực tiếp cho khách hàng về mã ngành nghề, vốn điều lệ, các thông tin cần thiết khi lập hồ sơ thành lập Công ty theo qui định"
+    "x": "Tư vấn trực tiếp cho khách hàng về mã ngành nghề, vốn điều lệ, các thông tin cần thiết khi lập hồ sơ thành lập Công ty theo qui định",
+    "xe": "Advise the client directly on business lines, charter capital and the information needed to prepare a company formation dossier as required"
    },
    {
     "t": "sub",
-    "x": "Loại hình Công ty TNHH Một Thành viên"
+    "x": "Loại hình Công ty TNHH Một Thành viên",
+    "xe": "Single-member limited liability company"
    },
    {
     "t": "sub",
-    "x": "Loại hình Công ty TNHH Hai Thành viên"
+    "x": "Loại hình Công ty TNHH Hai Thành viên",
+    "xe": "Multi-member limited liability company"
    },
    {
     "t": "sub",
-    "x": "Loại hình Công ty Cổ phần"
+    "x": "Loại hình Công ty Cổ phần",
+    "xe": "Joint stock company"
    },
    {
     "t": "li",
-    "x": "Soạn thảo hồ sơ theo Qui định của Phòng đăng ký kinh doanh - Sở Kế Hoạch và Đầu tư TP.HCM hoặc P.ĐKKD nơi Công ty thành lập"
+    "x": "Soạn thảo hồ sơ theo Qui định của Phòng đăng ký kinh doanh - Sở Kế Hoạch và Đầu tư TP.HCM hoặc P.ĐKKD nơi Công ty thành lập",
+    "xe": "Prepare the dossier in line with the Business Registration Office – Ho Chi Minh City Department of Planning and Investment, or the registration office where the company is formed"
    },
    {
     "t": "li",
-    "x": "Giao dịch có thể tiến hành tại VP khách hàng hoặc VP Công ty Hồng Đức"
+    "x": "Giao dịch có thể tiến hành tại VP khách hàng hoặc VP Công ty Hồng Đức",
+    "xe": "Meetings can take place at the client's office or at Hong Duc's office"
    },
    {
     "t": "li",
-    "x": "Bàn giao Giấy phép đăng ký kinh doanh, các hồ sơ lưu và con dấu Công ty tại VP khách hàng"
+    "x": "Bàn giao Giấy phép đăng ký kinh doanh, các hồ sơ lưu và con dấu Công ty tại VP khách hàng",
+    "xe": "Hand over the Business Registration Certificate, file copies and company seal at the client's office"
    },
    {
     "t": "li",
-    "x": "Công ty dịch vụ đại diện khách hàng theo Ủy quyền nộp hồ sơ thành lập Công ty"
+    "x": "Công ty dịch vụ đại diện khách hàng theo Ủy quyền nộp hồ sơ thành lập Công ty",
+    "xe": "The service company represents the client under authorisation to file the formation dossier"
    },
    {
     "t": "li",
-    "x": "Công ty dịch vụ đại diện nhận bản chính Giấy phép thành lập Công ty, bàn giao lại cho khách hàng"
+    "x": "Công ty dịch vụ đại diện nhận bản chính Giấy phép thành lập Công ty, bàn giao lại cho khách hàng",
+    "xe": "The service company receives the original formation certificate on the client's behalf and hands it over"
    },
    {
     "t": "li",
-    "x": "Công ty dịch vụ soạn thảo các nội dung đăng bố cáo thành lập Công ty theo qui định"
+    "x": "Công ty dịch vụ soạn thảo các nội dung đăng bố cáo thành lập Công ty theo qui định",
+    "xe": "The service company drafts the company formation announcement as required"
    },
    {
     "t": "li",
-    "x": "Công ty dịch vụ đại diện khách hàng khắc dấu Mộc tròn Công ty và hoàn tất đăng ký mẫu dấu, soạn thông báo mẫu dấu, bàn giao lại cho khách hàng"
+    "x": "Công ty dịch vụ đại diện khách hàng khắc dấu Mộc tròn Công ty và hoàn tất đăng ký mẫu dấu, soạn thông báo mẫu dấu, bàn giao lại cho khách hàng",
+    "xe": "The service company has the round company seal made on the client's behalf, completes seal registration, drafts the seal notice and hands it over"
    },
    {
     "t": "h",
-    "x": "Các công việc sau khi hoàn tất nhận Giấy phép ĐKKD"
+    "x": "Các công việc sau khi hoàn tất nhận Giấy phép ĐKKD",
+    "xe": "Work after receiving the Business Registration Certificate"
    },
    {
     "t": "li",
-    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD"
+    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD",
+    "xe": "Prepare the initial tax registration dossier for the tax authority directly managing the Company, as notified by the Business Registration Office"
    },
    {
     "t": "li",
-    "x": "Khách hàng mở tài khoản giao dịch thanh toán và nộp thuế điện tử cho Công ty"
+    "x": "Khách hàng mở tài khoản giao dịch thanh toán và nộp thuế điện tử cho Công ty",
+    "xe": "The client opens a payment account and an e-tax payment account for the Company"
    },
    {
     "t": "li",
-    "x": "Đăng ký mua Token ký số và ký Hợp đồng dịch vụ với đơn vị cung cấp chữ ký số"
+    "x": "Đăng ký mua Token ký số và ký Hợp đồng dịch vụ với đơn vị cung cấp chữ ký số",
+    "xe": "Register a digital-signature token and sign a service contract with a digital-signature provider"
    },
    {
     "t": "li",
-    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD"
+    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD",
+    "xe": "Prepare the initial tax registration dossier for the tax authority directly managing the Company, as notified by the Business Registration Office"
    },
    {
     "t": "li",
-    "x": "Lập tờ khai và nộp Thuế môn bài cho Công ty qua mạng nộp thuế điện tử"
+    "x": "Lập tờ khai và nộp Thuế môn bài cho Công ty qua mạng nộp thuế điện tử",
+    "xe": "Prepare and pay the business licence tax online via e-tax"
    },
    {
     "t": "li",
-    "x": "Hỗ trợ thực hiện làm Bảng Tên Công ty, Logo thương hiệu, thiết kế in ấn các tài liệu quảng cáo trong giai đoạn khời đầu kinh doanh của Công ty"
+    "x": "Hỗ trợ thực hiện làm Bảng Tên Công ty, Logo thương hiệu, thiết kế in ấn các tài liệu quảng cáo trong giai đoạn khời đầu kinh doanh của Công ty",
+    "xe": "Support with the company signboard, brand logo and design and printing of promotional materials in the start-up phase"
    },
    {
     "t": "h",
-    "x": "Thông tin khách hàng cung cấp"
+    "x": "Thông tin khách hàng cung cấp",
+    "xe": "Information provided by the client"
    },
    {
     "t": "li",
-    "x": "CMND có công chứng của người đại diện pháp luật đứng tên trên Giấy phép Công ty TNHH MTV"
+    "x": "CMND có công chứng của người đại diện pháp luật đứng tên trên Giấy phép Công ty TNHH MTV",
+    "xe": "Notarised ID card of the legal representative named on the licence of a single-member LLC"
    },
    {
     "t": "li",
-    "x": "CMND có công chứng của các thành viên góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty TNHH Hai Thành viên"
+    "x": "CMND có công chứng của các thành viên góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty TNHH Hai Thành viên",
+    "xe": "Notarised ID cards of the contributing members and legal representative named on the licence of a multi-member LLC"
    },
    {
     "t": "li",
-    "x": "CMND có công chứng của các cổ đông góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty Cổ phần"
+    "x": "CMND có công chứng của các cổ đông góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty Cổ phần",
+    "xe": "Notarised ID cards of the shareholders and legal representative named on the licence of a joint stock company"
    },
    {
     "t": "li",
-    "x": "Bản tỉ lệ góp vốn đăng ký của các Cổ đông thuộc Hội Đồng Quản Trị Công ty Cổ Phần để lập hồ sơ đăng ký kinh doanh lần đầu"
+    "x": "Bản tỉ lệ góp vốn đăng ký của các Cổ đông thuộc Hội Đồng Quản Trị Công ty Cổ Phần để lập hồ sơ đăng ký kinh doanh lần đầu",
+    "xe": "Registered capital contribution ratios of the shareholders on the Board of Directors of the joint stock company for the initial registration dossier"
    },
    {
     "t": "li",
-    "x": "Khách hàng xác nhận danh sách Mã ngành nghề đăng ký kinh doanh cho Công ty Hồng Đức"
+    "x": "Khách hàng xác nhận danh sách Mã ngành nghề đăng ký kinh doanh cho Công ty Hồng Đức",
+    "xe": "The client confirms the list of registered business lines with Hong Duc"
    },
    {
     "t": "li",
-    "x": "Khách hàng ký tên vào tất cả các hồ sơ cần thiết để hoàn tất thủ tục ban đầu"
+    "x": "Khách hàng ký tên vào tất cả các hồ sơ cần thiết để hoàn tất thủ tục ban đầu",
+    "xe": "The client signs all documents needed to complete the initial procedures"
    },
    {
     "t": "li",
-    "x": "Đối với Công ty Cổ phần, các thành viên thuộc Hội đồng quản trị Công ty phải có đầy đủ chữ ký trên hồ sơ hoặc có ủy quyền cho người ký hồ sơ"
+    "x": "Đối với Công ty Cổ phần, các thành viên thuộc Hội đồng quản trị Công ty phải có đầy đủ chữ ký trên hồ sơ hoặc có ủy quyền cho người ký hồ sơ",
+    "xe": "For a joint stock company, all Board members must sign the dossier or authorise a signatory"
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ thành lập công ty mới và các dịch vụ khác liên quan"
+    "x": "Báo phí dịch vụ thành lập công ty mới và các dịch vụ khác liên quan",
+    "xe": "Fees for new company formation and related services"
    },
    {
     "t": "bieuphi",
@@ -857,7 +1027,8 @@
     "t": "img",
     "src": "vay-tien-0304143607.jpg"
    }
-  ]
+  ],
+  "titleEn": "Domestic company formation"
  },
  {
   "path": "dai-ly-lien-ket",
@@ -873,7 +1044,8 @@
     "t": "img",
     "src": "80b89363ae8e48d0119f.jpg"
    }
-  ]
+  ],
+  "titleEn": "Partner agency"
  },
  {
   "path": "dai-ly-lien-ket/phan-mem-quan-ly-ke-toan-tai-chinh-misa-amis-misa-sme-net",
@@ -905,7 +1077,8 @@
     "t": "img",
     "src": "dai-ly-phan-phoi-18.jpg"
    }
-  ]
+  ],
+  "titleEn": "MISA AMIS; MISA SME.NET financial accounting software"
  },
  {
   "path": "dai-ly-lien-ket/phan-mem-hoa-don-dien-tu-misa-meinvoice",
@@ -933,7 +1106,8 @@
     "t": "img",
     "src": "dai-ly-phan-phoi-11.jpg"
    }
-  ]
+  ],
+  "titleEn": "MISA meInvoice e-invoice software"
  },
  {
   "path": "dai-ly-lien-ket/phan-mem-xu-ly-hoa-don-dau-vao-misa-inbot",
@@ -943,13 +1117,15 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Đối chiếu kiểm tra hóa đơn mua vào từ hệ thống tổng cục thuế"
+    "x": "Đối chiếu kiểm tra hóa đơn mua vào từ hệ thống tổng cục thuế",
+    "xe": "Reconcile and check purchase invoices against the General Department of Taxation system"
    },
    {
     "t": "img",
     "src": "dai-ly-phan-phoi-3.jpg"
    }
-  ]
+  ],
+  "titleEn": "MISA Inbot input-invoice processing software"
  },
  {
   "path": "dai-ly-lien-ket/phan-mem-chu-ky-so-misa-esign",
@@ -981,7 +1157,8 @@
     "t": "img",
     "src": "dai-ly-phan-phoi-17.jpg"
    }
-  ]
+  ],
+  "titleEn": "MISA eSign digital-signature software"
  },
  {
   "path": "dai-ly-lien-ket/phan-mem-quan-ly-bhxh-amis",
@@ -993,7 +1170,8 @@
     "t": "img",
     "src": "dai-ly-phan-phoi-5.jpg"
    }
-  ]
+  ],
+  "titleEn": "AMIS social-insurance management software"
  },
  {
   "path": "dai-ly-lien-ket/phan-mem-quan-ly-thue-thu-nhap-ca-nhan-amis",
@@ -1003,13 +1181,15 @@
   "blocks": [
    {
     "t": "p",
-    "x": "Cập nhật và truy xuất theo giao diện AMIS MISA"
+    "x": "Cập nhật và truy xuất theo giao diện AMIS MISA",
+    "xe": "Update and retrieve through the AMIS MISA interface"
    },
    {
     "t": "img",
     "src": "dai-ly-phan-phoi-6.jpg"
    }
-  ]
+  ],
+  "titleEn": "AMIS personal income tax management software"
  },
  {
   "path": "thanh-lap-cong-ty-von-nuoc-ngoai-chuyen-nhuong-100-tu-von-trong-nuoc",
@@ -1019,131 +1199,162 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "p",
     "x": "Các công việc thành lập Công ty Cổ phần vốn trong nước của người Việt và chuyển nhượng hoàn toàn vốn cho người nước ngoài.",
-    "em": true
+    "em": true,
+    "xe": "Forming a domestically owned joint stock company of Vietnamese shareholders and transferring all of its capital to foreign investors."
    },
    {
     "t": "li",
-    "x": "Tư vấn trực tiếp cho khách hàng về mã ngành nghề, vốn điều lệ, các thông tin cần thiết khi lập hồ sơ thành lập Công ty theo qui định"
+    "x": "Tư vấn trực tiếp cho khách hàng về mã ngành nghề, vốn điều lệ, các thông tin cần thiết khi lập hồ sơ thành lập Công ty theo qui định",
+    "xe": "Advise the client directly on business lines, charter capital and the information needed to prepare a company formation dossier as required"
    },
    {
     "t": "sub",
-    "x": "Loại hình Công ty Cổ phần"
+    "x": "Loại hình Công ty Cổ phần",
+    "xe": "Joint stock company"
    },
    {
     "t": "li",
-    "x": "Soạn thảo hồ sơ theo Qui định của Phòng đăng ký kinh doanh - Sở Kế Hoạch và Đầu tư TP.HCM hoặc P.ĐKKD nơi Công ty thành lập"
+    "x": "Soạn thảo hồ sơ theo Qui định của Phòng đăng ký kinh doanh - Sở Kế Hoạch và Đầu tư TP.HCM hoặc P.ĐKKD nơi Công ty thành lập",
+    "xe": "Prepare the dossier in line with the Business Registration Office – Ho Chi Minh City Department of Planning and Investment, or the registration office where the company is formed"
    },
    {
     "t": "li",
-    "x": "Giao dịch có thể tiến hành tại VP khách hàng hoặc VP Công ty Hồng Đức"
+    "x": "Giao dịch có thể tiến hành tại VP khách hàng hoặc VP Công ty Hồng Đức",
+    "xe": "Meetings can take place at the client's office or at Hong Duc's office"
    },
    {
     "t": "li",
-    "x": "Bàn giao Giấy phép đăng ký kinh doanh, các hồ sơ lưu và con dấu Công ty tại VP khách hàng"
+    "x": "Bàn giao Giấy phép đăng ký kinh doanh, các hồ sơ lưu và con dấu Công ty tại VP khách hàng",
+    "xe": "Hand over the Business Registration Certificate, file copies and company seal at the client's office"
    },
    {
     "t": "li",
-    "x": "Công ty dịch vụ đại diện khách hàng theo Ủy quyền nộp hồ sơ thành lập Công ty"
+    "x": "Công ty dịch vụ đại diện khách hàng theo Ủy quyền nộp hồ sơ thành lập Công ty",
+    "xe": "The service company represents the client under authorisation to file the formation dossier"
    },
    {
     "t": "li",
-    "x": "Công ty dịch vụ đại diện nhận bản chính Giấy phép thành lập Công ty, bàn giao lại cho khách hàng"
+    "x": "Công ty dịch vụ đại diện nhận bản chính Giấy phép thành lập Công ty, bàn giao lại cho khách hàng",
+    "xe": "The service company receives the original formation certificate on the client's behalf and hands it over"
    },
    {
     "t": "li",
-    "x": "Công ty dịch vụ soạn thảo các nội dung đăng bố cáo thành lập Công ty theo qui định"
+    "x": "Công ty dịch vụ soạn thảo các nội dung đăng bố cáo thành lập Công ty theo qui định",
+    "xe": "The service company drafts the company formation announcement as required"
    },
    {
     "t": "li",
-    "x": "Công ty dịch vụ đại diện khách hàng khắc dấu Mộc tròn Công ty và hoàn tất đăng ký mẫu dấu, soạn thông báo mẫu dấu, bàn giao lại cho khách hàng"
+    "x": "Công ty dịch vụ đại diện khách hàng khắc dấu Mộc tròn Công ty và hoàn tất đăng ký mẫu dấu, soạn thông báo mẫu dấu, bàn giao lại cho khách hàng",
+    "xe": "The service company has the round company seal made on the client's behalf, completes seal registration, drafts the seal notice and hands it over"
    },
    {
     "t": "h",
-    "x": "Các công việc sau khi hoàn tất nhận Giấy phép ĐKKD"
+    "x": "Các công việc sau khi hoàn tất nhận Giấy phép ĐKKD",
+    "xe": "Work after receiving the Business Registration Certificate"
    },
    {
     "t": "li",
-    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD"
+    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD",
+    "xe": "Prepare the initial tax registration dossier for the tax authority directly managing the Company, as notified by the Business Registration Office"
    },
    {
     "t": "li",
-    "x": "Khách hàng mở tài khoản giao dịch thanh toán và nộp thuế điện tử cho Công ty"
+    "x": "Khách hàng mở tài khoản giao dịch thanh toán và nộp thuế điện tử cho Công ty",
+    "xe": "The client opens a payment account and an e-tax payment account for the Company"
    },
    {
     "t": "li",
-    "x": "Đăng ký mua Token ký số và ký Hợp đồng dịch vụ với đơn vị cung cấp chữ ký số"
+    "x": "Đăng ký mua Token ký số và ký Hợp đồng dịch vụ với đơn vị cung cấp chữ ký số",
+    "xe": "Register a digital-signature token and sign a service contract with a digital-signature provider"
    },
    {
     "t": "li",
-    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD"
+    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD",
+    "xe": "Prepare the initial tax registration dossier for the tax authority directly managing the Company, as notified by the Business Registration Office"
    },
    {
     "t": "li",
-    "x": "Lập tờ khai và nộp Thuế môn bài cho Công ty qua mạng nộp thuế điện tử"
+    "x": "Lập tờ khai và nộp Thuế môn bài cho Công ty qua mạng nộp thuế điện tử",
+    "xe": "Prepare and pay the business licence tax online via e-tax"
    },
    {
     "t": "li",
-    "x": "Hỗ trợ thực hiện làm Bảng Tên Công ty, Logo thương hiệu, thiết kế in ấn các tài liệu quảng cáo trong giai đoạn khời đầu kinh doanh của Công ty"
+    "x": "Hỗ trợ thực hiện làm Bảng Tên Công ty, Logo thương hiệu, thiết kế in ấn các tài liệu quảng cáo trong giai đoạn khời đầu kinh doanh của Công ty",
+    "xe": "Support with the company signboard, brand logo and design and printing of promotional materials in the start-up phase"
    },
    {
     "t": "h",
-    "x": "Thông tin khách hàng cung cấp"
+    "x": "Thông tin khách hàng cung cấp",
+    "xe": "Information provided by the client"
    },
    {
     "t": "li",
-    "x": "CMND có công chứng của các cổ đông góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty Cổ phần"
+    "x": "CMND có công chứng của các cổ đông góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty Cổ phần",
+    "xe": "Notarised ID cards of the shareholders and legal representative named on the licence of a joint stock company"
    },
    {
     "t": "li",
-    "x": "Bản tỉ lệ góp vốn đăng ký của các Cổ đông thuộc Hội Đồng Quản Trị Công ty Cổ Phần để lập hồ sơ đăng ký kinh doanh lần đầu"
+    "x": "Bản tỉ lệ góp vốn đăng ký của các Cổ đông thuộc Hội Đồng Quản Trị Công ty Cổ Phần để lập hồ sơ đăng ký kinh doanh lần đầu",
+    "xe": "Registered capital contribution ratios of the shareholders on the Board of Directors of the joint stock company for the initial registration dossier"
    },
    {
     "t": "li",
-    "x": "Khách hàng xác nhận danh sách Mã ngành nghề đăng ký kinh doanh cho Công ty Hồng Đức"
+    "x": "Khách hàng xác nhận danh sách Mã ngành nghề đăng ký kinh doanh cho Công ty Hồng Đức",
+    "xe": "The client confirms the list of registered business lines with Hong Duc"
    },
    {
     "t": "li",
-    "x": "Khách hàng ký tên vào tất cả các hồ sơ cần thiết để hoàn tất thủ tục ban đầu"
+    "x": "Khách hàng ký tên vào tất cả các hồ sơ cần thiết để hoàn tất thủ tục ban đầu",
+    "xe": "The client signs all documents needed to complete the initial procedures"
    },
    {
     "t": "li",
-    "x": "Đối với Công ty Cổ phần, các thành viên thuộc Hội đồng quản trị Công ty phải có đầy đủ chữ ký trên hồ sơ hoặc có ủy quyền cho người ký hồ sơ"
+    "x": "Đối với Công ty Cổ phần, các thành viên thuộc Hội đồng quản trị Công ty phải có đầy đủ chữ ký trên hồ sơ hoặc có ủy quyền cho người ký hồ sơ",
+    "xe": "For a joint stock company, all Board members must sign the dossier or authorise a signatory"
    },
    {
     "t": "p",
     "x": "Thông tin về hồ sơ chuyển nhượng cổ phần lại cho người nước ngoài: Tùy từng trường hợp cụ thể, Bộ phận Luật sư tư vấn sẽ trực tiếp hướng dẫn các thủ tục để hoàn tất việc chuyển nhượng vốn giữa các cổ đông trong và ngoài nước theo qui định.",
-    "em": true
+    "em": true,
+    "xe": "On the share transfer dossier to foreign investors: depending on each case, the consulting lawyers will guide the procedures directly to complete the transfer of capital between domestic and foreign shareholders as required."
    },
    {
     "t": "li",
-    "x": "Các hồ sơ, tài liệu liên quan việc thành lập Công ty vốn nước ngoài phải được dịch sang Tiếng Việt và có các xác nhận thị thực theo qui định Pháp luật"
+    "x": "Các hồ sơ, tài liệu liên quan việc thành lập Công ty vốn nước ngoài phải được dịch sang Tiếng Việt và có các xác nhận thị thực theo qui định Pháp luật",
+    "xe": "Dossiers and documents relating to the formation of a foreign-invested company must be translated into Vietnamese and legalised as required by law"
    },
    {
     "t": "li",
-    "x": "Tùy từng trường hợp cụ thể, đối với một số trường hợp về ngành nghề, chủng loại hàng hóa thuộc dự án đầu tư phải được cấp phép theo qui định của các Sở, Ban ngành có liên quan"
+    "x": "Tùy từng trường hợp cụ thể, đối với một số trường hợp về ngành nghề, chủng loại hàng hóa thuộc dự án đầu tư phải được cấp phép theo qui định của các Sở, Ban ngành có liên quan",
+    "xe": "Depending on the case, certain business lines or goods under an investment project must be licensed by the relevant departments and agencies"
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ"
+    "x": "Báo phí dịch vụ",
+    "xe": "Service fees"
    },
    {
     "t": "li",
-    "x": "Phí dịch vụ tùy theo từng trường hợp cụ thể"
+    "x": "Phí dịch vụ tùy theo từng trường hợp cụ thể",
+    "xe": "Service fees depend on each specific case"
    },
    {
     "t": "note",
-    "x": "Hồ sơ thành lập công ty vốn nước ngoài sẽ được tư vấn chi tiết, cụ thể theo lịch hẹn tư vấn của luật sư tư vấn thuộc đơn vị hợp tác của công ty Hồng Đức"
+    "x": "Hồ sơ thành lập công ty vốn nước ngoài sẽ được tư vấn chi tiết, cụ thể theo lịch hẹn tư vấn của luật sư tư vấn thuộc đơn vị hợp tác của công ty Hồng Đức",
+    "xe": "Foreign-invested company formation dossiers will be advised in detail at a scheduled consultation with lawyers from Hong Duc's partner firm"
    },
    {
     "t": "img",
     "src": "fdi-vao-viet-nam-cafef.jpg"
    }
-  ]
+  ],
+  "titleEn": "Foreign-invested company via 100% transfer from domestic capital"
  },
  {
   "path": "thanh-lap-cong-ty-von-nuoc-ngoai-theo-giay-phep-dau-tu-nuoc-ngoai",
@@ -1153,72 +1364,89 @@
   "blocks": [
    {
     "t": "h",
-    "x": "Công việc hoàn tất"
+    "x": "Công việc hoàn tất",
+    "xe": "Scope of work"
    },
    {
     "t": "p",
     "x": "Thành lập Công ty Vốn nước ngoài theo Giấy phép đầu tư được cấp.",
-    "em": true
+    "em": true,
+    "xe": "Forming a foreign-invested company under an issued Investment Licence."
    },
    {
     "t": "h",
-    "x": "Lập hồ sơ xin cấp Giấy phép đầu tư "
+    "x": "Lập hồ sơ xin cấp Giấy phép đầu tư ",
+    "xe": "Investment licence application dossier"
    },
    {
     "t": "li",
-    "x": "Bản sao hộ chiếu của người đại diện đầu tư nước ngoài"
+    "x": "Bản sao hộ chiếu của người đại diện đầu tư nước ngoài",
+    "xe": "Copy of the passport of the foreign investor's representative"
    },
    {
     "t": "li",
-    "x": "Chứng thư ngân hàng của đơn vị đầu tư nước ngoài"
+    "x": "Chứng thư ngân hàng của đơn vị đầu tư nước ngoài",
+    "xe": "Bank reference of the foreign investor"
    },
    {
     "t": "li",
-    "x": "Các văn bản liên quan đến dự án đầu tư: Thư giới thiệu, hồ sơ năng lực, chứng nhận …"
+    "x": "Các văn bản liên quan đến dự án đầu tư: Thư giới thiệu, hồ sơ năng lực, chứng nhận …",
+    "xe": "Documents relating to the investment project: introduction letter, company profile, certificates…"
    },
    {
     "t": "li",
-    "x": "Hợp đồng liên quan để cấp phép tại Trụ sở văn phòng dự án đầu tư"
+    "x": "Hợp đồng liên quan để cấp phép tại Trụ sở văn phòng dự án đầu tư",
+    "xe": "Contracts needed for licensing at the investment project's office"
    },
    {
     "t": "li",
-    "x": "Các hồ sơ, văn bản khác tùy vào từng trường hợp, từng lĩnh vực đầu tư cụ thể"
+    "x": "Các hồ sơ, văn bản khác tùy vào từng trường hợp, từng lĩnh vực đầu tư cụ thể",
+    "xe": "Other dossiers and documents depending on each case and investment sector"
    },
    {
     "t": "h",
-    "x": "Lập hồ sơ thành lập Công ty vốn ngoài nước"
+    "x": "Lập hồ sơ thành lập Công ty vốn ngoài nước",
+    "xe": "Foreign-invested company formation dossier"
    },
    {
     "t": "li",
-    "x": "Bản sao Giấy phép đầu tư"
+    "x": "Bản sao Giấy phép đầu tư",
+    "xe": "Copy of the Investment Licence"
    },
    {
     "t": "li",
-    "x": "Văn bản Ủy quyền của đơn vị đầu tư nước ngoài cho người đại diện đầu tư"
+    "x": "Văn bản Ủy quyền của đơn vị đầu tư nước ngoài cho người đại diện đầu tư",
+    "xe": "Letter of authorisation from the foreign investor to the investment representative"
    },
    {
     "t": "li",
-    "x": "Bản sao Hộ chiếu của người đại diện pháp luật Công ty"
+    "x": "Bản sao Hộ chiếu của người đại diện pháp luật Công ty",
+    "xe": "Copy of the passport of the Company's legal representative"
    },
    {
     "t": "li",
-    "x": "Điều lệ của Công ty vốn nước ngoài"
+    "x": "Điều lệ của Công ty vốn nước ngoài",
+    "xe": "Charter of the foreign-invested company"
    },
    {
     "t": "li",
-    "x": "Một số hồ sơ, văn bản có liên quan khác tùy theo ngành nghề đầu tư, tùy theo dự án đầu tư cụ thể"
+    "x": "Một số hồ sơ, văn bản có liên quan khác tùy theo ngành nghề đầu tư, tùy theo dự án đầu tư cụ thể",
+    "xe": "Other related dossiers and documents depending on the business line and specific investment project"
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ"
+    "x": "Báo phí dịch vụ",
+    "xe": "Service fees"
    },
    {
     "t": "note",
-    "x": "Hồ sơ thành lập công ty vốn nước ngoài sẽ được tư vấn chi tiết, cụ thể theo lịch hẹn tư vấn của luật sư tư vấn thuộc đơn vị hợp tác của công ty Hồng Đức"
+    "x": "Hồ sơ thành lập công ty vốn nước ngoài sẽ được tư vấn chi tiết, cụ thể theo lịch hẹn tư vấn của luật sư tư vấn thuộc đơn vị hợp tác của công ty Hồng Đức",
+    "xe": "Foreign-invested company formation dossiers will be advised in detail at a scheduled consultation with lawyers from Hong Duc's partner firm"
    },
    {
     "t": "h",
-    "x": "Báo phí dịch vụ thông thường"
+    "x": "Báo phí dịch vụ thông thường",
+    "xe": "Standard service fees"
    },
    {
     "t": "bieuphi",
@@ -1228,6 +1456,7 @@
     "t": "img",
     "src": "fdi-ccfh.jpg"
    }
-  ]
+  ],
+  "titleEn": "Foreign-invested company formation under a foreign investment licence"
  }
 ]
