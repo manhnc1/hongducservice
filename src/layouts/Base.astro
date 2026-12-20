@@ -33,7 +33,6 @@ const top = active.split('/')[0];
   <span class="util-r">
     <a href={tel(congTy.hotline[0])}>{congTy.hotline[0]}</a>
     <a href={`mailto:${congTy.email}`}>{congTy.email}</a>
-    <span class="lang"><a href={href('vi', path)} class:list={[{ on: lang === 'vi' }]} hreflang="vi">VI</a><a href={href('en', path)} class:list={[{ on: lang === 'en' }]} hreflang="en">EN</a></span>
   </span>
 </div></div>
 <header class="hdr"><div class="wrap hdr-in">
@@ -41,6 +40,7 @@ const top = active.split('/')[0];
     <img src={asset('logo-hong-duc.png')} alt="Hồng Đức" width="52" height="43">
     <span><strong>Hồng Đức</strong><small>{t(lang, 'tagline')}</small></span>
   </a>
+  <span class="lang-h" role="group" aria-label="Language"><a href={href('vi', path)} class:list={[{ on: lang === 'vi' }]} hreflang="vi" lang="vi" title="Tiếng Việt">VI</a><a href={href('en', path)} class:list={[{ on: lang === 'en' }]} hreflang="en" lang="en" title="English">EN</a></span>
   <input type="checkbox" id="mnav" class="mnav-cb" aria-label="Menu">
   <label for="mnav" class="mnav-btn" aria-hidden="true"><span></span><span></span><span></span></label>
   <nav class="nav" aria-label="Menu">
@@ -55,7 +55,6 @@ const top = active.split('/')[0];
     ))}
     <a href={href(lang, 'bang-gia')} class:list={['nl', { on: active === 'bang-gia' }]}>{t(lang, 'pricing')}</a>
     <a href={href(lang, 'lien-he')} class:list={['nl', { on: active === 'lien-he' }]}>{t(lang, 'contact')}</a>
-    <span class="lang lang-m"><a href={href('vi', path)} class:list={[{ on: lang === 'vi' }]}>Tiếng Việt</a><a href={href('en', path)} class:list={[{ on: lang === 'en' }]}>English</a></span>
     <a class="btn btn-ink nav-cta" href={zaloUrl(congTy.zalo[0])} target="_blank" rel="noopener">{t(lang, 'zaloCta')}</a>
   </nav>
 </div></header>
