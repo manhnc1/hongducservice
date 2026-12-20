@@ -1,0 +1,1233 @@
+[
+ {
+  "path": "gioi-thieu",
+  "title": "Giới thiệu",
+  "goc": "Giới Thiệu",
+  "parent": null,
+  "blocks": [
+   {
+    "t": "img",
+    "src": "screenshot-42.png"
+   },
+   {
+    "t": "h",
+    "x": "Thư ngỏ"
+   },
+   {
+    "t": "p",
+    "x": "Công ty TNHH Thương Mại Dịch Vụ Tư Vấn Đại Lý Thuế Hồng Đức được thành lập và đi vào hoạt động từ năm 2018 với lĩnh vực kinh doanh chính là dịch vụ tư vấn kế toán tài chính, dịch vụ thành lập doanh nghiệp và phân phối hàng hóa thương mại."
+   },
+   {
+    "t": "p",
+    "x": "Trong lĩnh vực kinh doanh dịch vụ, Công ty thực hiện các nội dung:"
+   },
+   {
+    "t": "sub",
+    "x": "Tư vấn kế toán tài chính – thuế."
+   },
+   {
+    "t": "sub",
+    "x": "Hoàn tất hồ sơ quyết toán, báo cáo kế toán tài chính doanh nghiệp."
+   },
+   {
+    "t": "sub",
+    "x": "Thiết lập hệ thống quản lý tài chính cho các loại hình Công ty, doanh nghiệp (SET UP)."
+   },
+   {
+    "t": "sub",
+    "x": "Dịch vụ tư vấn thành lập, thay đổi thông tin đăng ký cho Công ty, Doanh nghiệp…"
+   },
+   {
+    "t": "sub",
+    "x": "Đại lý phân phối các dịch vụ phầm mềm quản lý kế toán doanh nghiệp: MISA AMIS; MISA SME.NET; Khởi tạo và cung cấp dịch vụ hóa đơn điện tử MISA meINVOICE; Cung cấp phần mềm xử lý hóa đơn đầu vào MISA Inbot; Cung cấp Token chữ ký số MISA eSign; Cung cấp phần mềm quản lý BHXH AMIS; Cung cấp phần mềm quản lý thuế thu nhập cá nhân AMIS."
+   },
+   {
+    "t": "p",
+    "x": "Ngoài ra, trong lĩnh vực kinh doanh thương mại hàng hóa chất lượng xuất khẩu:"
+   },
+   {
+    "t": "p",
+    "x": "Công ty phân phối hàng hóa tiêu dùng thiết yếu giá sỉ cho các đối tác cửa hàng bán lẻ, các đơn vị tiêu thụ như Cơ quan, Công ty, Nhà hàng, Khu du lịch, Khách tiêu dùng với các sản phẩm như Cafe; Nước ép trái cây; Sữa trẻ em và người lớn...với tiêu chuẩn và chất lượng cao đáp ứng nhu cầu của người người tiêu dùng."
+   },
+   {
+    "t": "p",
+    "x": "Cùng với Thư ngỏ là các bản báo giá, brochure đính kèm để Quý Cơ quan, Công ty, Doanh nghiệp, là khách hàng tiềm năng tham khảo. Nếu các Đơn vị, khách hàng có nhu cầu về dịch vụ của Công ty Hồng Đức, vui lòng liên hệ để chúng tôi có các thông tin tư vấn chi tiết hơn."
+   },
+   {
+    "t": "p",
+    "x": "Chúng tôi luôn có các chương trình ưu đãi dành cho khách hàng sử dụng dịch vụ hoặc hàng hóa do Công ty phân phối cùng với chính sách huê hồng cạnh tranh theo thời gian."
+   },
+   {
+    "t": "img",
+    "src": "screenshot-2.png"
+   }
+  ]
+ },
+ {
+  "path": "gioi-thieu/tong-quan",
+  "title": "Tài chính doanh nghiệp",
+  "goc": "TÀI CHÍNH DOANH NGHIỆP",
+  "parent": "gioi-thieu",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Kinh doanh dịch vụ"
+   },
+   {
+    "t": "h",
+    "x": "Kế toán tài chính và tư vấn thành lập doanh nghiệp"
+   },
+   {
+    "t": "h",
+    "x": "Dịch vụ kế toán thuế"
+   },
+   {
+    "t": "sub",
+    "x": "DỊCH VỤ TRỌN GÓI: Phí từ 500.000 đ đến 10.000.000 đ/tháng"
+   },
+   {
+    "t": "sub",
+    "x": "DỊCH VỤ KẾ TOÁN TRƯỞNG: Phí từ 5.000.000 đ đến 30.000.000 đ/tháng"
+   },
+   {
+    "t": "sub",
+    "x": "DỊCH VỤ SET UP QUẢN LÝ TÀI CHÍNH KẾ TOÁN:"
+   },
+   {
+    "t": "p",
+    "x": "Phí từ 15.000.000 đđến 70.000.000 đ/hợp đồng set up trong 03 tháng"
+   },
+   {
+    "t": "sub",
+    "x": "DỊCH VỤ HỖ TRỢ HOÀN TẤT HỒ SƠ TÀI CHÍNH, VAY VỐN LƯU ĐỘNG GẤP:"
+   },
+   {
+    "t": "p",
+    "x": "Phí từ 10.000.000 đ đến 50.000.000 đ/hợp đồng hoàn tất hồ sơ vay gấp"
+   },
+   {
+    "t": "h",
+    "x": "Dịch vụ tư vấn thành lập, thay đổi thông tin đăng ký công ty"
+   },
+   {
+    "t": "sub",
+    "x": "THÀNH LẬP LẦN ĐẦU: Phí 2.500.000 đồng bao gồm hồ sơ và đặt con dấu"
+   },
+   {
+    "t": "sub",
+    "x": "THAY ĐỔI: LOẠI HÌNH, VỐN ĐIỀU LỆ, THÀNH VIÊN, CỔ ĐÔNG..."
+   },
+   {
+    "t": "p",
+    "x": "Phí từ 1.500.000 đ trở lên tùy nội dung hoàn tất hồ sơ cụ thể"
+   },
+   {
+    "t": "h",
+    "x": "Dịch vụ kế toán trưởng"
+   },
+   {
+    "t": "li",
+    "x": "Cho công việc set up hệ thống quản lý kế toán;"
+   },
+   {
+    "t": "li",
+    "x": "Cho công việc gỡ rối sổ sách thuế và vận hành công việc hiệu quả;"
+   },
+   {
+    "t": "li",
+    "x": "Cho các báo cáo thuế định kỳ thường xuyên đúng hạn;"
+   },
+   {
+    "t": "li",
+    "x": "Cho các hồ sơ vay tìm nguồn vốn lưu động."
+   },
+   {
+    "t": "img",
+    "src": "screenshot-47.png"
+   }
+  ]
+ },
+ {
+  "path": "gioi-thieu/kinh-doanh",
+  "title": "Kinh doanh thương mại",
+  "goc": "KINH DOANH THƯƠNG MẠI",
+  "parent": "gioi-thieu",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Kinh doanh thương mại"
+   },
+   {
+    "t": "h",
+    "x": "Phân phối hàng hóa"
+   },
+   {
+    "t": "h",
+    "x": "Sản phẩm tiêu dùng thiết yếu nhập và xuất khẩu"
+   },
+   {
+    "t": "p",
+    "x": "Phân phối Trà, Cafe hạt, cafe rang xay, Cafe trái cây các loại MEETMORE:"
+   },
+   {
+    "t": "li",
+    "x": "Nhà sản xuất: Công ty TNHH TM Toàn Cầu; Công ty TNHH Trà Cafe Đông Sơn"
+   },
+   {
+    "t": "p",
+    "x": "Phân phối yến mạch, hạt điều, ngũ cốc các loại trong nước và nhập khẩu NUTTY:"
+   },
+   {
+    "t": "sub",
+    "x": "Yến mạch nhập khẩu đóng hộp/ đóng gói"
+   },
+   {
+    "t": "sub",
+    "x": "Hạt điều, hạt ngũ cốc tổng hợp, hạt óc chó, hạt chia…đóng hộp/ đóng gói"
+   },
+   {
+    "t": "p",
+    "x": "Phân phối hàng Sữa trong và ngoài nước: Vinamilk"
+   },
+   {
+    "t": "sub",
+    "x": "Sữa Vinamilk đặc có đường loại hộp giấy và hộp thiếc."
+   },
+   {
+    "t": "sub",
+    "x": "Sữa bột nhập khẩu từ Singapore: các loại sữa Finlay...; Thùng 24 hộp thiếc 400 gam hoặc Thùng 12 hộp thiếc loại 900 gam."
+   },
+   {
+    "t": "li",
+    "x": "Hàng hóa chất lượng xuất khẩu, đóng gói theo tiêu chuẩn đã đăng ký."
+   },
+   {
+    "t": "li",
+    "x": "Hàng hóa có đầy đủ hóa đơn Giá trị gia tăng bán ra."
+   },
+   {
+    "t": "p",
+    "x": "Hàng hóa nhập và phân phối từ kho tại TP.HCM đi các tỉnh với giá sỉ, ưu tiên khách hàng mua hàng với số lượng lớn, giá bán sỉ nguyên đai/kiện.",
+    "em": true
+   },
+   {
+    "t": "li",
+    "x": "Chính sách thu đổi hàng hóa linh hoạt, đảm bảo hàng hóa trong tình trạng sử dụng tốt."
+   },
+   {
+    "t": "li",
+    "x": "Chính sách giảm giá ưu đãi cho khách hàng thân thiết đa dạng, huê hồng đại lý theo doanh số nhập cạnh tranh."
+   },
+   {
+    "t": "img",
+    "src": "8b70986fbb825ddc0493.jpg"
+   },
+   {
+    "t": "img",
+    "src": "e38769e95e04b85ae115.jpg"
+   },
+   {
+    "t": "img",
+    "src": "2b12d57cfb911dcf4480.jpg"
+   },
+   {
+    "t": "img",
+    "src": "0547f729d9c43f9a66d5.jpg"
+   }
+  ]
+ },
+ {
+  "path": "ke-toan-tai-chinh",
+  "title": "Kế toán tài chính",
+  "goc": "KẾ TOÁN TÀI CHÍNH",
+  "parent": null,
+  "blocks": [
+   {
+    "t": "img",
+    "src": "032bc9e1ef0c0952501d.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dec5610f47e2a1bcf8f3.jpg"
+   }
+  ]
+ },
+ {
+  "path": "ke-toan-tai-chinh/dich-vu-ke-toan-thue",
+  "title": "Dịch vụ kế toán thuế",
+  "goc": "DỊCH VỤ KẾ TOÁN THUẾ",
+  "parent": "ke-toan-tai-chinh",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "li",
+    "x": "Nhận chứng từ, hóa đơn trực tiếp tại Công ty khách hàng trước hạn báo cáo ít nhất 01 ngày"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện hoàn tất Báo cáo thuế định kỳ"
+   },
+   {
+    "t": "li",
+    "x": "Lập tờ khai thuế giá trị gia tăng Tháng/ Quý theo qui định"
+   },
+   {
+    "t": "li",
+    "x": "Thống kê hóa đơn bán hàng hóa, dịch vụ mua vào, bán ra thực tế phát sinh"
+   },
+   {
+    "t": "li",
+    "x": "Lập Báo cáo tình hình sử dụng hóa đơn theo qui định"
+   },
+   {
+    "t": "li",
+    "x": "Gửi các tờ khai, báo cáo thuế qua mạng thông tin điện tử đến Cơ quan thuế quản lý"
+   },
+   {
+    "t": "li",
+    "x": "Thông báo các số liệu phát sinh theo tổng hợp Báo cáo cho Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện nộp thuế (nếu có)"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện giải trình các báo cáo thuế thay Công ty khi có yêu cầu"
+   },
+   {
+    "t": "h",
+    "x": "Bảng giá dịch vụ"
+   },
+   {
+    "t": "bieuphi",
+    "src": "bang-gia-dich-vu-ke-toan-1.png"
+   },
+   {
+    "t": "img",
+    "src": "f38a59a0f8421e1c4753.jpg"
+   }
+  ]
+ },
+ {
+  "path": "ke-toan-tai-chinh/dich-vu-ke-toan-truong",
+  "title": "Dịch vụ kế toán trưởng",
+  "goc": "DỊCH VỤ KẾ TOÁN TRƯỞNG",
+  "parent": "ke-toan-tai-chinh",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "li",
+    "x": "Kế toán trưởng cho hoạt động Dịch vụ Kế toán thuế: hoàn tất toàn bộ các công việc như phần Dịch vụ kế toán thuế, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Kế toán trưởng cho hoạt động Kiểm toán: hoàn tất toàn bộ các công việc như phần Dịch vụ Kiểm toán, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Kế toán trưởng cho hoạt động Tư vấn thuế: hoàn tất toàn bộ các công việc như phần Dịch vụ tư vấn thuế, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Kế toán trưởng cho hoạt động SET UP hệ thống quản lý Tài chính kế toán: hoàn tất toàn bộ các công việc như phần Dịch vụ SET UP, đứng tên và chịu trách nhiệm cho các hoạt động của Bộ phận kế toán Công ty sau thời gian SET UP và vận hành"
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ"
+   },
+   {
+    "t": "li",
+    "x": "Tùy vào từng loại hình Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Tùy vào từng ngành nghề kinh doanh sản xuất"
+   },
+   {
+    "t": "li",
+    "x": "Tùy vào qui mô của Công ty và Bộ phận tài chính kế toán"
+   },
+   {
+    "t": "li",
+    "x": "Tùy vào số liệu phát sinh thực tế"
+   },
+   {
+    "t": "note",
+    "x": "Báo phí dịch vụ sẽ cụ thể theo từng trường hợp"
+   },
+   {
+    "t": "img",
+    "src": "4e13b289106bf635af7a.jpg"
+   }
+  ]
+ },
+ {
+  "path": "ke-toan-tai-chinh/dich-vu-tai-chinh-tin-dung-doanh-nghiep",
+  "title": "Tín dụng doanh nghiệp",
+  "goc": "TÍN DỤNG DOANH NGHIỆP",
+  "parent": "ke-toan-tai-chinh",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "li",
+    "x": "Tư vấn sử dụng nguồn vốn lưu động trong quá trình sản xuất kinh doanh của Công ty khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện hoàn tất hồ sơ vay vốn lưu động ngắn hạn cho Công ty khách hàng với các ngân hàng tại TP.HCM theo nhu cầu giao dịch của Công ty khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện hoàn tất hồ sơ vay vốn trung và dài hạn, hoặc tư vấn sử dụng sản phẩm của Công ty cho thuê tài chính trong đầu tư mua sắm máy móc thiết bị đáp ứng quá trình sản xuất của Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện tất toán khoản vay cũ, lập hồ sơ đáo hạn hoặc hoàn tất hồ sơ cho khoản vay mới, nâng hạn mức tín dụng mới hoặc giải chấp...các khoản vay ngân hàng của Công ty"
+   },
+   {
+    "t": "h",
+    "x": "Các công việc thực hiện trọn gói bao gồm"
+   },
+   {
+    "t": "li",
+    "x": "Lập phương án vay vốn dựa trên loại hình kinh doanh của Công ty khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Lập kế hoạch kinh doanh kiêm phương án trả vay của Công ty khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Thống kê, báo cáo các số liệu đáp ứng công tác thẩm định hồ sơ vay của Ngân hàng"
+   },
+   {
+    "t": "li",
+    "x": "Hoàn tất các số liệu kế toán đáp ứng yêu cầu Bộ hồ sơ vay của Ngân hàng"
+   },
+   {
+    "t": "li",
+    "x": "Hoàn tất Báo cáo tài chính năm cho hồ sơ vay và các Báo cáo tài chính giữa niên độ, Báo cáo tài chính Quý theo yêu cầu thẩm định theo qui định của ngân hàng phát vay"
+   },
+   {
+    "t": "li",
+    "x": "Hỗ trợ các công việc khác liên quan tổng hợp số liệu kế toán tài chính để Công ty hoàn tất trọn bộ hồ sơ vay đến khi nhận được giải ngân vốn vay từ ngân hàng"
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ"
+   },
+   {
+    "t": "li",
+    "x": "Tùy vào từng mức độ duyệt và loại tài sản thế chấp vay"
+   },
+   {
+    "t": "li",
+    "x": "Tùy vào từng ngành nghề kinh doanh sản xuất"
+   },
+   {
+    "t": "li",
+    "x": "Tùy vào mục đích và nhu cầu vay của Công ty khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Tùy vào hiệu quả sản xuất kinh doanh và quá trình lịch sử hoàn trả tiền vốn vay của Công ty khách hàng"
+   },
+   {
+    "t": "note",
+    "x": "Hồ sơ vay vốn sẽ đạt được tỉ lệ duyệt vay khác nhau"
+   },
+   {
+    "t": "note",
+    "x": "Phí dịch vụ sẽ tùy từng trường hợp cụ thể của Khách hàng"
+   },
+   {
+    "t": "img",
+    "src": "52bba33b01d9e787bec8.jpg"
+   }
+  ]
+ },
+ {
+  "path": "ke-toan-tai-chinh/dich-vu-kiem-toan",
+  "title": "Dịch vụ kiểm toán",
+  "goc": "DỊCH VỤ KIỂM TOÁN",
+  "parent": "ke-toan-tai-chinh",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "li",
+    "x": "Tiếp cận thông tin về Qui trình, loại hình, sản phẩm chính thuộc hoạt động sản xuất kinh doanh của Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Tiếp nhận hóa đơn, chứng từ, sổ sách kế toán tại văn phòng Công ty khách hàng hoặc tại văn phòng Công ty Hồng Đức"
+   },
+   {
+    "t": "li",
+    "x": "Tiếp nhận các tập tin theo dõi, các báo cáo số liệu kế toán của Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Phân loại, kiểm tra tình hợp lý hợp lệ của hóa đơn, chứng từ"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện tổng hợp, đối chiếu số liệu đã báo cáo với chứng từ thực tế hiện có. Đối chiếu, kiểm tra các số liệu báo cáo"
+   },
+   {
+    "t": "li",
+    "x": "Điều chỉnh các báo cáo, gửi lại báo cáo thuế điều chỉnh sau khi đối chiếu số liệu kiểm toán có phát sinh sai lệch"
+   },
+   {
+    "t": "li",
+    "x": "Hạch toán điều chỉnh lại sổ sách kế toán theo chứng từ và số liệu điều chỉnh sau kiểm toán"
+   },
+   {
+    "t": "li",
+    "x": "Hoàn tất các sổ chi tiết tài khoản, sổ tổng hợp và sổ Nhật ký chung của Bộ phận tài chính kế toán"
+   },
+   {
+    "t": "li",
+    "x": "Lập Báo cáo tài chính năm cho niên độ kế toán sắp kết thúc"
+   },
+   {
+    "t": "li",
+    "x": "Lập Bộ Báo cáo tài chính điều chỉnh cho niên độ kế toán đã qua nếu chưa quyết toán thuế mà có sai lệch số liệu kiểm toán"
+   },
+   {
+    "t": "li",
+    "x": "Lập Tờ khai thuế TNDN, thuế TNCN, các tờ khai thuế khác cho niên độ kế toán sắp kết thúc"
+   },
+   {
+    "t": "li",
+    "x": "Lập Tờ khai thuế TNDN, thuế TNCN, các tờ khai thuế điều chỉnh khác cho các số liệu có sai lệch của niên độ kế toán cũ"
+   },
+   {
+    "t": "li",
+    "x": "In sổ sách kế toán theo qui định, sắp xếp chứng từ đi kèm số liệu tập tin bàn giao về Công ty khách hàng sau khi hoàn tất"
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ"
+   },
+   {
+    "t": "bieuphi",
+    "src": "bang-gia-dich-vu-kiem-toan-1.png"
+   },
+   {
+    "t": "img",
+    "src": "45bbee594cbbaae5f3aa.jpg"
+   }
+  ]
+ },
+ {
+  "path": "ke-toan-tai-chinh/dich-vu-tu-van-thue",
+  "title": "Dịch vụ tư vấn thuế",
+  "goc": "DỊCH VỤ TƯ VẤN THUẾ",
+  "parent": "ke-toan-tai-chinh",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "li",
+    "x": "Tiếp nhận các thông tin đăng nhập Tra cứu tờ khai thuế đã qua của Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Tiếp nhận các thông tin thực tế phát sinh chi phí thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế TNCN vá các thuế khác"
+   },
+   {
+    "t": "li",
+    "x": "Thống kê và tổng hợp các số liệu thuế lũy kế của niên độ tài chính mà Công ty khách hàng có nhu cầu cần tư vấn"
+   },
+   {
+    "t": "li",
+    "x": "Phân loại, phân tích số liệu phát sinh chi phí để có các tỉ lệ cơ cấu thành phần chi phí thuế trong tổng chi phí thuế cần cần đối"
+   },
+   {
+    "t": "li",
+    "x": "Phân tích chi phí giá vốn hàng bán, chi phí bán hàng, chi phí quản lý doanh nghiệp, chi phí lãi vay, chi phí khấu hao, chi phí khác...trong tổng chi phí để cân đối chi phí hợp lý khi tính thuế TNDN"
+   },
+   {
+    "t": "li",
+    "x": "Tư vấn thành phần cơ cấu các tỉ lệ chi phí hợp lý trong tổng số liệu chi phí tính thuế thu nhập doanh nghiệp, có thể cân đối cho năm tài chính sắp đến hạn báo cáo nhưng cần điều chỉnh cho cân đối hơn cho phù hợp định mức hoặc thực tế doanh thu"
+   },
+   {
+    "t": "li",
+    "x": "Tư vấn điều chỉnh Báo cáo tài chính đã nộp cho phù hợp số liệu kiểm toán hoặc tư vấn hỗ trợ cân đối kế toán trong khi làm Báo cáo tài chính của niên độ hiện thời"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện rà soát số liệu đáp ứng nhu cầu Quyết toán thuế theo từng năm cho Công ty khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện gỡ rối sổ sách, hoàn chỉnh các thiếu sót, sai lệch trong quá trình ghi chép sổ sách của các kế toán viên"
+   },
+   {
+    "t": "li",
+    "x": "Thực hiện đại diện Công ty khách hàng tiếp xúc với Cơ quan thuế trong quá trình giải thích số liệu báo cáo tài chính đã nộp sau khi có các rà soát và điều chỉnh Báo cáo tài chính"
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ"
+   },
+   {
+    "t": "bieuphi",
+    "src": "bang-gia-dich-vu-tu-van-thue-1.png"
+   }
+  ]
+ },
+ {
+  "path": "ke-toan-tai-chinh/thiet-lap-he-thong-tai-chinh-doanh-nghiep",
+  "title": "Thiết lập hệ thống tài chính doanh nghiệp",
+  "goc": "THIẾT LẬP HỆ THỐNG TÀI CHÍNH DOANH NGHIỆP",
+  "parent": "ke-toan-tai-chinh",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "li",
+    "x": "Tham gia tiếp cận qui trình hoạt động sản xuất kinh doanh của Công ty khách hàng như một Kế toán quản trị sản xuất để thiết lập các phối hợp hoạt động sản xuất với hoạt động ghi chép số liệu kế toán phát sinh mỗi ngày cho Bộ phận kế toán"
+   },
+   {
+    "t": "li",
+    "x": "Hoàn tất phương án vận hành hoạt động cho Bộ phận kế toán, cơ cấu tổ chức nhân sự cần thiết, các phương tiện quản lý cần thiết và các báo cáo cần thiết để vận hành hoạt động sản xuất kinh doanh thông qua số liệu ghi chép của kế toán"
+   },
+   {
+    "t": "li",
+    "x": "Hoàn tất qui trình quản lý vốn lưu động đáp ứng cung tiêu sản xuất; qui trình nhập xuất tồn kho; qui trình bán hàng và mua hàng cũng như các qui trình con khác... Trong cả qui trình quản lý sản xuất"
+   },
+   {
+    "t": "li",
+    "x": "Xây dựng cơ cấu nhân sự quản lý tài chính kế toán thông qua hệ thống thông tin quản trị theo phần hành nghiệp vụ kế toán để phản ánh kịp thời các phát sinh của quá trình sản xuất"
+   },
+   {
+    "t": "li",
+    "x": "Xây dựng hệ thống thông tin quản trị kế toán (phần mềm kế toán), hệ thống quản lý chi tiết và tích hợp số liệu lũy kế để tạo thành hệ thống Báo cáo tài chính và Báo cáo Quản trị định kỳ thường xuyên đáp ứng cho việc xác định hiệu quả hoạt động sản xuất kinh doanh"
+   },
+   {
+    "t": "li",
+    "x": "Hướng dẫn kế toán phần hành các cách thức thực hiện ghi chép sổ sách, ghi chép số liệu kế toán, xác định chi phí giá vốn, chi phí sản phẩm dở dang, chi phí phân bổ, khấu hao, chi phí bán hàng, chi phí quản lý doanh nghiệp và các chi phí khác thống nhất theo qui định kế toán hiện hành"
+   },
+   {
+    "t": "li",
+    "x": "Hướng dẫn kế toán tổng hợp thực hiện lập các Báo cáo tổng hợp, các báo cáo chi tiết và các báo cáo quản trị theo yêu cầu quản lý của Bộ phận điều hành sản xuất. Thiết lập đính kèm biểu mẫu và qui trình tổng hợp các số liệu để báo cáo."
+   },
+   {
+    "t": "li",
+    "x": "Các hoạt động set up khác theo từng ngành hàng sản xuất riêng biệt sẽ có các qui trình thu thập số liệu kế toán khác nhau."
+   },
+   {
+    "t": "p",
+    "x": "Mục tiêu của việc set up giúp đảm bảo tối ưu hóa thời gian, chi phí, nhân lực để có được kết quả số liệu kế toán sát với thực tế quá trình sản xuất kinh doanh và thực hiện theo đúng các qui định trong quản lý nghiệp vụ kế toán của Bộ phận tài chính kế toán Công ty. Ngoài ra, việc báo cáo số liệu phát sinh tổng hợp và phân tích chính xác sẽ giúp cho quá trình điều chỉnh hoặc cân đối sản xuất đạt hiệu quả cao hơn, việc vận hành ngày càng có tính khoa học hơn giúp gia tăng lợi nhuận kinh doanh của cả hệ thống sản xuất kinh doanh ngày càng mở rộng.",
+    "em": true
+   },
+   {
+    "t": "p",
+    "x": "Công việc set up được tiến hành trực tiếp tại Công ty khách hàng hoặc tại VP Công ty Hồng Đức dựa trên các dữ liệu do Bộ phận kế toán trưởng Công ty Hồng Đức tham gia tìm hiểu qui trình quản lý sản xuất của Công ty khách hàng",
+    "em": true
+   },
+   {
+    "t": "li",
+    "x": "Thời gian set up thường từ 1-3 tháng tùy theo đặc thù ngành nghề và qui mô sản xuất."
+   },
+   {
+    "t": "p",
+    "x": "Quá trình chuyển giao để Công ty khách hàng sử dụng Qui trình vận hành hệ thống tài chính kế toán sẽ có bao gồm: Qui trình, Biểu mẫu, Tập huấn kế toán, Phần mềm kế toán và các Mẫu biểu phân tích tài chính, Báo cáo kế toán quản trị ... Theo yêu cầu của Công ty khách hàng.",
+    "em": true
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ"
+   },
+   {
+    "t": "bieuphi",
+    "src": "bang-gia-dich-tcdn-01.png"
+   }
+  ]
+ },
+ {
+  "path": "dich-vu-doanh-nghiep",
+  "title": "Pháp lý doanh nghiệp",
+  "goc": "PHÁP LÝ DOANH NGHIỆP",
+  "parent": null,
+  "blocks": [
+   {
+    "t": "img",
+    "src": "screenshot-42.png"
+   },
+   {
+    "t": "img",
+    "src": "nnnn-1.jpg"
+   },
+   {
+    "t": "img",
+    "src": "screenshot-2.png"
+   }
+  ]
+ },
+ {
+  "path": "dich-vu-doanh-nghiep/dich-vu-lien-quan-cong-ty-va-nguoi-dai-dien-nuoc-ngoai",
+  "title": "Dịch vụ liên quan công ty và người đại diện nước ngoài",
+  "goc": "DỊCH VỤ LIÊN QUAN CÔNG TY VÀ NGƯỜI ĐẠI DIỆN NƯỚC NGOÀI",
+  "parent": "dich-vu-doanh-nghiep",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ thông thường"
+   },
+   {
+    "t": "bieuphi",
+    "src": "vp-dai-dien-thuong-nhan-nuoc-ngoai.png"
+   },
+   {
+    "t": "bieuphi",
+    "src": "so-huu-tri-tue.png"
+   },
+   {
+    "t": "bieuphi",
+    "src": "khai-bao-lao-dong.png"
+   },
+   {
+    "t": "bieuphi",
+    "src": "ma-vach.png"
+   },
+   {
+    "t": "bieuphi",
+    "src": "giay-phep-ng-nuoc-ngoai.png"
+   }
+  ]
+ },
+ {
+  "path": "dich-vu-doanh-nghiep/dich-vu-thanh-lap-cong-ty-von-nuoc-ngoai",
+  "title": "Dịch vụ thành lập công ty vốn nước ngoài",
+  "goc": "DỊCH VỤ THÀNH LẬP CÔNG TY VỐN NƯỚC NGOÀI",
+  "parent": "dich-vu-doanh-nghiep",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "it.png"
+   }
+  ]
+ },
+ {
+  "path": "dich-vu-doanh-nghiep/dich-vu-thanh-lap-cong-ty-von-trong-nuoc",
+  "title": "Dịch vụ thành lập công ty vốn trong nước",
+  "goc": "DỊCH VỤ THÀNH LẬP CÔNG TY VỐN TRONG NƯỚC",
+  "parent": "dich-vu-doanh-nghiep",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "li",
+    "x": "Tư vấn trực tiếp cho khách hàng về mã ngành nghề, vốn điều lệ, các thông tin cần thiết khi lập hồ sơ thành lập Công ty theo qui định"
+   },
+   {
+    "t": "sub",
+    "x": "Loại hình Công ty TNHH Một Thành viên"
+   },
+   {
+    "t": "sub",
+    "x": "Loại hình Công ty TNHH Hai Thành viên"
+   },
+   {
+    "t": "sub",
+    "x": "Loại hình Công ty Cổ phần"
+   },
+   {
+    "t": "li",
+    "x": "Soạn thảo hồ sơ theo Qui định của Phòng đăng ký kinh doanh - Sở Kế Hoạch và Đầu tư TP.HCM hoặc P.ĐKKD nơi Công ty thành lập"
+   },
+   {
+    "t": "li",
+    "x": "Giao dịch có thể tiến hành tại VP khách hàng hoặc VP Công ty Hồng Đức"
+   },
+   {
+    "t": "li",
+    "x": "Bàn giao Giấy phép đăng ký kinh doanh, các hồ sơ lưu và con dấu Công ty tại VP khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Công ty dịch vụ đại diện khách hàng theo Ủy quyền nộp hồ sơ thành lập Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Công ty dịch vụ đại diện nhận bản chính Giấy phép thành lập Công ty, bàn giao lại cho khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Công ty dịch vụ soạn thảo các nội dung đăng bố cáo thành lập Công ty theo qui định"
+   },
+   {
+    "t": "li",
+    "x": "Công ty dịch vụ đại diện khách hàng khắc dấu Mộc tròn Công ty và hoàn tất đăng ký mẫu dấu, soạn thông báo mẫu dấu, bàn giao lại cho khách hàng"
+   },
+   {
+    "t": "h",
+    "x": "Các công việc sau khi hoàn tất nhận Giấy phép ĐKKD"
+   },
+   {
+    "t": "li",
+    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD"
+   },
+   {
+    "t": "li",
+    "x": "Khách hàng mở tài khoản giao dịch thanh toán và nộp thuế điện tử cho Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Đăng ký mua Token ký số và ký Hợp đồng dịch vụ với đơn vị cung cấp chữ ký số"
+   },
+   {
+    "t": "li",
+    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD"
+   },
+   {
+    "t": "li",
+    "x": "Lập tờ khai và nộp Thuế môn bài cho Công ty qua mạng nộp thuế điện tử"
+   },
+   {
+    "t": "li",
+    "x": "Hỗ trợ thực hiện làm Bảng Tên Công ty, Logo thương hiệu, thiết kế in ấn các tài liệu quảng cáo trong giai đoạn khời đầu kinh doanh của Công ty"
+   },
+   {
+    "t": "h",
+    "x": "Thông tin khách hàng cung cấp"
+   },
+   {
+    "t": "li",
+    "x": "CMND có công chứng của người đại diện pháp luật đứng tên trên Giấy phép Công ty TNHH MTV"
+   },
+   {
+    "t": "li",
+    "x": "CMND có công chứng của các thành viên góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty TNHH Hai Thành viên"
+   },
+   {
+    "t": "li",
+    "x": "CMND có công chứng của các cổ đông góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty Cổ phần"
+   },
+   {
+    "t": "li",
+    "x": "Bản tỉ lệ góp vốn đăng ký của các Cổ đông thuộc Hội Đồng Quản Trị Công ty Cổ Phần để lập hồ sơ đăng ký kinh doanh lần đầu"
+   },
+   {
+    "t": "li",
+    "x": "Khách hàng xác nhận danh sách Mã ngành nghề đăng ký kinh doanh cho Công ty Hồng Đức"
+   },
+   {
+    "t": "li",
+    "x": "Khách hàng ký tên vào tất cả các hồ sơ cần thiết để hoàn tất thủ tục ban đầu"
+   },
+   {
+    "t": "li",
+    "x": "Đối với Công ty Cổ phần, các thành viên thuộc Hội đồng quản trị Công ty phải có đầy đủ chữ ký trên hồ sơ hoặc có ủy quyền cho người ký hồ sơ"
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ thành lập công ty mới và các dịch vụ khác liên quan"
+   },
+   {
+    "t": "bieuphi",
+    "src": "thanh-lap-cty-von-trong-nuoc-1.png"
+   },
+   {
+    "t": "bieuphi",
+    "src": "thanh-lap-cty-von-trong-nuoc-2.png"
+   },
+   {
+    "t": "img",
+    "src": "vay-tien-0304143607.jpg"
+   }
+  ]
+ },
+ {
+  "path": "dai-ly-lien-ket",
+  "title": "Đại lý liên kết",
+  "goc": "ĐẠI LÝ LIÊN KẾT",
+  "parent": null,
+  "blocks": [
+   {
+    "t": "img",
+    "src": "440f543c98de7e8027cf.jpg"
+   },
+   {
+    "t": "img",
+    "src": "80b89363ae8e48d0119f.jpg"
+   }
+  ]
+ },
+ {
+  "path": "dai-ly-lien-ket/phan-mem-quan-ly-ke-toan-tai-chinh-misa-amis-misa-sme-net",
+  "title": "Phần mềm quản lý kế toán tài chính MISA AMIS; MISA SME.NET",
+  "goc": "PHẦN MỀM QUẢN LÝ KẾ TOÁN TÀI CHÍNH MISA AMIS; MISA SME.NET",
+  "parent": "dai-ly-lien-ket",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-12.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-19.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-20.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-1.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-16.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-18.jpg"
+   }
+  ]
+ },
+ {
+  "path": "dai-ly-lien-ket/phan-mem-hoa-don-dien-tu-misa-meinvoice",
+  "title": "Phần mềm hóa đơn điện tử MISA meInvoice",
+  "goc": "PHẦN MỀM HÓA ĐƠN ĐIỆN TỬ MISA MEINVOICE",
+  "parent": "dai-ly-lien-ket",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-10.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-8.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-2.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-7.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-11.jpg"
+   }
+  ]
+ },
+ {
+  "path": "dai-ly-lien-ket/phan-mem-xu-ly-hoa-don-dau-vao-misa-inbot",
+  "title": "Phần mềm xử lý hóa đơn đầu vào MISA Inbot",
+  "goc": "PHẦN MỀM XỬ LÝ HÓA ĐƠN ĐẦU VÀO MISA INBOT",
+  "parent": "dai-ly-lien-ket",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Đối chiếu kiểm tra hóa đơn mua vào từ hệ thống tổng cục thuế"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-3.jpg"
+   }
+  ]
+ },
+ {
+  "path": "dai-ly-lien-ket/phan-mem-chu-ky-so-misa-esign",
+  "title": "Phần mềm chữ ký số MISA eSign",
+  "goc": "PHẦN MỀM CHỮ KÝ SỐ MISA ESIGN",
+  "parent": "dai-ly-lien-ket",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-13.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-9.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-4.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-14.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-15.jpg"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-17.jpg"
+   }
+  ]
+ },
+ {
+  "path": "dai-ly-lien-ket/phan-mem-quan-ly-bhxh-amis",
+  "title": "Phần mềm quản lý BHXH AMIS",
+  "goc": "PHẦN MỀM QUẢN LÝ BHXH AMIS",
+  "parent": "dai-ly-lien-ket",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-5.jpg"
+   }
+  ]
+ },
+ {
+  "path": "dai-ly-lien-ket/phan-mem-quan-ly-thue-thu-nhap-ca-nhan-amis",
+  "title": "Phần mềm quản lý thuế thu nhập cá nhân AMIS",
+  "goc": "PHẦN MỀM QUẢN LÝ THUẾ THU NHẬP CÁ NHÂN AMIS",
+  "parent": "dai-ly-lien-ket",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Cập nhật và truy xuất theo giao diện AMIS MISA"
+   },
+   {
+    "t": "img",
+    "src": "dai-ly-phan-phoi-6.jpg"
+   }
+  ]
+ },
+ {
+  "path": "thanh-lap-cong-ty-von-nuoc-ngoai-chuyen-nhuong-100-tu-von-trong-nuoc",
+  "title": "Thành lập công ty vốn nước ngoài chuyển nhượng 100% từ vốn trong nước",
+  "goc": "Thành lập công ty vốn nước ngoài chuyển nhượng 100% từ vốn trong nước",
+  "parent": "dich-vu-doanh-nghiep/dich-vu-thanh-lap-cong-ty-von-nuoc-ngoai",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "p",
+    "x": "Các công việc thành lập Công ty Cổ phần vốn trong nước của người Việt và chuyển nhượng hoàn toàn vốn cho người nước ngoài.",
+    "em": true
+   },
+   {
+    "t": "li",
+    "x": "Tư vấn trực tiếp cho khách hàng về mã ngành nghề, vốn điều lệ, các thông tin cần thiết khi lập hồ sơ thành lập Công ty theo qui định"
+   },
+   {
+    "t": "sub",
+    "x": "Loại hình Công ty Cổ phần"
+   },
+   {
+    "t": "li",
+    "x": "Soạn thảo hồ sơ theo Qui định của Phòng đăng ký kinh doanh - Sở Kế Hoạch và Đầu tư TP.HCM hoặc P.ĐKKD nơi Công ty thành lập"
+   },
+   {
+    "t": "li",
+    "x": "Giao dịch có thể tiến hành tại VP khách hàng hoặc VP Công ty Hồng Đức"
+   },
+   {
+    "t": "li",
+    "x": "Bàn giao Giấy phép đăng ký kinh doanh, các hồ sơ lưu và con dấu Công ty tại VP khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Công ty dịch vụ đại diện khách hàng theo Ủy quyền nộp hồ sơ thành lập Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Công ty dịch vụ đại diện nhận bản chính Giấy phép thành lập Công ty, bàn giao lại cho khách hàng"
+   },
+   {
+    "t": "li",
+    "x": "Công ty dịch vụ soạn thảo các nội dung đăng bố cáo thành lập Công ty theo qui định"
+   },
+   {
+    "t": "li",
+    "x": "Công ty dịch vụ đại diện khách hàng khắc dấu Mộc tròn Công ty và hoàn tất đăng ký mẫu dấu, soạn thông báo mẫu dấu, bàn giao lại cho khách hàng"
+   },
+   {
+    "t": "h",
+    "x": "Các công việc sau khi hoàn tất nhận Giấy phép ĐKKD"
+   },
+   {
+    "t": "li",
+    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD"
+   },
+   {
+    "t": "li",
+    "x": "Khách hàng mở tài khoản giao dịch thanh toán và nộp thuế điện tử cho Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Đăng ký mua Token ký số và ký Hợp đồng dịch vụ với đơn vị cung cấp chữ ký số"
+   },
+   {
+    "t": "li",
+    "x": "Soạn hồ sơ khai thuế lần đầu nộp cho Cơ quan thuế quản lý trực tiếp Công ty theo Thông báo Cơ quan thuế quản lý của PĐKKD"
+   },
+   {
+    "t": "li",
+    "x": "Lập tờ khai và nộp Thuế môn bài cho Công ty qua mạng nộp thuế điện tử"
+   },
+   {
+    "t": "li",
+    "x": "Hỗ trợ thực hiện làm Bảng Tên Công ty, Logo thương hiệu, thiết kế in ấn các tài liệu quảng cáo trong giai đoạn khời đầu kinh doanh của Công ty"
+   },
+   {
+    "t": "h",
+    "x": "Thông tin khách hàng cung cấp"
+   },
+   {
+    "t": "li",
+    "x": "CMND có công chứng của các cổ đông góp vốn và người đại diện pháp luật đứng tên trên Giấy phép Công ty Cổ phần"
+   },
+   {
+    "t": "li",
+    "x": "Bản tỉ lệ góp vốn đăng ký của các Cổ đông thuộc Hội Đồng Quản Trị Công ty Cổ Phần để lập hồ sơ đăng ký kinh doanh lần đầu"
+   },
+   {
+    "t": "li",
+    "x": "Khách hàng xác nhận danh sách Mã ngành nghề đăng ký kinh doanh cho Công ty Hồng Đức"
+   },
+   {
+    "t": "li",
+    "x": "Khách hàng ký tên vào tất cả các hồ sơ cần thiết để hoàn tất thủ tục ban đầu"
+   },
+   {
+    "t": "li",
+    "x": "Đối với Công ty Cổ phần, các thành viên thuộc Hội đồng quản trị Công ty phải có đầy đủ chữ ký trên hồ sơ hoặc có ủy quyền cho người ký hồ sơ"
+   },
+   {
+    "t": "p",
+    "x": "Thông tin về hồ sơ chuyển nhượng cổ phần lại cho người nước ngoài: Tùy từng trường hợp cụ thể, Bộ phận Luật sư tư vấn sẽ trực tiếp hướng dẫn các thủ tục để hoàn tất việc chuyển nhượng vốn giữa các cổ đông trong và ngoài nước theo qui định.",
+    "em": true
+   },
+   {
+    "t": "li",
+    "x": "Các hồ sơ, tài liệu liên quan việc thành lập Công ty vốn nước ngoài phải được dịch sang Tiếng Việt và có các xác nhận thị thực theo qui định Pháp luật"
+   },
+   {
+    "t": "li",
+    "x": "Tùy từng trường hợp cụ thể, đối với một số trường hợp về ngành nghề, chủng loại hàng hóa thuộc dự án đầu tư phải được cấp phép theo qui định của các Sở, Ban ngành có liên quan"
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ"
+   },
+   {
+    "t": "li",
+    "x": "Phí dịch vụ tùy theo từng trường hợp cụ thể"
+   },
+   {
+    "t": "note",
+    "x": "Hồ sơ thành lập công ty vốn nước ngoài sẽ được tư vấn chi tiết, cụ thể theo lịch hẹn tư vấn của luật sư tư vấn thuộc đơn vị hợp tác của công ty Hồng Đức"
+   },
+   {
+    "t": "img",
+    "src": "fdi-vao-viet-nam-cafef.jpg"
+   }
+  ]
+ },
+ {
+  "path": "thanh-lap-cong-ty-von-nuoc-ngoai-theo-giay-phep-dau-tu-nuoc-ngoai",
+  "title": "Thành lập công ty vốn nước ngoài theo giấy phép đầu tư nước ngoài",
+  "goc": "Thành lập công ty vốn nước ngoài theo giấy phép đầu tư nước ngoài",
+  "parent": "dich-vu-doanh-nghiep/dich-vu-thanh-lap-cong-ty-von-nuoc-ngoai",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Công việc hoàn tất"
+   },
+   {
+    "t": "p",
+    "x": "Thành lập Công ty Vốn nước ngoài theo Giấy phép đầu tư được cấp.",
+    "em": true
+   },
+   {
+    "t": "h",
+    "x": "Lập hồ sơ xin cấp Giấy phép đầu tư "
+   },
+   {
+    "t": "li",
+    "x": "Bản sao hộ chiếu của người đại diện đầu tư nước ngoài"
+   },
+   {
+    "t": "li",
+    "x": "Chứng thư ngân hàng của đơn vị đầu tư nước ngoài"
+   },
+   {
+    "t": "li",
+    "x": "Các văn bản liên quan đến dự án đầu tư: Thư giới thiệu, hồ sơ năng lực, chứng nhận …"
+   },
+   {
+    "t": "li",
+    "x": "Hợp đồng liên quan để cấp phép tại Trụ sở văn phòng dự án đầu tư"
+   },
+   {
+    "t": "li",
+    "x": "Các hồ sơ, văn bản khác tùy vào từng trường hợp, từng lĩnh vực đầu tư cụ thể"
+   },
+   {
+    "t": "h",
+    "x": "Lập hồ sơ thành lập Công ty vốn ngoài nước"
+   },
+   {
+    "t": "li",
+    "x": "Bản sao Giấy phép đầu tư"
+   },
+   {
+    "t": "li",
+    "x": "Văn bản Ủy quyền của đơn vị đầu tư nước ngoài cho người đại diện đầu tư"
+   },
+   {
+    "t": "li",
+    "x": "Bản sao Hộ chiếu của người đại diện pháp luật Công ty"
+   },
+   {
+    "t": "li",
+    "x": "Điều lệ của Công ty vốn nước ngoài"
+   },
+   {
+    "t": "li",
+    "x": "Một số hồ sơ, văn bản có liên quan khác tùy theo ngành nghề đầu tư, tùy theo dự án đầu tư cụ thể"
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ"
+   },
+   {
+    "t": "note",
+    "x": "Hồ sơ thành lập công ty vốn nước ngoài sẽ được tư vấn chi tiết, cụ thể theo lịch hẹn tư vấn của luật sư tư vấn thuộc đơn vị hợp tác của công ty Hồng Đức"
+   },
+   {
+    "t": "h",
+    "x": "Báo phí dịch vụ thông thường"
+   },
+   {
+    "t": "bieuphi",
+    "src": "dtnn1.png"
+   },
+   {
+    "t": "img",
+    "src": "fdi-ccfh.jpg"
+   }
+  ]
+ }
+]

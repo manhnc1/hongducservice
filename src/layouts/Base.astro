@@ -1,0 +1,82 @@
+---
+import '../styles/global.css';
+import { congTy, tel, zaloUrl, menu } from '../data/site';
+import { byPath } from '../data/trang';
+interface Props { title: string; description: string; active?: string }
+const { title, description, active = '' } = Astro.props;
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const ld = { '@context': 'https://schema.org', '@type': 'AccountingService', name: congTy.ten, url: 'https://' + congTy.website,
+  telephone: '+84984791588', email: congTy.email, foundingDate: '2018',
+  address: { '@type': 'PostalAddress', streetAddress: 'P.903, Tầng 9, Tòa nhà Diamond Plaza, 34 Lê Duẩn', addressLocality: 'Phường Sài Gòn, Thành phố Hồ Chí Minh', addressCountry: 'VN' } };
+const top = active.split('/')[0];
+---
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<meta property="og:title" content={title}><meta property="og:description" content={description}>
+<link rel="icon" href={`${base}favicon.png`} type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+<div class="topbar"><div class="wrap topbar-in">
+  <span class="topaddr">{congTy.diaChi}</span>
+  <span class="toplinks">
+    <a href={tel(congTy.hotline[0])} class="hl">Hotline {congTy.hotline[0]}</a>
+    <a href={`mailto:${congTy.email}`}>{congTy.email}</a>
+  </span>
+</div></div>
+<header class="hdr"><div class="wrap hdr-in">
+  <a href={base} class="brand" aria-label="Trang chủ Hồng Đức">
+    <img src={`${base}logo-hong-duc.png`} alt="Logo Hồng Đức" width="58" height="48">
+    <span><strong>Hồng Đức</strong><small>Tư vấn đại lý thuế · Kế toán tài chính</small></span>
+  </a>
+  <input type="checkbox" id="mnav" class="mnav-cb" aria-label="Mở menu">
+  <label for="mnav" class="mnav-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+  <nav class="nav" aria-label="Điều hướng chính">
+    <a href={base} class:list={[{ on: active === '' }]}>Trang chủ</a>
+    {menu.map((m) => (
+      <div class="dd">
+        <a href={`${base}${m.path}/`} class:list={[{ on: top === m.path }]}>{m.ten}</a>
+        <div class="dd-menu">
+          {m.con.map((c) => <a href={`${base}${c}/`}>{byPath[c].title}</a>)}
+        </div>
+      </div>
+    ))}
+    <a href={`${base}bang-gia/`} class:list={[{ on: active === 'bang-gia' }]}>Bảng giá</a>
+    <a href={`${base}lien-he/`} class:list={[{ on: active === 'lien-he' }]}>Liên hệ</a>
+    <a class="btn btn-gold nav-cta" href={zaloUrl(congTy.zalo[0])} target="_blank" rel="noopener">Tư vấn qua Zalo</a>
+  </nav>
+</div></header>
+<main id="noi-dung"><slot /></main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-co">
+      <img src={`${base}logo-hong-duc.png`} alt="" width="72" height="59" class="foot-logo">
+      <strong>{congTy.ten}</strong>
+      <span>Địa chỉ: {congTy.diaChi}</span>
+      <span>Hotline: {congTy.hotline.map((h, i) => <>{i > 0 && ' - '}<a href={tel(h)}>{h}</a></>)}</span>
+      <span>Email: <a href={`mailto:${congTy.email}`}>{congTy.email}</a> - Website: {congTy.website}</span>
+    </div>
+    {menu.slice(1).map((m) => (
+      <div class="foot-col">
+        <a href={`${base}${m.path}/`} class="foot-h">{m.ten}</a>
+        {m.con.map((c) => <a href={`${base}${c}/`}>{byPath[c].title}</a>)}
+      </div>
+    ))}
+  </div>
+  <div class="wrap foot-bot"><span>© {new Date().getFullYear()} Hồng Đức. Bảo lưu mọi quyền.</span><span><a href={`${base}gioi-thieu/`}>Giới thiệu</a> · <a href={`${base}lien-he/`}>Liên hệ</a></span></div>
+</footer>
+<div class="float-cta">
+  <a href={zaloUrl(congTy.zalo[0])} target="_blank" rel="noopener" class="fc-zalo" aria-label="Nhắn Zalo">Zalo</a>
+  <a href={tel(congTy.hotline[0])} class="fc-tel" aria-label="Gọi hotline">Gọi</a>
+</div>
+</body>
+</html>
